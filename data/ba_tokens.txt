@@ -1,0 +1,2924 @@
+200	long hair
+133	long sleeves
+94	white shirt
+90	short hair
+85	blue eyes
+64	black hair
+59	blonde hair
+55	red eyes
+54	brown eyes
+50	hair ornament
+48	school uniform
+48	bare shoulders
+48	purple eyes
+45	short sleeves
+44	brown hair
+42	hair ribbon
+40	multicolored hair
+40	collared shirt
+37	large breasts
+37	multiple tails
+37	medium breasts
+36	pleated skirt
+35	fox tail
+35	white dress
+33	blue archive
+33	blue hair
+33	animal ears
+32	trigger words
+29	facial mark
+28	elbow gloves
+27	hair bun
+26	black gloves
+25	green eyes
+25	neck ribbon
+25	light brown hair
+23	white gloves
+23	black skirt
+23	side ponytail
+22	black pantyhose
+22	white hair
+22	hair between eyes
+22	kaiseir patreon
+22	serkai https
+21	character lora
+21	blue dress
+21	detached sleeves
+21	grey hair
+21	oyama mahiro
+20	black shirt
+20	thigh strap
+20	yellow eyes
+20	tag captions
+20	identity tags
+20	anima family
+19	blue skirt
+19	black dress
+18	black choker
+18	mature female
+18	for the anima model family
+17	very long hair
+17	pink hair
+16	blue shirt
+16	tied long hair
+15	purple hair
+15	fingerless gloves
+15	star rail
+15	white jacket
+14	about this version
+14	single hair bun
+14	white thighhighs
+14	red hair
+14	black thighhighs
+14	low twintails
+14	mizuki yukikaze
+13	trigger word
+13	parted bangs
+13	single braid
+13	crop top
+13	red skirt
+13	wavy hair
+12	yellow dress
+12	anime screencap
+12	open jacket
+12	long skirt
+12	domino mask
+12	open clothes
+12	white headwear
+12	white bikini
+12	sailor collar
+11	honkai impact 3rd
+11	have fun
+11	the best disney princess collection here
+11	com discord
+11	jeangcr https
+11	interface headset
+11	puffy sleeves
+11	short shorts
+11	please read the description
+11	hair flower
+11	gold trim
+11	kaiseir trigger words
+11	white skirt
+11	aqua eyes
+11	white socks
+11	anime screencap outfit
+10	souryuu asuka langley
+10	red bodysuit
+10	red ribbon
+10	use the prompt
+10	use the activation word
+10	high heels
+10	hair over one eye
+10	blue necktie
+10	short twintails
+10	general prompt
+9	hair bow
+9	black vest
+9	single thighhigh
+9	medium hair
+9	pointy ears
+9	red bow
+9	cat ears
+9	open cardigan
+9	pom pom hair ornament
+9	colored skin
+9	illustrious checkpoint
+8	thank you
+8	main outfit
+8	blue pants
+8	japanese clothes
+8	black shorts
+8	used hires
+8	fix and the extension adetailer
+8	not sd1
+8	official alternate costume
+8	hair tie
+8	blue skin
+8	skin tight
+8	off shoulder
+8	kaiseir weight
+8	half updo
+8	blunt bangs
+8	hair rings
+8	red necktie
+8	colored inner hair
+7	pink dress
+7	improve with
+7	low quality
+7	jpeg artifacts
+7	official style
+7	blurry background
+7	knee boots
+7	short dress
+7	white sailor collar
+7	release log
+7	double bun
+7	black bodysuit
+7	wide sleeves
+7	black hairband
+7	polka dot
+7	swept bangs
+7	black jacket
+7	black pants
+7	plaid skirt
+7	wrist cuffs
+7	piece tan
+7	txdn54tt4d weight
+7	bgdyquanjr weight
+7	chibi only
+6	bronya rand
+6	cfg scale
+6	raiden mei
+6	include new year
+6	blue choker
+6	red dress
+6	high ponytail
+6	whisker markings
+6	genshin impact
+6	blue jacket
+6	long dress
+6	floral print
+6	white apron
+6	demon horns
+6	pencil skirt
+6	red gloves
+6	fur trim
+6	sleeveless shirt
+6	drill hair
+6	fake animal ears
+6	piece swimsuit
+6	red bowtie
+6	bob cut
+6	blue bow
+6	maid headdress
+6	sleeves past wrists
+6	blue bowtie
+6	waist skirt
+6	pink eyes
+6	sleeveless dress
+6	aqua hair
+6	white blazer
+6	blue plaid trim
+6	white gym uniform gym uniform
+6	white gym shirt
+6	blue buruma
+5	with links
+5	eternal night
+5	honkai star rand
+5	silver wolf
+5	zhu yuan
+5	jane doe
+5	twitter for exclusive content
+5	shoulder shirt
+5	korean clothes
+5	white shorts
+5	sailor senshi uniform
+5	blue sailor collar
+5	purple dress
+5	baseball cap
+5	tie top
+5	tone dress
+5	pink bow
+5	puffy short sleeves
+5	green skirt
+5	low ponytail
+5	streaked hair
+5	hooded jacket
+5	shoulder cutout
+5	blue ribbon
+5	thigh boots
+5	black socks
+5	french braid
+5	purple pupils
+5	pink sweater
+5	green hair
+5	recommended weight
+5	sweater vest
+5	pink headwear
+5	clothes writing
+5	with jacket
+5	blue belt
+5	without jacket
+5	framed eyewear
+5	anythingv3 combo
+5	black eyes
+5	serafuku canon outfit
+4	open the catalog
+4	find your favorites
+4	magical girl
+4	jade knight
+4	auspicious dazzle
+4	yae sakura
+4	gyakushinn miko
+4	goushinnso memento
+4	blooming maiko
+4	rita rossweisse
+4	fallen rosemary
+4	nibelungen traumli
+4	kirara new
+4	ruan mei
+4	cocolia rand
+4	black swan
+4	wise belle
+4	anby demara
+4	loras for mihoyo characters
+4	outstanding attitude
+4	base model
+4	suspender skirt
+4	white bodysuit
+4	shoulder dress
+4	pony use the activation word
+4	worst quality
+4	this model
+4	waist bow
+4	kitagawa marin
+4	black bikini
+4	double buns
+4	cowboy hat
+4	brown vest
+4	brown skirt
+4	detached collar
+4	brown belt
+4	white choker
+4	blue shorts
+4	red lips
+4	orange hair
+4	green dress
+4	slit pupils
+4	red nails
+4	purple shirt
+4	animal ear fluff
+4	stable diffusion lora
+4	recommended output resolution
+4	gradient hair
+4	white collared shirt
+4	untucked shirt
+4	grey dress
+4	frilled shirt
+4	hood down
+4	black sailor collar
+4	track jacket
+4	clothing cutout
+4	blue scarf
+4	cropped jacket
+4	layered skirt
+4	hair bobbles
+4	dress shirt
+4	shoulder armor
+4	white capelet
+4	sleeveless turtleneck
+4	partially fingerless gloves
+4	gradient skirt
+4	blue halo
+4	print shirt
+4	chest harness
+4	teardrop earrings
+4	small breasts
+4	single horn
+4	spiked halo
+4	multiple earrings
+4	game freak
+4	multicolored skin
+4	tone skin
+4	star hair ornament
+4	pink shirt
+4	cracked skin
+4	extra arms
+4	butterfly hair ornament
+4	hair intakes
+4	chisa kotegawa
+4	nanaka kotegawa
+4	safetensors vae
+4	the anima
+4	commercial license
+4	white school uniform school uniform
+4	brown lace
+4	pink flower hair ornament
+4	lora strength
+4	ime style
+4	license changes
+4	misleading information
+4	thank you for your understanding and support
+3	honkai star rail
+3	lora weight
+3	you can click here
+3	rainy springtide
+3	crooning tides
+3	kiana younger
+3	nekomiya mana
+3	blue sky
+3	red footwear
+3	character name
+3	dark skin
+3	arabian clothes
+3	tube top
+3	works with almost every style
+3	concept and photorealistic models
+3	asymmetrical legwear
+3	added the
+3	hair over shoulder
+3	and above
+3	mismatched gloves
+3	top hat
+3	juliet sleeves
+3	bridal gauntlets
+3	your colour
+3	your tag
+3	black necktie
+3	demon wings
+3	default outfit
+3	and models you use
+3	token merging
+3	white crop top
+3	red boots
+3	lace choker
+3	cleavage cutout
+3	lace trim
+3	fishnet thighhighs
+3	black tank top
+3	blue sweater
+3	santa hat
+3	red capelet
+3	white turtleneck sweater
+3	trimmed gloves
+3	grey shorts
+3	white belt
+3	arm strap
+3	blue thighhighs
+3	red belt
+3	garter straps
+3	white long sleeves
+3	tone hair
+3	white bowtie
+3	blue gloves
+3	blue crop top
+3	green skin
+3	white skin
+3	twin braids
+3	animal ear headphones
+3	forehead mark
+3	peaked cap
+3	strapless dress
+3	clothes around waist
+3	black sweater
+3	gym uniform
+3	training model
+3	bare arms
+3	blue one
+3	open coat
+3	quarter sleeves
+3	lycoris uniform
+3	red buruma
+3	lucy heartfilia
+3	thank you everyone thank you very much
+3	brown dress
+3	idol clothes
+3	now accepting commissions
+3	crown braid
+3	layered sleeves
+3	white eyes
+3	winter outfit
+3	red sailor collar
+3	pinafore dress
+3	cat tail
+3	ear piercing
+3	rimless eyewear
+3	green jacket
+3	hakama skirt
+3	black leotard
+3	tie bikini bottom
+3	taimanin suit
+3	green shirt
+3	blue thighhighs outfit4
+3	bandaged arm
+3	bikini under clothes
+3	film grain
+3	forehead tattoo
+3	tacet mark
+3	female focus
+3	flat chest
+3	hoshimachi suisei
+3	cropped shirt
+3	black headwear
+3	pink bikini
+3	nino nakano
+3	black cardigan
+3	skinned female
+3	open collar
+3	dragon ball
+3	not perfect
+3	striped sleeves
+3	horse ears
+3	daiwa scarlet
+3	horse tail
+3	chest sarashi
+3	white coat
+3	bikini top only
+3	ribbed sweater
+3	blue plaid pleated skirt
+3	brown loafers
+3	navy trim
+3	white sneakers
+3	blue plaid skirt
+3	blue trim
+3	black pumps
+3	yellow hair bow
+3	white hair bow
+3	yellow scrunchie
+3	anima preview2
+3	for the time being
+3	for more details about this change
+3	please see the article below
+3	regarding the recent situation
+3	white hair tie
+3	chibi chibi
+2	dynamic pose
+2	for pony
+2	high quality
+2	for more details
+2	please see the
+2	from above
+2	lens flare
+2	loving this model
+2	detail slider and checkpoints more premium lora
+2	follow and
+2	new version new fun
+2	our community
+2	use the keyword
+2	for greater precision
+2	with sam
+2	ruined classroom
+2	ish theme
+2	outdoors japanese theme
+2	cherry blossoms
+2	night sky
+2	starry sky
+2	red jacket
+2	cat hat
+2	narrow waist
+2	black corset
+2	shell bikini
+2	red long hair
+2	mermaid tail
+2	monster girl
+2	open vest
+2	denim skirt
+2	extra legs
+2	training details
+2	batch size
+2	paid member exclusive
+2	for monetization platforms like patreon
+2	other tags
+2	quality tags
+2	bad anatomy
+2	bad hands
+2	missing fingers
+2	extra digit
+2	fewer digits
+2	suggest upscaler
+2	alternative outfit
+2	sampling steps
+2	sampling method
+2	you might wanna reduce weight for changing clothings
+2	pantyhose challenger
+2	hair stick
+2	single fingerless glove
+2	njoy for free
+2	update log
+2	epilogue chapter
+2	waist cape
+2	block heels
+2	evening gown
+2	additional prompts for her default costume
+2	tagging method
+2	improved glowing
+2	tank top
+2	tied shirt
+2	demon tail
+2	gawr gura
+2	tag for all your other needs
+2	shoulder bag
+2	black hoodie
+2	tifa lockhart from final fantasy vii
+2	black miniskirt
+2	arm warmers
+2	elbow pads
+2	for her original look
+2	pleated miniskirt
+2	arm guards
+2	for her remake look
+2	crescent earrings
+2	purple high heels
+2	for her purple mature dress
+2	black kimono
+2	for her kimono
+2	exotic dress
+2	china dress
+2	leopard print
+2	for her sporty dress
+2	arm ribbon
+2	black sneakers
+2	for her advent children look
+2	cowboy boots
+2	cropped sweater
+2	armored legwear
+2	for her metalfoot outfit from ever crisis
+2	trimmed boots
+2	for her christmas outfit from ever crisis
+2	for her lifeguard outfit from ever crisis
+2	illustrious sdxl
+2	white sleeves
+2	armored dress
+2	red vest
+2	white tank top
+2	mathayom uniform
+2	technical notes
+2	not tested
+2	lower the weight remove
+2	from the prompt
+2	anime6b steps
+2	you can find flux version here
+2	white hairband
+2	samus aran
+2	blue bodysuit
+2	orange shorts
+2	yellow skirt
+2	purple skin
+2	for example
+2	winter dress
+2	corset dress
+2	red cape
+2	works great
+2	mole under eye
+2	red scarf
+2	covered eyes
+2	forehead protector
+2	through cleavage
+2	hat bow
+2	maid apron
+2	sailor shirt
+2	all characters honkai
+2	pony recommend model
+2	autismmix sdxl training resolution
+2	waifuc possibly the most user
+2	recommended model weight
+2	round eyewear
+2	braided ponytail
+2	instructions for shadybug
+2	two tone hair
+2	black lips
+2	outfit trigger
+2	stud earrings
+2	but honestly
+2	green vest
+2	white headband
+2	images from the dataset
+2	asuka langley soryu
+2	school swimsuit
+2	tohsaka rin
+2	prompt below are for anima model
+2	alisa mikhailovna kujou
+2	silver hair
+2	blue eyes outfit
+2	school uniform school uniform
+2	grey blazer
+2	brown lapels
+2	black loafers outfit
+2	waist ribbon
+2	white off
+2	ponytail lora
+2	pleated dress
+2	zipper pull tab
+2	sports bikini
+2	red kimono
+2	blue skirt outfit2
+2	pink skirt
+2	yuki suou
+2	yellow shirt
+2	green neckerchief
+2	grey sweater
+2	red shirt
+2	sun hat
+2	blue headwear
+2	name tag
+2	outfit princess dress
+2	outfit casual dress
+2	head scarf
+2	white undershirt
+2	brown sash
+2	brown footwear
+2	black sandals
+2	shiny hair
+2	straight hair
+2	bandaged leg
+2	black footwear
+2	konohagakure symbol
+2	naked towel
+2	shiny skin
+2	please use the following prompts
+2	base appearance
+2	for custom outfits
+2	collared dress
+2	black robe
+2	striped jacket
+2	grey jacket
+2	striped skirt
+2	center frills
+2	pom pom
+2	green bow
+2	main words
+2	trimmed jacket
+2	waist shorts
+2	short over long sleeves
+2	black suspenders
+2	folded ponytail
+2	frilled swimsuit
+2	striped shirt
+2	recommended prompts
+2	through sleeves
+2	long pants
+2	and all derived models
+2	red thighhighs
+2	loafers school uniform
+2	chest jewel
+2	yellow halo
+2	nurse cap
+2	black bra
+2	single leg pantyhose
+2	through shirt
+2	negative prompt
+2	video artifacts
+2	chromatic aberration
+2	absurdly detailed composition
+2	red pupils
+2	floating earrings
+2	adapted costume
+2	colored extremities
+2	black hands
+2	foot focus
+2	feet only
+2	white earrings
+2	frilled dress
+2	hat flower
+2	alternate hairstyle
+2	blue earrings
+2	male rover
+2	hand tattoo
+2	white pantyhose
+2	mini crown
+2	grey pupils
+2	strappy heels
+2	multicolored eyes
+2	bright pupils
+2	single anklet
+2	plaid dress
+2	grey skirt
+2	green ribbon
+2	one more demonified
+2	black collared shirt
+2	long blue hair
+2	white peaked cap
+2	white military uniform
+2	black serafuku
+2	large breasts mine
+2	pilot suit
+2	patreon started https
+2	rei ayanami
+2	white hoodie
+2	white pants
+2	yellow sweater
+2	side braids
+2	brown shorts
+2	white sweater
+2	black boots
+2	frilled bikini
+2	spaghetti strap
+2	pink lipstick
+2	grey kimono
+2	blue obi
+2	high heel sandals
+2	toeless footwear
+2	open mouth
+2	string bikini
+2	dutch angle
+2	extra faces
+2	doll joints outfit prompt
+2	ranni helping prompt
+2	witch hat
+2	activation prompt
+2	thick eyebrows
+2	best quality
+2	loose socks
+2	bikini armor
+2	green cape
+2	pink gloves
+2	breast pocket
+2	brown cardigan
+2	bike shorts
+2	covered navel
+2	orange kimono
+2	black loafers
+2	medium size
+2	small size
+2	smaller volume
+2	trained with dim4
+2	official model testing model
+2	azusa hamaoka
+2	hires steps
+2	anima model
+2	key points
+2	preview base model and any derivatives
+2	including this lora
+2	are licensed under the circlestone labs non
+2	this means you cannot
+2	host this model
+2	you may use images generated with this model
+2	for commercial purposes
+2	examples include
+2	creating art for visual novels
+2	video games
+2	generating concept art
+2	derivative works distribution
+2	users and derivative creators
+2	the licensor
+2	circlestone labs
+2	commercial licensees
+2	upstream license inheritance
+2	open model license agreement
+2	legal compliance
+2	plies with all applicable laws
+2	the model creator
+2	summary for users
+2	you can
+2	you cannot
+2	you must
+2	tone labs non
+2	license links
+2	circlestone labs non
+2	nvidia open model license agreement
+2	aina yoshiwara
+2	demon girl
+2	the model supports security classification labels
+2	single wing
+2	aina yoshizawa
+2	sleeves past fingers
+2	and backports
+2	sakurako busujima
+2	collared shirt recommended weight
+2	red hair ribbons
+2	blue sneakers
+2	white cuffs
+2	red obi
+2	white frills
+2	black striped dress
+2	pearl necklace
+2	strappy sandals
+2	cat girl
+2	sailor collar recommended weight
+2	long sleeves recommended weight
+2	cat ear headphones canon outfit
+2	black thighhighs recommended weight
+2	black kneehighs
+2	red scrunchie
+2	closed mouth
+2	asymmetrical hem
+2	white sandals
+2	black pencil skirt
+2	normal quality
+2	white shoes
+2	anima preview3
+1	sdxl ver
+1	click here
+1	collections for kiana
+1	collections for bronya
+1	collections for raiden mei
+1	collections for theresa
+1	sixth serenade
+1	azure empyrea
+1	blue swallow
+1	starry impression
+1	cosmic expression
+1	maroon riding hood
+1	dusky murmurs
+1	umbral rose
+1	disciplinary perd
+1	mesmerizing blue
+1	blood rose
+1	march 7th
+1	new outfit
+1	new citron chaos style
+1	spot color
+1	merge everything
+1	stable versions
+1	try huggingface instead
+1	quality anime illustrations
+1	perfecteyes extra tags
+1	colors supported natively
+1	bloodshot eyes grey eyes
+1	good tagging format
+1	activation tag
+1	background type
+1	extra tags for illustrious
+1	valeera poison ivy ashley lady dimitresc
+1	malenia zoe viper tracer tifa
+1	shego widowmaker samus aran panam
+1	claire redfield alyx laezel mileena
+1	kassandra karlach harley quinn ahri
+1	ennefer lara croft morrigan triss
+1	croft elizabeth shadowheart morrigan
+1	wmaker sombra helen parr samus aran
+1	claire redfield harley quinn quiet jill
+1	valentine malenia shani viper kar
+1	lach tracer ahri batgirl lae
+1	zel zoey alyx kratos catwoman kassan
+1	dra arthur morgan sylvanas nigel thornberry
+1	max caulfield shego
+1	buzz for the best images
+1	model merged with anima_pencil
+1	otherwise just follow guidance below
+1	lighting control
+1	add any lighting descriptor
+1	highly recommend
+1	blue hour
+1	late night
+1	but things like
+1	dimly lit
+1	simply specify eye color
+1	consider donating
+1	like flat chest
+1	and now pony
+1	order matters
+1	negative prompt what you don
+1	use corresponding
+1	this helps when you
+1	body type
+1	saggy breasts
+1	when uploading lora
+1	more cool models
+1	profile portrait
+1	clear day portrait
+1	christmas lights
+1	hard shadows portrait
+1	smoke action
+1	two colors lighting
+1	dust shot
+1	glamour portrait
+1	tilt shift miniature
+1	face extreme close
+1	polaroid style
+1	cyberpunk portrait
+1	rim light
+1	blue accent
+1	motion blur
+1	underexposed lighting
+1	one side lighting
+1	disco lasers lighting
+1	white street lights
+1	city from below
+1	double exposure effect
+1	bokeh lighting
+1	fisheye lens
+1	sepia filter
+1	glass sphere perspecti
+1	ultraviolet portrait
+1	red light portrait
+1	talkshow angle
+1	soft light portrait
+1	twilight cityscapes
+1	light trails
+1	cellphone lit face
+1	face close
+1	instagram beauty
+1	low angle
+1	retro film
+1	water reflections
+1	cinematic street
+1	film noir style
+1	fireworks photography
+1	drone photography
+1	backlit portraits
+1	macro photography
+1	golden hour
+1	urban night
+1	mirror reflection
+1	ver the scene
+1	and effects
+1	complex prompts
+1	other loras
+1	and embeddings will compete with the desired effect
+1	and some models are not compatible
+1	release schedule
+1	thank you for understanding
+1	for those who don
+1	will not
+1	known disney character from peter pan
+1	strapless green dress
+1	fairy wings
+1	sts and discord role
+1	the model includes the best
+1	adjusted proportions
+1	draws them better than any loraor lycoris
+1	also contains realistic nsfw content
+1	pony diffusion
+1	dataset overhaul
+1	try remove words like
+1	and update info here
+1	info below has expired
+1	time flies huh
+1	the original decision was using dreambooth for update
+1	still lora
+1	rev3 change log
+1	which have different feature
+1	and those cf3
+1	ish vivid color
+1	god ray than cf3 version
+1	base model when still kept the base model
+1	pink gradient scenery
+1	use cf3
+1	any version instead
+1	dataset rehauled manually downscale
+1	suggest generate resolution
+1	for 1080p
+1	modern city
+1	has its own concept
+1	blue sky blue theme now can generate nighttime
+1	while using rev3
+1	for conclusion
+1	restart dpm
+1	the model itself has been overtrained
+1	v9b change log
+1	use block weight training
+1	for the best result
+1	you should choose dpm
+1	known issue
+1	check the last preivew for more info
+1	which has better colors
+1	contrast two
+1	dark scene
+1	consider use lora block weight
+1	you can get similar result with charactor lora
+1	v9b has been much better
+1	only change the line and coloring
+1	higher value for better result but worse anatomy
+1	vice versa
+1	base resolution
+1	over will cause the image broken more often
+1	suggest anyv3
+1	not recommend any oil painting
+1	environment prompts
+1	still work
+1	artstyle model
+1	new tricks
+1	then read the following guide
+1	ara loras
+1	without character lora
+1	but almost won
+1	but sometimes will make weird color
+1	pink theme
+1	blue theme
+1	otherwise you should lower this model
+1	which will work bit poorly but still work
+1	lower the artstyle model weight
+1	you should remove your charactor lora
+1	all basically
+1	jacket over plugsuit
+1	bodysuit under clothes
+1	standard plugsuit
+1	test plugsuit
+1	striped bikini
+1	multicolored bodysuit
+1	white plugsuit
+1	white plugsuit with rainbows
+1	rainbow order
+1	flux version
+1	idol costume
+1	wide hips
+1	blue dress outfit
+1	pink dress outfit
+1	related lora under this model
+1	for prompts and comments
+1	group number
+1	this lora performed regularized training
+1	large breasts and18
+1	denim vest
+1	striped long sleeves
+1	phic forgetting
+1	test img
+1	qr0w_ what you should expected from this update
+1	what you should not expected from this update
+1	better anatomy
+1	multiple person
+1	nsfw support
+1	detailed background how
+1	general tag
+1	quality tag negative
+1	username keep prompt clean and tidy
+1	higher will have slightly better anatomy
+1	steps resolution
+1	ultrawide only
+1	each step
+1	use dantaggen
+1	ban words
+1	flat color
+1	pixel art
+1	speech bubble total tag length
+1	short use hires
+1	fix upscaler
+1	datx2 denoising
+1	use adetailer
+1	face_ yolov8n
+1	sometimes even drawback for drawing clean
+1	thin lines
+1	which means flexible
+1	tune art style
+1	better generalization horizonal composition
+1	dual 3090 bro
+1	what you expected
+1	this fine
+1	especially horizonal image
+1	too long
+1	semantic repetition
+1	immoderate tag order
+1	datasets update
+1	regularization danbooru dataset
+1	class token
+1	image count
+1	without repeat
+1	unet only lr_scheduler
+1	true optimizer_args
+1	true weighted_captions
+1	false keep_tokens
+1	known issues
+1	white background license disclaimer license
+1	xlv2 info
+1	use blue archive
+1	tune dataset for its art style
+1	suggest prompt order
+1	suggest quality tags
+1	flat_coating clear_color highres absurdres best_quality
+1	suggest negative
+1	bad perspective
+1	suggest resolution
+1	higher resolution
+1	give feedback
+1	once again
+1	for open
+1	source community
+1	permission source
+1	cagliostro research lab
+1	xlv1 info
+1	pretty much undertrained
+1	only works perfect for blue archive
+1	but seems not very effective
+1	adamw8bit 200 images
+1	x1024 200 epoch
+1	dbv1 info
+1	positive prompts
+1	just like bartstyle lora
+1	color scheme still work
+1	natural language
+1	low cfg
+1	roll dices
+1	negative prompts
+1	are you doing
+1	for randomly generate
+1	ckpt sampler
+1	tuning dataset
+1	images from blue archive
+1	totally overhauled dataset compare with bartstyle lora
+1	adamw8bit scheduler
+1	x1280 time
+1	tied hair
+1	red harem pants
+1	blue arabian clothes
+1	click the banner
+1	gothic style arts
+1	all versions here
+1	main also
+1	resolution images
+1	for the good looking faces
+1	somethingweird style
+1	concept art twilight
+1	and vae sdxl
+1	vae for sd1
+1	but less stable especially with faces
+1	now included
+1	winter queen ahri
+1	check version details
+1	skirt academy
+1	thighhighs arcade
+1	mismatched legwear
+1	uneven legwear
+1	thighhighs arcana
+1	gem coven
+1	boots dynasty
+1	hair ribbon elderwood
+1	multiple tails foxfire
+1	wrist wrap
+1	belt kda
+1	cleavage kda all out
+1	single glove
+1	asymmetrical clothes kda prestige edition
+1	bare legs
+1	high heels midnight
+1	fur trimmed boots
+1	bare shoulders popstar
+1	epaulettes snow moon
+1	glowing hands
+1	blue skinned hands spirit blossom
+1	black thighhighs star guardian
+1	zettai ryouiki winter queen
+1	ora more flexible
+1	accuate image
+1	she almost always wears her mask
+1	rated hero
+1	put bluntly
+1	use from this chapter
+1	this wasn
+1	himiko toga character model
+1	kyoka jiro character model
+1	added the rumi usagiyama
+1	aka mirko
+1	character model
+1	nejire hado character model
+1	these use the same tagging and datasets
+1	and vice versa
+1	single braid over shoulder
+1	trained with 1024x1024 resolution for sd1
+1	and below
+1	x1536 for sdxl
+1	change the costume
+1	for pneuma furina
+1	white waistcoat
+1	for ousia furina
+1	black waistcoat
+1	for focalors
+1	frilled socks
+1	changed easily even with high lora weight
+1	with flux1
+1	added kimono added tail
+1	blacklight effect weight
+1	new tagging method
+1	ker glowing effect than others
+1	when this happens
+1	try increasing prompt weight and
+1	improved glow effect for standard clothing
+1	jacket improved colour variety improved background vari
+1	mproved clothing
+1	pantyhose improved accessories
+1	choker weight
+1	improved accessories
+1	sunglasses improved hair glow pony
+1	blacklight effect
+1	stapfschuh improved skin texture improved accessories
+1	earrings pony
+1	improved cosmetics
+1	face paint
+1	lipstick improved hands
+1	added footwear
+1	stiletto heels
+1	platform heels
+1	boot heels pony
+1	plaid skirt outfit2
+1	tie bikini bottom outfit3
+1	kuroe shizuku
+1	red rose
+1	thighhighs outfit4
+1	liz kyun
+1	frilled shirt collar
+1	red alter ego
+1	and bikini
+1	ires fix
+1	shark tail
+1	sharp teeth
+1	neko outfit
+1	red outfit
+1	cube hair ornament
+1	aoi todo kasumi miwa mai zenin maki zenin
+1	megumi fushiguro mei mei
+1	momo nishimiya
+1	men sukuna
+1	new satoru gojo
+1	shoko ieiri toge inumaki utahime iori
+1	yuji itadori
+1	blue skirt mer1
+1	recommended settings sampling method
+1	her appearances from the flashbacks
+1	her advent children look
+1	her dresses from the remake
+1	and three ever crisis outfits
+1	green sundress
+1	like this character
+1	image packs
+1	check below
+1	lora weight also the lora includes
+1	there are also many versions
+1	after some tests
+1	outfit1 aaasuna
+1	white thighhighs outfit2 bbasuna
+1	ear covers
+1	white skirt outfit3 ccasuna
+1	fairy wings outfit4 aaasuna
+1	white pantyhose outfit5 aaasuna
+1	black sleeves
+1	red pantyhose outfit6 ddasuna
+1	white armor
+1	white thighhighs outfit7 eeasuna
+1	with capelet
+1	black capelet
+1	purple skirt outfit1
+1	without capelet
+1	sinlge hair bun
+1	white shirt short sleeves
+1	black pleated long skirt
+1	after all
+1	star rail character cosplay costume lora
+1	since these are cosplay costume lora
+1	anime checkpoint
+1	starrail cosplay costume collection
+1	outfit1 ro1
+1	visor cap
+1	raglan sleeves
+1	yellow shorts
+1	wristwatch outfit2 ro1
+1	bow hairband
+1	you can add blue eyes
+1	heart halo
+1	red halo
+1	for her normal outfit
+1	for her swimsuit outfit
+1	school desk
+1	shallow water
+1	training for other blue archive characters
+1	training parameters
+1	and datasets
+1	well with autismmix conffeti
+1	kiana young
+1	reign solaris
+1	bronya zaychik
+1	hutao xiangling
+1	lan yan
+1	the herta
+1	luciana piper
+1	astra yao
+1	from the metroid series
+1	shorts outfit
+1	for both
+1	for her zero suit
+1	for her smash alternate outfit
+1	orange crop top
+1	holding handgun
+1	gets you the paralyzer
+1	main prompt
+1	hair band
+1	parted lips
+1	ough nodes
+1	blue archive characters
+1	you need the extension
+1	play with lora and tag weights
+1	colors you can try are
+1	gray skin
+1	orange skin
+1	pink skin
+1	red skin
+1	yellow skin
+1	black skin
+1	experiment with adding
+1	very dark
+1	maroon skin
+1	sample images generated with abyssorangemix3a1
+1	purple background
+1	purple clothes
+1	for each color
+1	pruned for the training model
+1	yssal fleet girls from kantai collection
+1	not have enough images for decent training
+1	known ones alongside some personal choices
+1	before downloading
+1	drop down
+1	most loras should share the same
+1	abyssal ship
+1	for easier prompting
+1	for the record
+1	lycoris princess heavy cruiser princess
+1	read the about section
+1	northern water princess escort water princess des
+1	battleship water oni
+1	somewhat inaccurate
+1	may retrain
+1	seaplane tender princess aircraft carrier princess
+1	midway hime
+1	princess ancient destroyer oni light cruiser princess
+1	lycoris hime
+1	needs further training ancient destroyer oni
+1	needs further training airfield princess
+1	hime anchorage water oni
+1	air defense hime aircraft carrier demon
+1	aircraft carrier water demon
+1	isolated island hime
+1	oni light cruiser oni supply depot hime
+1	please note the models have sexy attire
+1	for better overview
+1	sdxl lora
+1	movie charakter costumes
+1	black spiderwoman
+1	nezuko kamado
+1	freddy krueger
+1	jason from friday the 13th
+1	mrs marvel
+1	ash from evil dead
+1	game charakter costumes
+1	mad moxxi from borderlands
+1	samsus aran
+1	wow_t3 other costumes
+1	rompt word reference example diagram and backmap area
+1	recommended basic prompt words
+1	recommended starting resolution
+1	x1280 arbitrary sampler
+1	outfit1 aausagi
+1	outfit2 aausagi
+1	multicolored skirt outfit3 aausagi
+1	crescent facial mark
+1	pink sleeves
+1	heart brooch
+1	new improved version for the anna model
+1	his model page
+1	mfcg for doing coven ahri
+1	justtnp for doing kda and spirit blossom
+1	wrench1815 for doing kda all out
+1	bshi for doing foxfire and dynasty
+1	dwnsty for doing challenger
+1	midnight and winter queen
+1	detached sleeves academy
+1	heart hair ornament
+1	black thighhighs arcade
+1	blue hand
+1	striped clothes
+1	purple boots arcana
+1	eye mask
+1	asymmetrical gloves
+1	red legwear
+1	white legwear
+1	knee boots coven
+1	pantyhose dynasty
+1	pink skirt elderwood
+1	leaf bikini
+1	leaf skirt foxfire
+1	side cutout
+1	armor immortalized legend
+1	thighhighs kda
+1	leotard under clothes
+1	high heels kda all out
+1	asymmetrical sleeves
+1	thigh strap kda prestige edition
+1	thighlet midnight
+1	thigh strap popstar
+1	heart necklace
+1	pantyhose under shorts
+1	high heels risen legend
+1	boots snow moon
+1	blue fox tail
+1	blue hands
+1	tattoo spirit blossom
+1	hair bell
+1	gradient thighhighs
+1	pink nails star guardian
+1	white thighhighs winter queen
+1	pink fox tail
+1	outfits outfit1 aahayasaka
+1	black skirt outfit2 aahayasaka
+1	black skirt outfit3 aahayasaka
+1	skirt outfit4 bbhayasaka
+1	about well
+1	she wears
+1	hayase yuuka from blue archive
+1	ault outfit
+1	default version
+1	civitai 2024
+1	plugsuit sam_
+1	medium breasts pony version update
+1	score_4_up negative prompt
+1	sdxlv2 version update
+1	allowing for more accurate feature description
+1	person images
+1	white flower
+1	jacket training model
+1	green coat
+1	chest bandage
+1	igger words and combinations
+1	last changelog
+1	adds the sunflower outfit from the birthday special
+1	hair pictures and catchy tune material
+1	training again
+1	from pretty much all the official material available
+1	one exception
+1	the lego stuff
+1	only those who can
+1	utely simple
+1	orries and sacrifices
+1	very nice loras
+1	instructions for ladybug
+1	instructions for lady ice
+1	imtdladyice prompts
+1	ice tiara
+1	tight bodysuit optional
+1	ice skates
+1	instructions for pennybug
+1	imtdpennyb prompts
+1	sky blue hair
+1	lts are not bad
+1	instructions for lady bee
+1	imtdladybee prompts
+1	black bodysuit bottom note
+1	weird angles
+1	instructions for bug noir
+1	imtdbugnoire prompts
+1	instructions for casual
+1	swept bangs casual outfit
+1	pink pants
+1	capri pants
+1	instructions for dragon bug
+1	imtddragbug prompts
+1	skin tight note
+1	the circles
+1	the symbol
+1	instructions for cosmobug
+1	ial intelligences
+1	instructions for multimouse
+1	instructions for aquabug
+1	instructions for emonette
+1	black nails
+1	bangs outfit trigger
+1	fishnets gloves
+1	fingerless gloves optional
+1	black lipstick
+1	scarf around the neck
+1	instructions for ladyblanc
+1	neck bell
+1	instructions for ladynoire
+1	more adult
+1	more voluptuous
+1	very long braid
+1	tight bodysuit
+1	green sclera
+1	instructions for male marinette
+1	imtdmalemarinette male marinette prompts
+1	blue hair outfit prompts
+1	pink pants note
+1	since marinette
+1	you can dress him however you want
+1	ounter many problems when generating images
+1	examples were made with xxmix_9realistic_v4
+1	any questions
+1	yor briar
+1	shoulder sweater
+1	red sweater
+1	sweater dress
+1	office lady
+1	trench coat
+1	but has tweaked tags
+1	and made other tweaks
+1	this might improve onsite generations
+1	between 655 images
+1	this should
+1	site trainer and pairing with other style lora
+1	she turned out pretty well
+1	slightly better
+1	expanded dataset and better training settings
+1	unpublished the original pony listing
+1	illustrious lora
+1	and unpublished the previous versions
+1	middle school uniform
+1	bare hips
+1	competition school swimsuit
+1	highleg swimsuit
+1	ncluding red and dark blue uniforms
+1	red uniform
+1	ian people
+1	garrison cap
+1	black hair school uniform 1girl
+1	homurahara academy school uniform
+1	red coat
+1	long hair lora
+1	cropped jacket with sweater yellow cropped jacket
+1	green pencil skirt
+1	black mary janes outfit
+1	shoulder dress white off
+1	white heels outfit
+1	black turtleneck shirt black turtleneck shirt
+1	vertical striped shirt
+1	frilled sleeves
+1	grey plaid skirt
+1	black mary janes character
+1	gym uniform gym uniform
+1	grey sneakers
+1	kaiseir chisato nishikigi from lycoris recoil weight
+1	nishikigi chisato
+1	training uniform
+1	working uniform
+1	date outfit
+1	ach other
+1	cropped vest
+1	black skirt outfit3
+1	anese manga and anime
+1	pokemon dawn
+1	antonioriolo training settings
+1	you find many epochs
+1	recommended settings
+1	sde karras
+1	recommended for best quality
+1	you may try other samplers
+1	red fire
+1	and using another epoch
+1	not without artifacts
+1	eding edge builds
+1	for character design
+1	character design sheet
+1	character reference sheet
+1	character turn around
+1	for objec blueprint
+1	blueprint schematic drawing
+1	technical drawing
+1	half updo lora
+1	purple eyes outfit
+1	layered shirt white collared shirt
+1	shirt under shirt
+1	blue sneakers outfit
+1	bear print shirt yellow shirt
+1	bear print
+1	green shorts appearance
+1	alternate hairstyle outfit
+1	hoodie pink hoodie
+1	white shorts outfit
+1	pajamas pajamas
+1	green pants
+1	outfit1 aasuguha
+1	black skirt outfit2 aasuguha
+1	black skirt outfit3 aasuguha
+1	partially unzipped
+1	blue shorts outfit4 aasuguha
+1	red pants outfit5 aasuguha
+1	triggers with drow
+1	dark elf
+1	grey skin
+1	dreamshaper and absolutereality
+1	some examples are too
+1	update webui
+1	outfit1 aalize
+1	blue thighhighs outfit2 aalize
+1	blue flower outfit3 aalize
+1	trimmed cloak
+1	white cloak
+1	white gloves outfit4 aalize
+1	pelvic curtain
+1	armored boots outfit5
+1	blue cardigan
+1	blue skirt outfit5
+1	blue skirt outfit6 aalize
+1	wristwatch outfit7 aalize
+1	braided bangs
+1	blue thighhighs outfit8 aalize
+1	waist apron
+1	long brown skirt
+1	second dress
+1	short hair and cape
+1	black cape
+1	hooded cape
+1	gold chest belt
+1	gold bracer
+1	totk outfit
+1	yellow gem
+1	the sdxl
+1	illustrious versions
+1	three quarter view
+1	red theme
+1	warm colored
+1	cold colored
+1	including outfits
+1	a100 40g
+1	the character features have been further enhanced
+1	cter hair colors affected each other
+1	and enhanced multiplayer interactions
+1	stay tuned for more updates
+1	long_sleeves kazusa_
+1	mouth_mask natsu_
+1	print_shirt yoshimi_
+1	fender_stratocaster erika_
+1	collared_shirt kirara_
+1	nail_polish hikari_
+1	black_hat nozomi_
+1	civitai please note that this model
+1	bit characters
+1	the optimized characters include
+1	new characters have been added
+1	among them
+1	some are well
+1	black_skirt yurizono seia
+1	large_breasts murokasa akane
+1	white_pantyhose niko
+1	fingerless_gloves kayama reijo
+1	letterman_jacket shichido yukino
+1	black_skirt kurumi
+1	white_shirt otogi
+1	black_skirt yume
+1	long_sleeves sumomo
+1	sleeveless_bodysuit goryou nagusa
+1	hair_flower midori_
+1	white_pantyhose miyu_
+1	hat_on_back tsurugi_
+1	water akari_
+1	suggestions and additional character contributions are welcom
+1	the current version still has many issues
+1	civitai training model
+1	pony diffusion for anime
+1	special edition
+1	ost detailed outfits without them affecting each other
+1	shuba edition
+1	bikini special edition
+1	tone jacket
+1	purple jacket
+1	fishnet top
+1	war outfit
+1	towel wrap
+1	wet skin
+1	half updo base outfit
+1	black belt dance dress
+1	for her base hairstyle and
+1	for her eyes
+1	for her outfit add the following prompts
+1	outfit1 aaui
+1	red headwear
+1	grey skirt outfit2
+1	grey cardigan
+1	red skirt outfit2
+1	red skirt outfit3 bbui
+1	aged down
+1	belt outfit4
+1	black bowtie
+1	orange cardigan
+1	green skirt outfit4
+1	green skirt outfit5 ccui
+1	striped bowtie
+1	plaid bow
+1	outfit1 aaaqua
+1	wrist cuffs outfit2 bbaqua
+1	cat ver
+1	blue skirt outfit3 ccaqua
+1	drill hair outfit4 ddaqua
+1	white gloves outfit5 eeaqua
+1	maid headdress outfit6 ffaqua
+1	white gloves outfit7 ggaqua
+1	medium breasts outfit8 hhaqua
+1	twintails outfit9 iiaqua
+1	drill hair outfit10 jjaqua
+1	maid apron outfit11 kkaqua
+1	black jacket outfit11
+1	removed black jacket
+1	belt minato aqua appearance prompt aquaface
+1	single hair ring
+1	curly hair
+1	big hair
+1	secundary outfit
+1	aqua dress
+1	white wimple
+1	ation word
+1	illustrious version trained with
+1	and samples generated with
+1	and examples made with anime confetti comrade mix
+1	spiked collar
+1	shark tail ellen
+1	shark tail zhu yuan
+1	green necktie
+1	pants qingyi
+1	robot joints
+1	short shorts optional
+1	knee boots jane doe
+1	single garter strap
+1	torn pantyhose
+1	mouse tail optional
+1	high heel boots nicole
+1	micro shorts
+1	torn thighhighs anby
+1	sleeveless jacket
+1	panty straps optional
+1	sneakers belle
+1	asymmetrical legwear wise
+1	use with 1boy
+1	male focus
+1	illustrious version
+1	black shirt pony version
+1	illustrious version only
+1	caesar king
+1	thighhighs tsukishiro yanagi
+1	black neck ribbon
+1	waist skirt hoshimi miyabi
+1	rove eye rendering
+1	contains seventeen outfits from the base game
+1	advent children
+1	and ever crisis
+1	white sports bra
+1	black elbow gloves
+1	sports bra
+1	aqua sundress
+1	bee costume
+1	fake insect wings
+1	fishnet pantyhose
+1	for her honey bee inn outfit
+1	white gown
+1	for her loveless dress
+1	for her shining spirit swimsuit
+1	for her majestic glamour swimsuit
+1	feather earrings
+1	white straps
+1	for her feather style outfit from ever crisis
+1	fake rabbit ears
+1	for her bunny bustier outfit from ever crisis
+1	view images
+1	ood when using anime checkpoint
+1	genshin impact cosplay
+1	costume collection
+1	enshin impact
+1	white boots
+1	good day folks
+1	example here
+1	eye color etc
+1	sara miller
+1	years old
+1	short hairs
+1	wearing pajamas
+1	double long sleeves
+1	ces available for the character
+1	the mark
+1	ccurate models
+1	suggested weight
+1	and here
+1	sdxl versions
+1	ery sexy shorts
+1	his was the best girl
+1	they are not perfectly accurate but
+1	about right
+1	ing together
+1	but highres fix helps with quality
+1	prompts and tips
+1	usual outfit
+1	completely nude
+1	putting white one
+1	frilled leotard
+1	adding red gloves
+1	transparent swimsuit
+1	white one
+1	covered nipples
+1	micro bikini
+1	high heels armored bodysuit
+1	armored boots black dress
+1	like outfit
+1	frilled collar
+1	breastless clothes
+1	heart cutout
+1	micro panties
+1	bridal garter
+1	high heels jacket outfit
+1	through leotard
+1	grey gloves
+1	thigh boots red outfit
+1	red leotard
+1	showgirl skirt
+1	highleg panties
+1	negative can help
+1	white neckerchief
+1	another one
+1	why she have three
+1	loafers adult version
+1	armored skirt
+1	thigh boots adult evening dress
+1	plunging neckline
+1	brown gloves
+1	navel cutout
+1	casual one
+1	outfit1 aaserena
+1	black thighhighs outfit2 bbserena
+1	black thighhighs outfit3 ccserena
+1	grey headwear
+1	black thighhighs outfit4 ddserena
+1	white ascot
+1	multicolored dress
+1	white pantyhose outfit5 eeserena
+1	long sleeves outfit6 ffserena
+1	team rocket uniform
+1	time traveling detective
+1	amelia watson
+1	artiwaifu diffusion
+1	hunyuan lora
+1	uses same tags
+1	bit for consistency
+1	and white
+1	vampire outfit and christmas outfits
+1	mita from miside great freaking game
+1	this model contains her default outfit only
+1	this model includes
+1	aka crazy mita without the evil
+1	nerdy mita
+1	sleepy mita kind mita
+1	good mita
+1	tiny mita
+1	deformed mita
+1	cool mita
+1	short hair mita yes
+1	negative prompt for spicy prompts detached collar
+1	princess peach
+1	ba_chibi suggested weight
+1	chibi style suggested weight
+1	update september 8th
+1	but here
+1	pixiv fanbox
+1	outfit1 aakanata
+1	frilled skirt
+1	black skirt outfit2 aakanata
+1	short sleeves outfit3 bbkanata
+1	blue kimono
+1	kimono skirt
+1	white thighhighs outfit4
+1	blue thighhighs outfit5
+1	white pantyhose outfit5
+1	white pantyhose outfit6 eekanata
+1	blue wings
+1	black collar
+1	arm tattoo
+1	blue flower
+1	blue thighhighs outfit7
+1	fishnets outfit7
+1	single arm warmer
+1	wrist straps
+1	fishnets outfit8
+1	multicolored jacket
+1	blue skirt outfit8
+1	blue skirt outfit9
+1	belt pouch outfit9
+1	pink halo
+1	both overfit and undertrained
+1	fried the text encoder
+1	sidebar section
+1	pink pupils characters
+1	sandals fleurdelys
+1	anklet fleurdelys
+1	dark persona
+1	head fins
+1	pale skin
+1	black veins
+1	wise they are entirely separate characters
+1	blue mouth
+1	detailer prompts
+1	eye focus
+1	tone eyes
+1	grey pupils close
+1	object focus
+1	clothes focus
+1	dress close
+1	weapon focus
+1	hand focus
+1	bracelet close
+1	footwear focus
+1	anklet close
+1	ned again
+1	just use whatever works
+1	flower earrings
+1	silver choker
+1	cocktail dress
+1	white bracelet cartethyia
+1	spring blossom
+1	head wreath
+1	pink high heels cartethyia
+1	seaside rendezvous
+1	layered dress
+1	yellow bridal gauntlet
+1	single bridal gauntlet
+1	platform sandals cartethyia
+1	summer serenade
+1	pink hairclip
+1	white sundress
+1	through vest
+1	orange flip
+1	flops cartethyia
+1	short ponytail
+1	silver necklace
+1	white camisole
+1	white boots cartethyia
+1	they don
+1	alternate costume
+1	typically fanmade
+1	accessory removal
+1	additional characters
+1	black boots female rover
+1	thigh boots iuno
+1	laurel crown
+1	roman clothes
+1	leg wrap
+1	foot tattoo phoebe
+1	floppy hat
+1	thigh tattoo
+1	white boots rover works well
+1	hen training was finished
+1	but they
+1	trained characters
+1	lupa phrolova augusta cantarella galbrena zani
+1	not have many images
+1	gold sword with swirling blue energy
+1	blue sword
+1	the silver
+1	the brass
+1	weapon formation
+1	floating sword
+1	pangu terminal
+1	the gourd
+1	genesis terminal
+1	the lantern skin for rover
+1	hand puppet
+1	central hub mindscape
+1	the area inside rover
+1	outdoors septimont septimont
+1	capitoline hill sanguis plateaus
+1	thinking pose
+1	left arm crossed
+1	glowing tattoo
+1	corrupted gunshot wound
+1	red portal
+1	purple portal
+1	dark tide
+1	overall style and quality
+1	anime coloring
+1	video source
+1	and cinematic color grading
+1	very awa
+1	many artists deliberately add unnecessary and excessive detai
+1	this tag absorbs semantic clutter
+1	game screenshots and promotional material
+1	and her swords
+1	shoes are undertrained
+1	eps and illustrious checkpoints
+1	pink pupils
+1	other concepts
+1	female rover
+1	the main character
+1	barbed wire
+1	and gold
+1	her white and blue
+1	she wears three blue teardrop
+1	she has blonde hair
+1	below her shoulders
+1	loosely tucked bangs
+1	hair behind ear
+1	usually with straps
+1	they have brass
+1	the gradient fabric
+1	she wears white shoes with gold accents
+1	completely exposing her feet and toes
+1	toe ring
+1	with some important differences
+1	colored and has glowing accents
+1	disjointed blue thorn halo floats above her head
+1	floating earring
+1	more spread out
+1	hair over eyes
+1	eyes visible through hair
+1	the white apron
+1	tabard has ripped down the center
+1	the center opening has frayed edges
+1	basically the same
+1	low skirt
+1	she has very large breasts
+1	single pauldron
+1	single vambrace
+1	single gauntlet
+1	etal plates protecting her fingers
+1	bare feet
+1	she does not wear shoes
+1	holding sword
+1	sword guard stance slashing
+1	attack trail expressions
+1	light frown
+1	she looks like she
+1	changelog see comment section for news
+1	fleurdelys improve dataset
+1	pred support improve dataset
+1	torso add missing tag
+1	bright pupils add concept naked stole
+1	needs testing and improvement
+1	ault gardevoir
+1	white skin hair styles
+1	any hair color artists
+1	nsfw concepts
+1	mega gardevoir
+1	black panties
+1	alternatively see below
+1	maid works well
+1	pokemon unite outfit
+1	see below for prompt
+1	shiny mega gardevoir
+1	orange eyes
+1	voir prompt
+1	alternate color
+1	open shirt
+1	shiny pokemon
+1	white skin pokemon unite outfit
+1	pokemon unite
+1	clothed pokemon
+1	one eye covered
+1	pink trim
+1	red flower
+1	weight lora note
+1	blue ascot
+1	plaid jacket sui2
+1	orange pantyhose
+1	belt sui3
+1	animal hood
+1	puffy long sleeves
+1	paint function
+1	evil and deadly
+1	main triggers demonict
+1	highly recommended blue skin
+1	black sclera
+1	colored sclera
+1	other fun ones whatever you want
+1	and then whatever else you want
+1	images shown for example
+1	picture descriptions
+1	revanimated using just this lora
+1	anythingv3 with just this lora
+1	abyssorange using just this lora
+1	fire emblem
+1	usual self
+1	make your pictures better than mine though
+1	more character loras
+1	rupee from nikke
+1	zephia from fire emblem engage
+1	evelynn from lol
+1	both base and all out version
+1	tharja from fire emblem
+1	miku from idaten deities
+1	kuribayashi shino from gate
+1	rin sohma from fruits basket
+1	ikumi mito from food wars
+1	alice nakiri from food wars
+1	chika fujiwara from kaguya
+1	lulu from ff10
+1	lucoa from dragon maid
+1	chan from disgaea
+1	and dos from one punch man
+1	and maybe wilhelm van astrea
+1	odels and lora
+1	bound yuri
+1	sultry succubus transformation
+1	med with pleasure
+1	beta censorship
+1	masked evil
+1	the waifu
+1	latex corruption
+1	combat drone
+1	jav supervillain
+1	mind flayer defeat
+1	hypnotized harem
+1	hourglass figure
+1	both normal and naughty variants
+1	biker chick
+1	race queen
+1	forest fairy
+1	anime officer
+1	that works too
+1	mission here
+1	including wedding dress collections
+1	underwear collections
+1	and yoga collections
+1	stay tuned for more leather and latex bodysuits
+1	character pack weight
+1	plaid skirt esdeath
+1	large breasts kurome
+1	long pink hair
+1	pantyhose sheele
+1	individual characters weight
+1	for kurome
+1	black pantyhose akame
+1	skirt esdeath
+1	white footwear
+1	black pantyhose leone
+1	large breasts chelsea
+1	plaid skirt notes
+1	long hair for mine
+1	but she
+1	her default outfit
+1	her dojo outfit
+1	her gym outfit
+1	her summer outfit
+1	and her tundra outfit
+1	favorite anime
+1	rintaro okabe 002
+1	mayuri shiina 003
+1	itaru hashida 004
+1	kurisu makise 007
+1	akiha rumiho
+1	faris nyannyan 008
+1	moeka kiryu 006
+1	ruka urushibara 009
+1	outfit1 aautaha
+1	blue blazer
+1	black pantyhose outfit2 aautaha
+1	outfit3 aautaha
+1	blue bikini
+1	tie bikini bottom outfit4 aautaha
+1	panties under pantyhose
+1	aino minako
+1	red hair bow
+1	yellow back bow
+1	orange choker
+1	orange sailor collar
+1	orange skirt
+1	orange footwear
+1	white bodysuit school uniform
+1	sleeved sweater
+1	small yellow school hat
+1	default 2020
+1	blue vest
+1	thigh ribbon
+1	blue thighhighs outfit2 aasora
+1	sailor bikini
+1	blue skirt outfit3 bbsora
+1	pink ribbon
+1	brown skirt outfit4 ccsora
+1	white ribbon
+1	half gloves
+1	arm garter
+1	wrist ribbon outfit5 ddsora
+1	multicolored hoodie
+1	tone hoodie
+1	black shorts outfit6 eesora
+1	pink skirt outfit7 ffsora
+1	cross halter
+1	tie panties
+1	oversized shirt
+1	suspenders skirt
+1	white sandals mahiro
+1	belt mahiro
+1	brown short boots
+1	blue animal costume
+1	yellow cardigan
+1	overall shorts
+1	red sneakers
+1	pink cardigan
+1	white one button collared shirt
+1	green sweater
+1	yellow one
+1	wrist ribbon
+1	cat lingerie
+1	paw gloves
+1	frilled panties
+1	update new airline uniform
+1	you guy could try
+1	hotel transylvania
+1	recommend prompt
+1	goth makeup
+1	recommend model
+1	marin kitagawa
+1	works with almost every character
+1	bigger aura
+1	fighting stance color support
+1	dark red
+1	lightchopio now accepting commissions
+1	c68 use adetailer for face
+1	sleeveless kimono
+1	magazine cover
+1	fake magazine cover
+1	english text
+1	fake cover
+1	cover page
+1	text focus
+1	content rating
+1	cowboy shot
+1	ranni elden ring
+1	incrsranni helping prompt
+1	doll joints
+1	ranni witchform prompt
+1	doll joints helping prompt
+1	one eye closed
+1	wavy hair outfit prompt
+1	chibi recommended negative prompt
+1	art images from gelbooru
+1	the illustrious previews should have neatly ordered tags
+1	but still close
+1	activation tags and outfits
+1	nagatoro hayase
+1	long hair tanlines
+1	tanlines basic uniform
+1	blue skirt blue shirt
+1	long sleeves cat cosplay
+1	blue skirt green shirt
+1	shirt judo outfit
+1	crossed arms
+1	dougi artist
+1	painter outfit
+1	light brown jacket red track suit
+1	red track suit
+1	pants school uniform
+1	skirt shrine maiden
+1	red hakama
+1	miko ski
+1	animal hat
+1	winter clothes
+1	blue coat
+1	hood competition swimsuit
+1	competition swimsuit
+1	piece swimsuit yellow pullover
+1	yamanaka ino model
+1	sfw images
+1	for free too
+1	medium breast
+1	very aesthetic
+1	hair scrunchie
+1	loose bowtie
+1	white bra
+1	white panties
+1	strap slip
+1	casual outfit
+1	bra strap
+1	pink thighhighs
+1	toeless legwear
+1	groin outfit1
+1	sample image
+1	link dragon ball
+1	groin outfit2
+1	chinese clothes
+1	sash outfit3
+1	orange neckerchief
+1	orange scarf
+1	the outfit1 sample images are all adult versions
+1	outfit1 aahana
+1	shoulder pads
+1	ribbed bodysuit
+1	animal print
+1	white gloves outfit2 bbhana
+1	pink skirt outfit3 cchana
+1	police hat
+1	police uniform
+1	striped necktie
+1	black pants outfit4
+1	heart earrings
+1	purple skirt
+1	outfit1 aasister
+1	length zipper outfit2 bbsister
+1	black belt outfit3 ccsister
+1	black pantyhose outfit4 ddsister
+1	black mask
+1	thigh strap outfit4
+1	thigh strap outfit5 eesister
+1	sleep mask
+1	frilled shorts
+1	chisato nishikigi
+1	jeans pants
+1	probably need more training for the lower half
+1	good luck trying
+1	basic prompt for shippuden outfit
+1	headband around neck
+1	cowboy shot basic prompt for alternate hairstyle
+1	grabbing own breast
+1	oni chichi
+1	join the discord server too
+1	generation settings
+1	outfit1 aachizuru
+1	white skirt outfit2 aachizuru
+1	blue skirt outfit3 aachizuru
+1	jeans outfit4 aachizuru
+1	hoop earrings
+1	earrings outfit
+1	black legwear
+1	anime screencap nino nakano
+1	animes screencap outfit
+1	sour version
+1	from the music software
+1	his passion project alive
+1	every contribution
+1	thank you for being awesome
+1	old description
+1	tracen school uniform
+1	bangs 1girl
+1	hair bow 1girl
+1	trimmed dress
+1	single ear cover
+1	red bandana
+1	multicolored shirt
+1	grape the difference between the
+1	model and the
+1	and this model doesn
+1	for all illustrious and derived model
+1	the costumes
+1	ility and flexibility
+1	not super sailor moon herself
+1	air colors
+1	outfit1 aairoha
+1	white haori
+1	white thighhighs outfit2 aairoha
+1	hip vent outfit3 aairoha
+1	orange hakama outfit4 aairoha
+1	black shorts outfit5 aairoha
+1	headphones around neck
+1	aqua shirt
+1	thigh strap outfit6 aairoha
+1	denim shorts
+1	bandaged leg outfit7 aairoha
+1	blue neckerchief
+1	this collection contains bronya
+1	valkyrie chariot
+1	candy demon
+1	black nucleus
+1	nightfall witch
+1	haxxor bunny
+1	for more mihoyo characters
+1	mihoyo collection
+1	zenless zone zero
+1	red socks
+1	earrings base outfit
+1	brown boots winter outfit
+1	brown boots sleepwear
+1	messy hair
+1	brown cardigan dance dress
+1	for her standard appearance
+1	for her outfits use the following prompts
+1	base outfit
+1	sunaookami shiroko lora
+1	adds the necessary one
+1	eyes and hair
+1	perspective correction
+1	ted results
+1	and also you can check the color gradient
+1	model you can also check
+1	kodak 500t 200d
+1	film stocks kodak
+1	cinematic photography
+1	film stocks feedback and ratings are much appreciated
+1	hollywood cinematic style
+1	celluloid film
+1	cinematic skin tone color
+1	style cinematic text title
+1	color grading
+1	ion picture
+1	film still
+1	odak film grain
+1	from below
+1	cinematic scenic design
+1	deep focus
+1	including fashion models
+1	cinematic style
+1	first anima model
+1	posted this for testing
+1	experimental please download from files section
+1	large size
+1	not recommended
+1	normal quality nf4
+1	which will you choose
+1	and check the tags for outfit prompts
+1	mizuno ami
+1	back bow
+1	all characters genshin impact
+1	civitai pony
+1	epoch tag
+1	bule hair
+1	thigh strap focalors
+1	gradient_dress training model
+1	gpu sponsor
+1	improved visuals
+1	providing greater freedom
+1	twilight blossom
+1	trigger words are not effective anymore
+1	key word
+1	miscellaneous images
+1	and black and white images
+1	fiore brunelli from star ocean
+1	integrity and faithlessness
+1	twin drills
+1	green lipstick
+1	argyle cutout
+1	argyle clothes
+1	revealing clothes
+1	black microskirt
+1	for her typical look
+1	anime screencap nanaka kotegawa
+1	dear non
+1	gundam gquuuuuux
+1	gq_bull character
+1	zeon_uni zeon white gloves belt boots cape epaulette
+1	green hair green eyes goatee gq_mustache sideburns thick
+1	eyebrows gq_mustache
+1	cket shoes
+1	strapless bra
+1	for personal use only
+1	please also support the original creators
+1	noob hyper dmd strength
+1	transparent background
+1	sampler name
+1	usually used for full body image
+1	trained tags
+1	comfyui disclaimer
+1	ersonal use
+1	safetensors bs8 1024x1024 2480images bs4 1536x1536 2512imag
+1	safetensors bs4 1024x1024 642images license usage notic
+1	buruaka miku recommended prompt
+1	buruaka miku
+1	very long hair canon outfit
+1	jacket recommended weight
+1	generated using noob
+1	use the noobai version for sdxl models
+1	version the training dataset comes from danbooru
+1	trained with 1565 images
+1	professor niyaniya
+1	try lowering the weights
+1	white hair ornament
+1	purple knee boots
+1	purple thigh strap
+1	white chinese dress
+1	purple long sleeves
+1	negative tags
+1	game style
+1	claw under sleeves
+1	haruna kurodate
+1	frilled center
+1	black wings
+1	gym shirt
+1	red shorts
+1	white choker recommended weight
+1	please understand
+1	feather hair ornament
+1	fox ears
+1	fox girl
+1	extra ears
+1	visor cap canon outfit
+1	yellow jacket
+1	pantyhose recommended weight
+1	busujima sakurako
+1	utaha shiraishi
+1	school uniform skirt
+1	belt armband
+1	preview are generated using wai
+1	preferred weight
+1	basic prompt
+1	hamaoka azusa
+1	blunt bangs canon outfit
+1	white skirt recommended weight
+1	black pantyhose recommended weight
+1	demon tail canon outfit
+1	black ribbon
+1	black coat
+1	character features nw_shizuru
+1	red beret outfit red beret
+1	white bow hat ornament
+1	knot ornament
+1	yellow bow
+1	black trim
+1	black waistband
+1	purple dress purple dress
+1	purple bow
+1	rose choker
+1	purple sandals
+1	purple hair bow
+1	purple yukata yukata
+1	purple yukata
+1	leaf print
+1	green costume green dress
+1	open front dress
+1	smiley face brooch
+1	green wrist cuffs
+1	yellow ribbon bows
+1	white feather hair ornaments
+1	green headband
+1	sprout ahoge
+1	red ribbon costume red ribbon outfit
+1	large red chest bow
+1	ribbon hair bows
+1	ribbon wraps
+1	pink cloth outfit naked apron
+1	red ribbon hair bows
+1	character features nw_sena
+1	white blazer school uniform school uniform
+1	brown mary jane shoes
+1	black striped maid dress maid
+1	frilled shoulders
+1	shoulder casual outfit off shoulder
+1	white long sleeves top
+1	blue cuffs
+1	blue layered skirt
+1	yellow sash
+1	white flats
+1	white winter coat outfit white coat
+1	black buttons
+1	pink plaid scarf
+1	white earmuffs
+1	brown handbag
+1	pink polka dot pajamas pink pajamas
+1	polka dot pajamas
+1	folded white cuffs
+1	straight short hair
+1	cream white formal dress strapless dress
+1	cream white dress
+1	bridal dress
+1	rose ornament
+1	long white gloves
+1	flared skirt
+1	side hair flower
+1	character features nw_akari
+1	pink casual outfit pink sweater
+1	dark brown pleated skirt
+1	pink loafers
+1	light green pajamas mint green pajamas
+1	loose pajama shirt
+1	dark collar
+1	button placket
+1	loose pajama pants
+1	rolled cuffs
+1	white top
+1	chest bow
+1	cream inner hem
+1	white hair ribbon
+1	aqua dress aqua dress
+1	halterneck dress
+1	light aqua waist bow
+1	pink hair canon outfit
+1	nun canon outfit
+1	black dress recommended weight
+1	crop top canon outfit
+1	brown horns
+1	fur trim canon outfit
+1	red ribbon recommended weight
+1	the secretary miyuki shirogane
+1	always thought this character was really cute
+1	hairclip trigger words
+1	purple vest
+1	blue pencil skirt
+1	character features nw_hinata
+1	white new school uniform school uniform
+1	yellow vest
+1	yellow formal dress yellow dress
+1	white fur capelet
+1	chest frills
+1	yellow belt
+1	high low skirt
+1	white underskirt
+1	lace hem
+1	back waist bow
+1	large back bow
+1	white strappy sandals
+1	green serafuku serafuku
+1	green sailor collar
+1	white stripes
+1	green cuffs
+1	orange necktie
+1	green pleated skirt
+1	aqua casual outfit track jacket
+1	aqua jacket
+1	white trim
+1	front lacing
+1	cross lacing
+1	white lacing
+1	brown boots
+1	pink floral kimono pink kimono
+1	white fur collar
+1	pink obi
+1	yellow cord
+1	flower ornament
+1	blue knit with pink underwear blue knit cardigan
+1	ribbed cuffs
+1	pink bra
+1	pink panties
+1	side tie panties
+1	loose shirt
+1	low waist
+1	black gloves recommended weight
+1	grin canon outfit
+1	choker recommended weight
+1	employee uniform navel
+1	red bikini
+1	one character lora for ensemble stars series
+1	one loras
+1	pular ones
+1	eight accordingly
+1	smaller weight for less popular characters
+1	example use cases
+1	adonis otogari
+1	skinned male aira shiratori
+1	shirt akiomi kunugi
+1	jacket anzu
+1	long sleeves arashi narukami
+1	earrings chiaki morisawa
+1	jacket eichi tenshouin
+1	boy esu sagiri
+1	open mouth fuyume hanamura
+1	shirt gatekeeper
+1	closed mouth hajime shino
+1	blush hiiro amagi
+1	shirt himeru
+1	necklace hinata aoi
+1	open mouth hitsugi kurone
+1	closed mouth hiyori tomoe
+1	shirt hokuto hidaka
+1	black hair ibara saegusa
+1	shirt ibuki taki
+1	white shirt izumi sena
+1	boy jin sagami
+1	blue necktie jun sazanami
+1	boy kanata shinkai
+1	open mouth kanna natsu
+1	white shirt kaoru hakaze
+1	jewelry keito hasumi
+1	glasses koga oogami
+1	boy kohaku oukawa
+1	shirt kuro kiryu
+1	earrings leo tsukinaga
+1	jacket madara mikejima
+1	shirt makoto yuuki
+1	open mouth mao isara
+1	boy mayoi ayase
+1	shirt midori takamine
+1	open mouth mika kagehira
+1	open mouth mitsuru tenma
+1	boy nagisa ran
+1	white hair natsume sakasaki
+1	shirt nazuna nito
+1	boy nice arneb thunder
+1	boy niki shiina
+1	open mouth raika hojo
+1	shirt rei sakuma
+1	jacket rinne amagi
+1	necklace ritsu sakuma
+1	black hair seiya hidaka
+1	grey shirt shinobu sengoku
+1	streaked hair shu itsuki
+1	boy sora harukawa
+1	open mouth souma kanzaki
+1	ponytail subaru akehoshi
+1	open mouth tatsumi kazehaya
+1	boy tetora nagumo
+1	open mouth tomoya mashiro
+1	brown eyes tori himemiya
+1	blush tsukasa suou
+1	purple eyes tsumugi aoba
+1	framed eyewear wataru hibiki
+1	shirt yuta aoi
+1	open mouth yuzuru fushimi
+1	trained from limited resources
+1	the examples are using clip_skip
+1	character trigger
+1	girl black eyes default outfit
+1	any anima
+1	wolfsrain blue
+1	zettai ryouiki
+1	purple eyes canon outfit
+1	pink jacket
+1	white scarf
+1	red necktie recommended weight
+1	kaya mizuki
+1	asymmetrical bangs
+1	doodle sensei
+1	hair between eyes canon outfit
+1	dress recommended weight
+1	trigger words ainaww
+1	mole under mouth
+1	outfit necklace
+1	pink coat
+1	white blouse
+1	white sash
+1	dark brown shorts
+1	pink sandals
+1	pink footwear
+1	bow bikini
+1	tie bikini top
+1	trigger words makiww
+1	pink shorts
+1	trigger words chiefww
+1	dark brown hair
+1	asymmetrical hair
+1	grey footwear
+1	arumi nikaidou
+1	with this collection done
+1	bangs trigger words
+1	black cross choker
+1	orange jumpsuit
+1	black shoes
+1	trigger words karinaww
+1	hair down
+1	outfit casual
+1	pom pom earrings
+1	yellow sundress
+1	brown haori
+1	character features nw_makoto
+1	blue and white sneakers
+1	yellow casual outfit grey plaid shirt
+1	yellow strapless tunic
+1	blue short shorts
+1	white dress outfit white camisole dress
+1	tied pink sheer shawl
+1	pearl trim
+1	winter casual outfit beige coat
+1	red plaid scarf
+1	black camisole
+1	white lace trim
+1	dark blue miniskirt
+1	red lingerie outfit red bra
+1	red panties
+1	clothes lift
+1	skirt lift
+1	pink casual outfit pink cardigan
+1	loose pink cardigan
+1	black cuffs
+1	yellow undershirt
+1	yellow hem
+1	dark green shorts
+1	ompletely missing from this site
+1	nagisa mizhuhara
+1	rimless eyewear trigger words
+1	white labcoat
+1	grey shirt
+1	character features nw_maya
+1	kimono japanese clothes
+1	pale yellow kimono
+1	orange gradient
+1	orange floral hem
+1	dark brown obi
+1	floral obi
+1	white sarashi
+1	bandaged chest
+1	red hair tie
+1	brown jacket casual outfit brown cropped jacket
+1	high collar jacket
+1	zipper jacket
+1	sleeve straps
+1	white long
+1	sleeved shirt
+1	low neckline
+1	grey criss
+1	cross pattern
+1	layered shirt
+1	dark green denim skirt
+1	ripped denim skirt
+1	frayed denim skirt
+1	white thigh boots
+1	white high heel boots
+1	yellow hair tie
+1	dark purple office suit dark purple suit
+1	black suit jacket
+1	business suit
+1	pink collared shirt
+1	black heels
+1	burgundy dress burgundy dress
+1	high neck dress
+1	white studded belt
+1	studded belt
+1	asymmetrical skirt
+1	uneven skirt hem
+1	burgundy mary janes
+1	ankle strap shoes
+1	trimmed shoes
+1	kiyoko kamio
+1	kanako iida
+1	useful tags
+1	paintbrush tail
+1	whatever color
+1	character features nw_chiaki
+1	rim eyewear
+1	white striped maid outfit maid
+1	white maid headdress
+1	pinstripe pattern
+1	black pinstripe dress
+1	black border
+1	frilled apron
+1	mary janes
+1	keiko suzuki
+1	blumund queen
+1	ykqsnaxqeq https
+1	from art prompt
+1	simple background
+1	red lipstick
+1	young female
+1	beautiful long legs
+1	beautiful body
+1	beautiful nose
+1	beautiful character design
+1	perfect eyes
+1	perfect face
+1	expressive eyes
+1	perfect balance
+1	official art
+1	perfect lighting
+1	ultra high res
+1	kodak portra 400
+1	professional photograph
+1	missing vagina
+1	blurry faces
+1	blank faces
+1	bad face
+1	extra ear
+1	missing hands
+1	missing arms
+1	missing legs
+1	extra fingers
+1	extra feet
+1	missing nipples
+1	extra hands
+1	artist name
+1	face shadow
+1	schedule type
+1	model hash
+1	denoising strength
+1	resize mode
+1	crop and resize
+1	processor res
+1	guidance start
+1	guidance end
+1	pixel perfect
+1	control mode
+1	hires upscale
+1	hires upscaler
+1	lora hashes
+1	g0d8eb4c5 time taken
+1	long hair between eyes
+1	white jacket recommended weight
+1	final fantasy brave exvius
+1	usurping the arms dealer
+1	see this article
+1	enix and gumi dev
+1	character features nw_hotaru
+1	beige office outfit beige jacket
+1	beige blazer
+1	red heart necklace
+1	the training dataset comes from danbooru
+1	and the caption file has been manually modified
+1	trained with 434 images
+1	demon girl peaked cap
+1	black boots large breasts
+1	military hat
+1	tone horns
+1	multicolored horns
+1	curved horns
+1	multiple horns
+1	black horns
+1	happy birthday
+1	hajime shino
+1	bits from ensemble stars
+1	hajime shino from ensemble stars
+1	sadly didn
+1	streaks and golden eyes
+1	safetensors res set
+1	bs32 768x768 106images
+1	bs8 1024x1024 106images
+1	bs4 1536x1536 106images character
+1	triangle hair ornament
+1	short hair with long locks
+1	triangle halo outfit
+1	tour guide
+1	black eyes canon outfit
+1	uki from bullbuster thanks for your support anyway
+1	from the unit alkaloid
+1	himself and often calls himself subhuman
+1	from bullbuster thanks for your support anyway
+1	shinkai using sd1
+1	puka puka
+1	both from ensemble stars
+1	and stars
+1	ultraman blv
+1	glowing eyes
+1	commercial use prohibited
