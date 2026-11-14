@@ -166,3 +166,23 @@ normal costumeを持たず、衣装バージョンのみのキャラです。
   (join時の正規化で `blue[_ ]archive` に対応済み)
 - Animaはスペース区切り(`white hair`)、200charは
   アンダースコア区切り(`white_hair`)です
+
+---
+
+## 分類体系への全量適用
+
+上の例は代表的3キャラですが、
+126キャラ・181衣装ペア全体を `00-attributes.md` の
+分類体系に適用した結果が
+`scripts/build_appearance_descriptions.py`
+の実行出力としてあります。
+
+- `data/appearance.json`: 機械可読
+  ((base, costume) キーの Identity/Outfit タグ列+trigger+notes)
+- `data/appearance_descriptions.md`: 人間可読の生成記録
+  (キャラ×衣装の列挙+未分類ロングテールタグ+パース由来の汚れ)
+
+解決パイプラインは trigger 除外 → メタ除外 →
+パース汚れ復元 → 00-attributes 値リスト厳密一致 →
+RESIDUAL 手動対応表 → wd14 カテゴリフォールバックの順です。
+実行結果は保持タグ 2021 / 除外 286 / 未分類残置 0 です。
