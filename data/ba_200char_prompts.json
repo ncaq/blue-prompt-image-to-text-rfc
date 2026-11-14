@@ -1,0 +1,4694 @@
+[
+ {
+  "character": "Arona",
+  "japanese": "アロナ",
+  "note": null,
+  "school": "SCHALE - Independent Federal Investigation Club",
+  "section": null,
+  "base_tag": "arona",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, hair_over_one_eye, arona_(blue_archive), white_skirt, white_choker, white_sailor_collar, long_sleeves, arona_(blue_archive), blue_shirt, pleated_skirt, white_hairband",
+    "tags": [
+     "1girl",
+     "hair_over_one_eye",
+     "arona_(blue_archive)",
+     "white_skirt",
+     "white_choker",
+     "white_sailor_collar",
+     "long_sleeves",
+     "arona_(blue_archive)",
+     "blue_shirt",
+     "pleated_skirt",
+     "white_hairband"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Plana",
+  "japanese": "普罗娜",
+  "note": null,
+  "school": "SCHALE - Independent Federal Investigation Club",
+  "section": null,
+  "base_tag": "plana",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, plana_(blue_archive), hair_over_one_eye, black_hairband, black_choker, black_serafuku, white_neckerchief, long_sleeves, black_sailor_collar, black_pantyhose, black_coat, black_skirt",
+    "tags": [
+     "1girl",
+     "plana_(blue_archive)",
+     "hair_over_one_eye",
+     "black_hairband",
+     "black_choker",
+     "black_serafuku",
+     "white_neckerchief",
+     "long_sleeves",
+     "black_sailor_collar",
+     "black_pantyhose",
+     "black_coat",
+     "black_skirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Sora",
+  "japanese": "ソラ",
+  "note": null,
+  "school": "SCHALE - Independent Federal Investigation Club",
+  "section": null,
+  "base_tag": "sora",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, sora_(blue_archive), angel's_24_uniform_(blue_archive), white_shirt, blue_apron, short_sleeves, collared_shirt, white_wings, hair_ribbon, id_card, black_bowtie",
+    "tags": [
+     "1girl",
+     "sora_(blue_archive)",
+     "angel's_24_uniform_(blue_archive)",
+     "white_shirt",
+     "blue_apron",
+     "short_sleeves",
+     "collared_shirt",
+     "white_wings",
+     "hair_ribbon",
+     "id_card",
+     "black_bowtie"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "General Student Council President",
+  "japanese": "連邦生徒会長",
+  "note": null,
+  "school": "General Student Council",
+  "section": null,
+  "base_tag": "general_student_council_president",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, general_student_council_president_(blue_archive), hair_over_one_eye, long_sleeves, white_skirt, white_jacket, white_dress, white_shirt, long_skirt",
+    "tags": [
+     "1girl",
+     "general_student_council_president_(blue_archive)",
+     "hair_over_one_eye",
+     "long_sleeves",
+     "white_skirt",
+     "white_jacket",
+     "white_dress",
+     "white_shirt",
+     "long_skirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Nanakami Rin",
+  "japanese": "リン",
+  "note": null,
+  "school": "General Student Council",
+  "section": null,
+  "base_tag": "rin",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,rin_(blue_archive),pointy_ears,large_breasts,glasses,white_gloves,blue_necktie,earrings,black_pantyhose,alternate_costume,bare_shoulders,white_dress,cleavage",
+    "tags": [
+     "1girl",
+     "rin_(blue_archive)",
+     "pointy_ears",
+     "large_breasts",
+     "glasses",
+     "white_gloves",
+     "blue_necktie",
+     "earrings",
+     "black_pantyhose",
+     "alternate_costume",
+     "bare_shoulders",
+     "white_dress",
+     "cleavage"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Iwabitsu Ayumu",
+  "japanese": "アユム",
+  "note": "?",
+  "school": "General Student Council",
+  "section": null,
+  "base_tag": "ayumu",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,ayumu_(blue_archive),black_wings,large_breasts,forehead_jewel,feathered_wings,blue_necktie,white_gloves,cleavage_cutout,white_dress,long_sleeves,low_wings",
+    "tags": [
+     "1girl",
+     "ayumu_(blue_archive)",
+     "black_wings",
+     "large_breasts",
+     "forehead_jewel",
+     "feathered_wings",
+     "blue_necktie",
+     "white_gloves",
+     "cleavage_cutout",
+     "white_dress",
+     "long_sleeves",
+     "low_wings"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Yuragi Momoka",
+  "japanese": "モモカ",
+  "note": null,
+  "school": "General Student Council",
+  "section": null,
+  "base_tag": "momoka",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, momoka_(blue_archive), pointy_ears, blue_necktie, white_dress, small_breasts, sleeveless_dress, white_jacket, potato_chips, bare_shoulders, bag_of_chips, long_sleeves",
+    "tags": [
+     "1girl",
+     "momoka_(blue_archive)",
+     "pointy_ears",
+     "blue_necktie",
+     "white_dress",
+     "small_breasts",
+     "sleeveless_dress",
+     "white_jacket",
+     "potato_chips",
+     "bare_shoulders",
+     "bag_of_chips",
+     "long_sleeves"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Shiranui Kaya",
+  "japanese": "カヤ",
+  "note": "?",
+  "school": "General Student Council",
+  "section": null,
+  "base_tag": "kaya",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, kaya_(blue_archive), white_gloves, blue_necktie, long_sleeves, sidelocks, white_shirt, collared_shirt, white_skirt, white_dress",
+    "tags": [
+     "1girl",
+     "kaya_(blue_archive)",
+     "white_gloves",
+     "blue_necktie",
+     "long_sleeves",
+     "sidelocks",
+     "white_shirt",
+     "collared_shirt",
+     "white_skirt",
+     "white_dress"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Ōgi Aoi",
+  "japanese": "アオイ",
+  "note": null,
+  "school": "General Student Council",
+  "section": null,
+  "base_tag": "aoi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "aoi_(blue_archive), pointy_ears, 1girl, white_gloves, mole_under_eye, long_sleeves, blue_necktie, white_jacket, cropped_jacket, medium_breasts, large_breasts",
+    "tags": [
+     "aoi_(blue_archive)",
+     "pointy_ears",
+     "1girl",
+     "white_gloves",
+     "mole_under_eye",
+     "long_sleeves",
+     "blue_necktie",
+     "white_jacket",
+     "cropped_jacket",
+     "medium_breasts",
+     "large_breasts"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Haine",
+  "japanese": "ハイネ",
+  "note": "!",
+  "school": "General Student Council",
+  "section": null,
+  "base_tag": "haine",
+  "costumes": []
+ },
+ {
+  "character": "Sumomo",
+  "japanese": "スモモ",
+  "note": "!",
+  "school": "General Student Council",
+  "section": null,
+  "base_tag": "sumomo",
+  "costumes": []
+ },
+ {
+  "character": "Takanashi Hoshino",
+  "japanese": "ホシノ",
+  "note": null,
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force",
+  "base_tag": "hoshino",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "hoshino_(blue_archive), 1girl, heterochromia, white_shirt, long_sleeves, collared_shirt, black_skirt, blue_necktie, pleated_skirt, black_gloves",
+    "tags": [
+     "hoshino_(blue_archive)",
+     "1girl",
+     "heterochromia",
+     "white_shirt",
+     "long_sleeves",
+     "collared_shirt",
+     "black_skirt",
+     "blue_necktie",
+     "pleated_skirt",
+     "black_gloves"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl, hoshino_(blue_archive), hoshino_(swimsuit)_(blue_archive), white_bikini, official_alternate_costume, eyewear_on_head, frilled_bikini, heterochromia, hair_bobbles, navel, blue_jacket, sunglasses, open_jacket",
+    "tags": [
+     "1girl",
+     "hoshino_(blue_archive)",
+     "hoshino_(swimsuit)_(blue_archive)",
+     "white_bikini",
+     "official_alternate_costume",
+     "eyewear_on_head",
+     "frilled_bikini",
+     "heterochromia",
+     "hair_bobbles",
+     "navel",
+     "blue_jacket",
+     "sunglasses",
+     "open_jacket"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Sunaōkami Shiroko",
+  "japanese": "シロコ",
+  "note": "-",
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force",
+  "base_tag": "shiroko",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "shiroko_(blue_archive),1girl,animal_ear_fluff,wolf_ears,extra_ears,long_sleeves,medium_breasts,white_shirt",
+    "tags": [
+     "shiroko_(blue_archive)",
+     "1girl",
+     "animal_ear_fluff",
+     "wolf_ears",
+     "extra_ears",
+     "long_sleeves",
+     "medium_breasts",
+     "white_shirt"
+    ]
+   },
+   {
+    "costume": "cycling",
+    "prompt": "1girl,shiroko_(blue_archive),shiroko_(cycling)_(blue_archive),wolf_ears,official_alternate_costume,animal_ear_fluff,cycling_uniform,extra_ears,bike_shorts,green_gloves,short_sleeves,sweat,medium_breasts",
+    "tags": [
+     "1girl",
+     "shiroko_(blue_archive)",
+     "shiroko_(cycling)_(blue_archive)",
+     "wolf_ears",
+     "official_alternate_costume",
+     "animal_ear_fluff",
+     "cycling_uniform",
+     "extra_ears",
+     "bike_shorts",
+     "green_gloves",
+     "short_sleeves",
+     "sweat",
+     "medium_breasts"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "shiroko_(swimsuit)_(blue_archive), shiroko_(blue_archive), 1girl, wolf_ears, official_alternate_costume, animal_ear_fluff, extra_ears, competition_swimsuit, black_one-piece_swimsuit, medium_breasts, covered_navel, multicolored_swimsuit, bare_shoulders",
+    "tags": [
+     "shiroko_(swimsuit)_(blue_archive)",
+     "shiroko_(blue_archive)",
+     "1girl",
+     "wolf_ears",
+     "official_alternate_costume",
+     "animal_ear_fluff",
+     "extra_ears",
+     "competition_swimsuit",
+     "black_one-piece_swimsuit",
+     "medium_breasts",
+     "covered_navel",
+     "multicolored_swimsuit",
+     "bare_shoulders"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Izayoi Nonomi",
+  "japanese": "ノノミ",
+  "note": null,
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force",
+  "base_tag": "nonomi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "nonomi_(blue_archive),1girl,large_breasts,white_shirt,long_sleeves,collared_shirt,black_skirt,cleavage,collarbone,pleated_skirt",
+    "tags": [
+     "nonomi_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "white_shirt",
+     "long_sleeves",
+     "collared_shirt",
+     "black_skirt",
+     "cleavage",
+     "collarbone",
+     "pleated_skirt"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl, nonomi_(blue_archive), nonomi_(swimsuit)_(blue_archive), yellow_bikini, official_alternate_costume, large_breasts, navel, cleavage, side-tie_bikini_bottom, sun_hat, white_hat, collarbone, outdoors",
+    "tags": [
+     "1girl",
+     "nonomi_(blue_archive)",
+     "nonomi_(swimsuit)_(blue_archive)",
+     "yellow_bikini",
+     "official_alternate_costume",
+     "large_breasts",
+     "navel",
+     "cleavage",
+     "side-tie_bikini_bottom",
+     "sun_hat",
+     "white_hat",
+     "collarbone",
+     "outdoors"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kuromi Serika",
+  "japanese": "セリカ",
+  "note": "-",
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force",
+  "base_tag": "serika",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "serika_(blue_archive),cat_ears,1girl,animal_ear_fluff,hair_ribbon,white_shirt,collared_shirt,long_sleeves,extra_ears,pleated_skirt",
+    "tags": [
+     "serika_(blue_archive)",
+     "cat_ears",
+     "1girl",
+     "animal_ear_fluff",
+     "hair_ribbon",
+     "white_shirt",
+     "collared_shirt",
+     "long_sleeves",
+     "extra_ears",
+     "pleated_skirt"
+    ]
+   },
+   {
+    "costume": "new_year",
+    "prompt": "1girl,serika_(new_year)_(blue_archive),serika_(blue_archive),miko,cat_ears,animal_ear_fluff,official_alternate_costume,wide_sleeves,red_hakama,white_kimono,hakama_skirt,long_sleeves",
+    "tags": [
+     "1girl",
+     "serika_(new_year)_(blue_archive)",
+     "serika_(blue_archive)",
+     "miko",
+     "cat_ears",
+     "animal_ear_fluff",
+     "official_alternate_costume",
+     "wide_sleeves",
+     "red_hakama",
+     "white_kimono",
+     "hakama_skirt",
+     "long_sleeves"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "serika_(swimsuit)_(blue_archive), serika_(blue_archive), 1girl, official_alternate_costume, cat_ears, black_bikini, animal_ear_fluff, frilled_bikini, off-shoulder_bikini, navel, hair_ribbon, extra_ears, stomach, bare_shoulders, collarbone",
+    "tags": [
+     "serika_(swimsuit)_(blue_archive)",
+     "serika_(blue_archive)",
+     "1girl",
+     "official_alternate_costume",
+     "cat_ears",
+     "black_bikini",
+     "animal_ear_fluff",
+     "frilled_bikini",
+     "off-shoulder_bikini",
+     "navel",
+     "hair_ribbon",
+     "extra_ears",
+     "stomach",
+     "bare_shoulders",
+     "collarbone"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Okusora Ayane",
+  "japanese": "アヤネ",
+  "note": "-",
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force",
+  "base_tag": "ayane",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "yane_(blue_archive),1girl,pointy_ears,glasses,red-framed_eyewear,long_sleeves,collared_shirt,white_shirt,school_uniform,blue_necktie,hair_flower",
+    "tags": [
+     "yane_(blue_archive)",
+     "1girl",
+     "pointy_ears",
+     "glasses",
+     "red-framed_eyewear",
+     "long_sleeves",
+     "collared_shirt",
+     "white_shirt",
+     "school_uniform",
+     "blue_necktie",
+     "hair_flower"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Yume",
+  "japanese": "ユメ",
+  "note": null,
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force",
+  "base_tag": "yume",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "yume_(blue_archive), 1girl, large_breasts, white_shirt, huge_breasts, abydos_high_school_swimsuit, collared_shirt, cleavage, pleated_skirt, black_gloves, long_sleeves",
+    "tags": [
+     "yume_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "white_shirt",
+     "huge_breasts",
+     "abydos_high_school_swimsuit",
+     "collared_shirt",
+     "cleavage",
+     "pleated_skirt",
+     "black_gloves",
+     "long_sleeves"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Hanuma Makoto",
+  "japanese": "マコト",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society",
+  "base_tag": "makoto",
+  "costumes": [
+   {
+    "costume": "dress",
+    "prompt": "1girl, makoto_(blue_archive), hair_over_one_eye, large_breasts, makoto_(dress)_(blue_archive), elbow_gloves, cleavage, halo, official_alternate_costume, black_dress, red_halo, black_gloves, peaked_cap",
+    "tags": [
+     "1girl",
+     "makoto_(blue_archive)",
+     "hair_over_one_eye",
+     "large_breasts",
+     "makoto_(dress)_(blue_archive)",
+     "elbow_gloves",
+     "cleavage",
+     "halo",
+     "official_alternate_costume",
+     "black_dress",
+     "red_halo",
+     "black_gloves",
+     "peaked_cap"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Satsuki",
+  "japanese": "サツキ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society",
+  "base_tag": "satsuki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,satsuki_(blue_archive),mole_on_breast,cleavage,black_gloves,large_breasts,red_necktie,long_sleeves,red_thighhighs,red_bra",
+    "tags": [
+     "1girl",
+     "satsuki_(blue_archive)",
+     "mole_on_breast",
+     "cleavage",
+     "black_gloves",
+     "large_breasts",
+     "red_necktie",
+     "long_sleeves",
+     "red_thighhighs",
+     "red_bra"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Natsume Iroha",
+  "japanese": "イロハ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society",
+  "base_tag": "iroha",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "iroha_(blue_archive), 1girl, long_sleeves, peaked_cap, red_necktie, black_hat, black_shirt, red_armband, collared_shirt, blue_halo, black_skirt, black_coat",
+    "tags": [
+     "iroha_(blue_archive)",
+     "1girl",
+     "long_sleeves",
+     "peaked_cap",
+     "red_necktie",
+     "black_hat",
+     "black_shirt",
+     "red_armband",
+     "collared_shirt",
+     "blue_halo",
+     "black_skirt",
+     "black_coat"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Tanga Ibuki",
+  "japanese": "イブキ",
+  "note": "?",
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society",
+  "base_tag": "ibuki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,ibuki_(blue_archive),yellow_halo,demon_wings,black_dress,black_wings,white_shirt,sleeves_past_fingers,black_coat,collared_shirt,pinafore_dress",
+    "tags": [
+     "1girl",
+     "ibuki_(blue_archive)",
+     "yellow_halo",
+     "demon_wings",
+     "black_dress",
+     "black_wings",
+     "white_shirt",
+     "sleeves_past_fingers",
+     "black_coat",
+     "collared_shirt",
+     "pinafore_dress"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Motomiya Chiaki",
+  "japanese": "元宮チアキ",
+  "note": "!",
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society",
+  "base_tag": "chiaki",
+  "costumes": []
+ },
+ {
+  "character": "Sorasaki Hina",
+  "japanese": "ヒナ",
+  "note": "-",
+  "school": "Gehenna Academy",
+  "section": "Prefect Team",
+  "base_tag": "hina",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "hina_(blue_archive),1girl,demon_wings,long_sleeves,small_breasts,hairclip,black_skirt,demon_girl,black_gloves,white_shirt",
+    "tags": [
+     "hina_(blue_archive)",
+     "1girl",
+     "demon_wings",
+     "long_sleeves",
+     "small_breasts",
+     "hairclip",
+     "black_skirt",
+     "demon_girl",
+     "black_gloves",
+     "white_shirt"
+    ]
+   },
+   {
+    "costume": "dress",
+    "prompt": "1girl,hina_(blue_archive),hina_(dress)_(blue_archive),official_alternate_costume,elbow_gloves,purple_dress,purple_gloves,strapless_dress,official_alternate_hairstyle,necklace,dangle_earrings,demon_wings,pendant,bare_shoulders",
+    "tags": [
+     "1girl",
+     "hina_(blue_archive)",
+     "hina_(dress)_(blue_archive)",
+     "official_alternate_costume",
+     "elbow_gloves",
+     "purple_dress",
+     "purple_gloves",
+     "strapless_dress",
+     "official_alternate_hairstyle",
+     "necklace",
+     "dangle_earrings",
+     "demon_wings",
+     "pendant",
+     "bare_shoulders"
+    ]
+   },
+   {
+    "costume": "pajamas",
+    "prompt": "hina_(blue_archive),hina_(pajamas)_(blue_archive),1girl,pink_pajamas,long_sleeves,polka_dot_pajamas,official_alternate_costume,demon_girl,sidelocks,yellow_cardigan,demon_wings",
+    "tags": [
+     "hina_(blue_archive)",
+     "hina_(pajamas)_(blue_archive)",
+     "1girl",
+     "pink_pajamas",
+     "long_sleeves",
+     "polka_dot_pajamas",
+     "official_alternate_costume",
+     "demon_girl",
+     "sidelocks",
+     "yellow_cardigan",
+     "demon_wings"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Amau Ako",
+  "japanese": "アコ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Prefect Team",
+  "base_tag": "ako",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "ako_(blue_archive),1girl,large_breasts,long_sleeves,neck_bell,black_hairband,white_shirt,black_thighhighs,black_gloves,black_skirt,blue_jacket",
+    "tags": [
+     "ako_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "long_sleeves",
+     "neck_bell",
+     "black_hairband",
+     "white_shirt",
+     "black_thighhighs",
+     "black_gloves",
+     "black_skirt",
+     "blue_jacket"
+    ]
+   },
+   {
+    "costume": "dress",
+    "prompt": "1girl,ako_(blue_archive),ako_(dress)_(blue_archive),official_alternate_costume,large_breasts,blue_dress,sleeveless_dress,backless_dress,bare_shoulders,cleavage,plunging_neckline,earrings",
+    "tags": [
+     "1girl",
+     "ako_(blue_archive)",
+     "ako_(dress)_(blue_archive)",
+     "official_alternate_costume",
+     "large_breasts",
+     "blue_dress",
+     "sleeveless_dress",
+     "backless_dress",
+     "bare_shoulders",
+     "cleavage",
+     "plunging_neckline",
+     "earrings"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Shiromi Iori",
+  "japanese": "イオリ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Prefect Team",
+  "base_tag": "iori",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "iori_(blue_archive),1girl,pointy_ears,hair_over_one_eye,white_shirt,black_gloves,hair_ribbon,black_skirt,long_sleeves,black_necktie,small_breasts,collared_shirt",
+    "tags": [
+     "iori_(blue_archive)",
+     "1girl",
+     "pointy_ears",
+     "hair_over_one_eye",
+     "white_shirt",
+     "black_gloves",
+     "hair_ribbon",
+     "black_skirt",
+     "long_sleeves",
+     "black_necktie",
+     "small_breasts",
+     "collared_shirt"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,iori_(blue_archive),iori_(swimsuit)_(blue_archive),black_bikini,official_alternate_costume,hair_over_one_eye,pointy_ears,sunglasses,eyewear_on_head,black_gloves,navel,multi-strapped_bikini_bottom,thigh_strap,black_choker,side-tie_bikini_bottom",
+    "tags": [
+     "1girl",
+     "iori_(blue_archive)",
+     "iori_(swimsuit)_(blue_archive)",
+     "black_bikini",
+     "official_alternate_costume",
+     "hair_over_one_eye",
+     "pointy_ears",
+     "sunglasses",
+     "eyewear_on_head",
+     "black_gloves",
+     "navel",
+     "multi-strapped_bikini_bottom",
+     "thigh_strap",
+     "black_choker",
+     "side-tie_bikini_bottom"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Hinomiya Chinatsu",
+  "japanese": "チナツ",
+  "note": "-",
+  "school": "Gehenna Academy",
+  "section": "Prefect Team",
+  "base_tag": "chinatsu",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "chinatsu_(blue_archive),1girl,pointy_ears,large_breasts,glasses,long_sleeves,white_shirt,red_pantyhose,cleavage,collared_shirt,onsen,no_eyewear",
+    "tags": [
+     "chinatsu_(blue_archive)",
+     "1girl",
+     "pointy_ears",
+     "large_breasts",
+     "glasses",
+     "long_sleeves",
+     "white_shirt",
+     "red_pantyhose",
+     "cleavage",
+     "collared_shirt",
+     "onsen",
+     "no_eyewear"
+    ]
+   },
+   {
+    "costume": "hot_spring",
+    "prompt": "1girl, chinatsu_(hot_spring)_(blue_archive), chinatsu_(blue_archive), pointy_ears, large_breasts, glasses, onsen, cleavage, collarbone, white_kimono, no_eyewear, sitting, black_hairband",
+    "tags": [
+     "1girl",
+     "chinatsu_(hot_spring)_(blue_archive)",
+     "chinatsu_(blue_archive)",
+     "pointy_ears",
+     "large_breasts",
+     "glasses",
+     "onsen",
+     "cleavage",
+     "collarbone",
+     "white_kimono",
+     "no_eyewear",
+     "sitting",
+     "black_hairband"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Rikuhachima Aru",
+  "japanese": "アル",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Problem Solver 68",
+  "base_tag": "aru",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "aru_(blue_archive),1girl,large_breasts,white_shirt,white_gloves,black_skirt,long_sleeves,collared_shirt,neck_ribbon,coat_on_shouldersd",
+    "tags": [
+     "aru_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "white_shirt",
+     "white_gloves",
+     "black_skirt",
+     "long_sleeves",
+     "collared_shirt",
+     "neck_ribbon",
+     "coat_on_shouldersd"
+    ]
+   },
+   {
+    "costume": "dress",
+    "prompt": "1girl,aru_(dress)_(blue_archive),aru_(blue_archive),red_dress,official_alternate_costume,white_gloves,large_breasts,cleavage,earrings,necklace,coat_on_shoulders,red_coat",
+    "tags": [
+     "1girl",
+     "aru_(dress)_(blue_archive)",
+     "aru_(blue_archive)",
+     "red_dress",
+     "official_alternate_costume",
+     "white_gloves",
+     "large_breasts",
+     "cleavage",
+     "earrings",
+     "necklace",
+     "coat_on_shoulders",
+     "red_coat"
+    ]
+   },
+   {
+    "costume": "new_year",
+    "prompt": "1girl,aru_(blue_archive),aru_(new_year)_(blue_archive),official_alternate_costume,hair_flower,obi,wide_sleeves,black_gloves,long_sleeves,red_kimono,fur-trimmed_kimono,floral_print",
+    "tags": [
+     "1girl",
+     "aru_(blue_archive)",
+     "aru_(new_year)_(blue_archive)",
+     "official_alternate_costume",
+     "hair_flower",
+     "obi",
+     "wide_sleeves",
+     "black_gloves",
+     "long_sleeves",
+     "red_kimono",
+     "fur-trimmed_kimono",
+     "floral_print"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Onikata Kayoko",
+  "japanese": "カヨコ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Problem Solver 68",
+  "base_tag": "kayoko",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "kayoko_(blue_archive), 1girl, long_sleeves, black_choker, single_wing, black_hoodie, demon_wings, red_skirt, ear_piercing, hood_down, small_breasts, earclip",
+    "tags": [
+     "kayoko_(blue_archive)",
+     "1girl",
+     "long_sleeves",
+     "black_choker",
+     "single_wing",
+     "black_hoodie",
+     "demon_wings",
+     "red_skirt",
+     "ear_piercing",
+     "hood_down",
+     "small_breasts",
+     "earclip"
+    ]
+   },
+   {
+    "costume": "dress",
+    "prompt": "1girl,kayoko_(blue_archive),kayoko_(dress)_(blue_archive),official_alternate_costume,black_dress,black_choker,ear_piercing,long_sleeves,grey_jacket,single_wing,small_breasts,collarbone",
+    "tags": [
+     "1girl",
+     "kayoko_(blue_archive)",
+     "kayoko_(dress)_(blue_archive)",
+     "official_alternate_costume",
+     "black_dress",
+     "black_choker",
+     "ear_piercing",
+     "long_sleeves",
+     "grey_jacket",
+     "single_wing",
+     "small_breasts",
+     "collarbone"
+    ]
+   },
+   {
+    "costume": "new_year",
+    "prompt": "1girl, kayoko_(blue_archive), kayoko_(new_year)_(blue_archive), black_kimono, official_alternate_costume, obi, hair_flower, hairclip, black_choker, long_sleeves, wide_sleeves, ear_piercing",
+    "tags": [
+     "1girl",
+     "kayoko_(blue_archive)",
+     "kayoko_(new_year)_(blue_archive)",
+     "black_kimono",
+     "official_alternate_costume",
+     "obi",
+     "hair_flower",
+     "hairclip",
+     "black_choker",
+     "long_sleeves",
+     "wide_sleeves",
+     "ear_piercing"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Asagi Mutsuki",
+  "japanese": "ムツキ",
+  "note": "-",
+  "school": "Gehenna Academy",
+  "section": "Problem Solver 68",
+  "base_tag": "mutsuki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "mutsuki_(blue_archive),1girl,pointy_ears,red_skirt,short_sleeves,grin,hair_scrunchie,small_breasts,black_scrunchie,black_shirt",
+    "tags": [
+     "mutsuki_(blue_archive)",
+     "1girl",
+     "pointy_ears",
+     "red_skirt",
+     "short_sleeves",
+     "grin",
+     "hair_scrunchie",
+     "small_breasts",
+     "black_scrunchie",
+     "black_shirt"
+    ]
+   },
+   {
+    "costume": "dress",
+    "prompt": "1girl,mutsuki_(blue_archive),mutsuki_(dress)_(blue_archive),official_alternate_costume,red_dress,pointy_ears,sleeveless_dress,small_breasts,fishnet_pantyhose,black_hairband,black_choker,earrings",
+    "tags": [
+     "1girl",
+     "mutsuki_(blue_archive)",
+     "mutsuki_(dress)_(blue_archive)",
+     "official_alternate_costume",
+     "red_dress",
+     "pointy_ears",
+     "sleeveless_dress",
+     "small_breasts",
+     "fishnet_pantyhose",
+     "black_hairband",
+     "black_choker",
+     "earrings"
+    ]
+   },
+   {
+    "costume": "new_year",
+    "prompt": "1girl,mutsuki_(blue_archive),mutsuki_(new_year)_(blue_archive),hair_flower,white_kimono,wide_sleeves,long_sleeves,obi,official_alternate_costume,grin,pink_flower,floral_print,pointy_ears",
+    "tags": [
+     "1girl",
+     "mutsuki_(blue_archive)",
+     "mutsuki_(new_year)_(blue_archive)",
+     "hair_flower",
+     "white_kimono",
+     "wide_sleeves",
+     "long_sleeves",
+     "obi",
+     "official_alternate_costume",
+     "grin",
+     "pink_flower",
+     "floral_print",
+     "pointy_ears"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Igusa Haruka",
+  "japanese": "ハルカ",
+  "note": "-",
+  "school": "Gehenna Academy",
+  "section": "Problem Solver 68",
+  "base_tag": "haruka",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "haruka_(blue_archive),1girl,hairclip,garrison_cap,long_sleeves,juliet_sleeves,black_skirt,pleated_skirt,alternate_costume,small_breasts",
+    "tags": [
+     "haruka_(blue_archive)",
+     "1girl",
+     "hairclip",
+     "garrison_cap",
+     "long_sleeves",
+     "juliet_sleeves",
+     "black_skirt",
+     "pleated_skirt",
+     "alternate_costume",
+     "small_breasts"
+    ]
+   },
+   {
+    "costume": "new_year",
+    "prompt": "1girl,haruka_(blue_archive),haruka_(new_year)_(blue_archive),official_alternate_costume,purple_kimono,hair_flower,floral_print,wide_sleeves,long_sleeves,purple_hairband,obi,frilled_kimono",
+    "tags": [
+     "1girl",
+     "haruka_(blue_archive)",
+     "haruka_(new_year)_(blue_archive)",
+     "official_alternate_costume",
+     "purple_kimono",
+     "hair_flower",
+     "floral_print",
+     "wide_sleeves",
+     "long_sleeves",
+     "purple_hairband",
+     "obi",
+     "frilled_kimono"
+    ]
+   },
+   {
+    "costume": "suit",
+    "prompt": "1girl, haruka_(suit)_(blue_archive), haruka_(blue_archive), white_shirt, black_vest, official_alternate_costume, long_sleeves, red_necktie, collared_shirt, black_pants, hairclip",
+    "tags": [
+     "1girl",
+     "haruka_(suit)_(blue_archive)",
+     "haruka_(blue_archive)",
+     "white_shirt",
+     "black_vest",
+     "official_alternate_costume",
+     "long_sleeves",
+     "red_necktie",
+     "collared_shirt",
+     "black_pants",
+     "hairclip"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kurodate Haruna",
+  "japanese": "ハルナ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "haruna",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "haruna_(blue_archive),1girl,single_wing,white_shirt,demon_wings,large_breasts,long_sleeves,black_skirt,black_wings,black_necktie,black_pantyhose,collared_shirt",
+    "tags": [
+     "haruna_(blue_archive)",
+     "1girl",
+     "single_wing",
+     "white_shirt",
+     "demon_wings",
+     "large_breasts",
+     "long_sleeves",
+     "black_skirt",
+     "black_wings",
+     "black_necktie",
+     "black_pantyhose",
+     "collared_shirt"
+    ]
+   },
+   {
+    "costume": "new_year",
+    "prompt": "1girl,haruna_(blue_archive),haruna_(new_year)_(blue_archive),official_alternate_costume,hair_flower,wide_sleeves,long_sleeves,obi,blue_flower,single_wing,fur-trimmed_kimono,purple_kimono,floral_print",
+    "tags": [
+     "1girl",
+     "haruna_(blue_archive)",
+     "haruna_(new_year)_(blue_archive)",
+     "official_alternate_costume",
+     "hair_flower",
+     "wide_sleeves",
+     "long_sleeves",
+     "obi",
+     "blue_flower",
+     "single_wing",
+     "fur-trimmed_kimono",
+     "purple_kimono",
+     "floral_print"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "irl,haruna_(swimsuit)_(blue_archive),haruna_(blue_archive),official_alternate_costume,white_one-piece_swimsuit,cleavage,casual_one-piece_swimsuit,large_breasts,collarbone,single_wing,covered_navel,demon_wings,medium_breasts",
+    "tags": [
+     "irl",
+     "haruna_(swimsuit)_(blue_archive)",
+     "haruna_(blue_archive)",
+     "official_alternate_costume",
+     "white_one-piece_swimsuit",
+     "cleavage",
+     "casual_one-piece_swimsuit",
+     "large_breasts",
+     "collarbone",
+     "single_wing",
+     "covered_navel",
+     "demon_wings",
+     "medium_breasts"
+    ]
+   },
+   {
+    "costume": "track",
+    "prompt": "1girl,official_alternate_costume,haruna_(blue_archive),haruna_(track)_(blue_archive),gym_uniform,eyewear_on_head,red_buruma,white_shirt,large_breasts,single_wing,gym_shirt,short_sleeves,black_wings,track_jacket",
+    "tags": [
+     "1girl",
+     "official_alternate_costume",
+     "haruna_(blue_archive)",
+     "haruna_(track)_(blue_archive)",
+     "gym_uniform",
+     "eyewear_on_head",
+     "red_buruma",
+     "white_shirt",
+     "large_breasts",
+     "single_wing",
+     "gym_shirt",
+     "short_sleeves",
+     "black_wings",
+     "track_jacket"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Wanibuchi Akari",
+  "japanese": "アカリ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "akari",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, akari_(blue_archive), large_breasts, halo, black_gloves, long_sleeves, blue_halo, pink_pupils, official_alternate_costume",
+    "tags": [
+     "1girl",
+     "akari_(blue_archive)",
+     "large_breasts",
+     "halo",
+     "black_gloves",
+     "long_sleeves",
+     "blue_halo",
+     "pink_pupils",
+     "official_alternate_costume"
+    ]
+   },
+   {
+    "costume": "new_year",
+    "prompt": "akari_(new_year)_(blue_archive), 1girl, akari_(blue_archive), official_alternate_costume, black_kimono, large_breasts, long_sleeves, wide_sleeves, black_gloves, obi, collarbone",
+    "tags": [
+     "akari_(new_year)_(blue_archive)",
+     "1girl",
+     "akari_(blue_archive)",
+     "official_alternate_costume",
+     "black_kimono",
+     "large_breasts",
+     "long_sleeves",
+     "wide_sleeves",
+     "black_gloves",
+     "obi",
+     "collarbone"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Shishidō Izumi",
+  "japanese": "イズミ",
+  "note": "?",
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "izumi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "izumi_(blue_archive),1girl,ahoge,large_breasts,long_hair,hairclip,halo,horns,yellow_eyes,grey_hair,,light_brown_hair,holding_food,brown_eyes",
+    "tags": [
+     "izumi_(blue_archive)",
+     "1girl",
+     "ahoge",
+     "large_breasts",
+     "long_hair",
+     "hairclip",
+     "halo",
+     "horns",
+     "yellow_eyes",
+     "grey_hair",
+     "light_brown_hair",
+     "holding_food",
+     "brown_eyes"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,izumi_(swimsuit)_(blue_archive),izumi_(blue_archive),red_bikini,large_breasts,official_alternate_costume,hairclip,cleavage,navel,side-tie_bikini_bottom,wrist_scrunchie,straw_hat,string_bikini,stomach",
+    "tags": [
+     "1girl",
+     "izumi_(swimsuit)_(blue_archive)",
+     "izumi_(blue_archive)",
+     "red_bikini",
+     "large_breasts",
+     "official_alternate_costume",
+     "hairclip",
+     "cleavage",
+     "navel",
+     "side-tie_bikini_bottom",
+     "wrist_scrunchie",
+     "straw_hat",
+     "string_bikini",
+     "stomach"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Akashi Junko",
+  "japanese": "ジュンコ",
+  "note": "-",
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "junko",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,junko_(blue_archive),halo,demon_wings,short_sleeves,low_wings,j,hair_ribbon,sidelocks,red_necktie",
+    "tags": [
+     "1girl",
+     "junko_(blue_archive)",
+     "halo",
+     "demon_wings",
+     "short_sleeves",
+     "low_wings",
+     "j",
+     "hair_ribbon",
+     "sidelocks",
+     "red_necktie"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Aikiyo Fuuka",
+  "japanese": "フウカ",
+  "note": "-",
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "fuuka",
+  "costumes": [
+   {
+    "costume": "new_year",
+    "prompt": "1girl, fuuka_(blue_archive), halo, long_sleeves, head_scarf, white_apron, fuuka_(new_year)_(blue_archive), official_alternate_costume, hair_flower, wide_sleeves",
+    "tags": [
+     "1girl",
+     "fuuka_(blue_archive)",
+     "halo",
+     "long_sleeves",
+     "head_scarf",
+     "white_apron",
+     "fuuka_(new_year)_(blue_archive)",
+     "official_alternate_costume",
+     "hair_flower",
+     "wide_sleeves"
+    ]
+   },
+   {
+    "costume": "new_year",
+    "prompt": "1girl,fuuka_(blue_archive),fuuka_(new_year)_(blue_archive),official_alternate_costume,hair_flower,wide_sleeves,long_sleeves,obi,pink_kimono,white_kimono,pink_flower",
+    "tags": [
+     "1girl",
+     "fuuka_(blue_archive)",
+     "fuuka_(new_year)_(blue_archive)",
+     "official_alternate_costume",
+     "hair_flower",
+     "wide_sleeves",
+     "long_sleeves",
+     "obi",
+     "pink_kimono",
+     "white_kimono",
+     "pink_flower"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Ushimaki Juri",
+  "japanese": "ジュリ",
+  "note": "?",
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "juri",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,juri_(blue_archive),halo,white_apron,large_breasts,head_scarf,mole_under_eye,long_sleeves,demon_girl",
+    "tags": [
+     "1girl",
+     "juri_(blue_archive)",
+     "halo",
+     "white_apron",
+     "large_breasts",
+     "head_scarf",
+     "mole_under_eye",
+     "long_sleeves",
+     "demon_girl"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Himuro Sena",
+  "japanese": "セナ",
+  "note": "?",
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "sena",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,sena_(blue_archive),nurse_cap,halo,black_gloves,large_breasts,blue_dress,short_sleeves,armband,white_apron,waist_apron,white_hat",
+    "tags": [
+     "1girl",
+     "sena_(blue_archive)",
+     "nurse_cap",
+     "halo",
+     "black_gloves",
+     "large_breasts",
+     "blue_dress",
+     "short_sleeves",
+     "armband",
+     "white_apron",
+     "waist_apron",
+     "white_hat"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kinugawa Kasumi",
+  "japanese": "カスミ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "kasumi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,kasumi_(blue_archive),hair_intakes,black_shorts,lab_coat,white_coat,collared_shirt,red_halo,sleeves_past_fingers,shirt_tucked_in",
+    "tags": [
+     "1girl",
+     "kasumi_(blue_archive)",
+     "hair_intakes",
+     "black_shorts",
+     "lab_coat",
+     "white_coat",
+     "collared_shirt",
+     "red_halo",
+     "sleeves_past_fingers",
+     "shirt_tucked_in"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Shimokura Megu",
+  "japanese": "メグ",
+  "note": "?",
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "megu",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, megu_(blue_archive), large_breasts, cleavage, halo, goggles_on_head, pleated_skirt, black_skirt, collarbone, bare_shoulders, white_shirt",
+    "tags": [
+     "1girl",
+     "megu_(blue_archive)",
+     "large_breasts",
+     "cleavage",
+     "halo",
+     "goggles_on_head",
+     "pleated_skirt",
+     "black_skirt",
+     "collarbone",
+     "bare_shoulders",
+     "white_shirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Hatami Erika",
+  "japanese": "エリカ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "erika",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,erika_(blue_archive),black_shirt,red_necktie,black_gloves,black_skirt,collared_shirt,pleated_skirt,small_breasts,collarbone",
+    "tags": [
+     "1girl",
+     "erika_(blue_archive)",
+     "black_shirt",
+     "red_necktie",
+     "black_gloves",
+     "black_skirt",
+     "collared_shirt",
+     "pleated_skirt",
+     "small_breasts",
+     "collarbone"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kirara",
+  "japanese": "キララ",
+  "note": null,
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society",
+  "base_tag": "kirara",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,kirara_(blue_archive),cleavage,large_breasts,black_choker,white_shirt,black_skirt,thigh_strap,necklace,nail_polish,fang",
+    "tags": [
+     "1girl",
+     "kirara_(blue_archive)",
+     "cleavage",
+     "large_breasts",
+     "black_choker",
+     "white_shirt",
+     "black_skirt",
+     "thigh_strap",
+     "necklace",
+     "nail_polish",
+     "fang"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kirifuji Nagisa",
+  "japanese": "ナギサ",
+  "note": null,
+  "school": "Tea Party",
+  "section": null,
+  "base_tag": "nagisa",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "nagisa_(blue_archive),1girl,hair_flower,white_wings,halo,feathered_wings,angel_wings,white_dress,long_sleeves,white_flower,black_pantyhose",
+    "tags": [
+     "nagisa_(blue_archive)",
+     "1girl",
+     "hair_flower",
+     "white_wings",
+     "halo",
+     "feathered_wings",
+     "angel_wings",
+     "white_dress",
+     "long_sleeves",
+     "white_flower",
+     "black_pantyhose"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Misono Mika",
+  "japanese": "ミカ",
+  "note": null,
+  "school": "Tea Party",
+  "section": null,
+  "base_tag": "mika",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,mika_(blue_archive),large_breasts,halo,highres,white_dress,double-breasted,knee_up,white_capelet,pleated_dress,white_wings,white_sailor_collar,feathered_wings,low_wings,layered_dress,white_pantyhose",
+    "tags": [
+     "1girl",
+     "mika_(blue_archive)",
+     "large_breasts",
+     "halo",
+     "highres",
+     "white_dress",
+     "double-breasted",
+     "knee_up",
+     "white_capelet",
+     "pleated_dress",
+     "white_wings",
+     "white_sailor_collar",
+     "feathered_wings",
+     "low_wings",
+     "layered_dress",
+     "white_pantyhose"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Yurizono Seia",
+  "japanese": "百合園セイア",
+  "note": null,
+  "school": "Tea Party",
+  "section": null,
+  "base_tag": "seia",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "seia_(blue_archive), 1girl, fox_ears, animal_ear_fluff, white_dress, sleeves_past_fingers, detached_sleeves, white_sleeves, bare_shoulders, white_pantyhose, vertical-striped_clothes",
+    "tags": [
+     "seia_(blue_archive)",
+     "1girl",
+     "fox_ears",
+     "animal_ear_fluff",
+     "white_dress",
+     "sleeves_past_fingers",
+     "detached_sleeves",
+     "white_sleeves",
+     "bare_shoulders",
+     "white_pantyhose",
+     "vertical-striped_clothes"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kenzaki Tsurugi",
+  "japanese": "ツルギ",
+  "note": null,
+  "school": "Justice Task Force",
+  "section": null,
+  "base_tag": "tsurugi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "tsurugi_(blue_archive), 1girl, black_wings, large_breasts, cleavage, black_serafuku, collarbone, long_sleeves, black_skirt, low_wings",
+    "tags": [
+     "tsurugi_(blue_archive)",
+     "1girl",
+     "black_wings",
+     "large_breasts",
+     "cleavage",
+     "black_serafuku",
+     "collarbone",
+     "long_sleeves",
+     "black_skirt",
+     "low_wings"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "tsurugi_(swimsuit)_(blue_archive), tsurugi_(blue_archive), black_bikini, 1girl, large_breasts, cleavage, official_alternate_costume, black_wings, navel, criss-cross_halter, collarbone, hair_flower, bare_shoulders, water",
+    "tags": [
+     "tsurugi_(swimsuit)_(blue_archive)",
+     "tsurugi_(blue_archive)",
+     "black_bikini",
+     "1girl",
+     "large_breasts",
+     "cleavage",
+     "official_alternate_costume",
+     "black_wings",
+     "navel",
+     "criss-cross_halter",
+     "collarbone",
+     "hair_flower",
+     "bare_shoulders",
+     "water"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Hanekawa Hasumi",
+  "japanese": "ハスミ",
+  "note": "-",
+  "school": "Justice Task Force",
+  "section": null,
+  "base_tag": "hasumi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "hasumi_(blue_archive),1girl,black_wings,large_breasts,mole_under_eye,feathered_wings,huge_breasts,black_choker,navel,alternate_costume,long_sleeves,cleavage,black_gloves",
+    "tags": [
+     "hasumi_(blue_archive)",
+     "1girl",
+     "black_wings",
+     "large_breasts",
+     "mole_under_eye",
+     "feathered_wings",
+     "huge_breasts",
+     "black_choker",
+     "navel",
+     "alternate_costume",
+     "long_sleeves",
+     "cleavage",
+     "black_gloves"
+    ]
+   },
+   {
+    "costume": "track",
+    "prompt": "hasumi_(blue_archive),hasumi_(track)_(blue_archive),1girl,official_alternate_costume,black_wings,white_shirt,gym_uniform,black_choker,mole_under_eye,track_jacket,feathered_wings,huge_breasts,large_breasts,gym_shirt",
+    "tags": [
+     "hasumi_(blue_archive)",
+     "hasumi_(track)_(blue_archive)",
+     "1girl",
+     "official_alternate_costume",
+     "black_wings",
+     "white_shirt",
+     "gym_uniform",
+     "black_choker",
+     "mole_under_eye",
+     "track_jacket",
+     "feathered_wings",
+     "huge_breasts",
+     "large_breasts",
+     "gym_shirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Shizuyama Mashiro",
+  "japanese": "マシロ",
+  "note": null,
+  "school": "Justice Task Force",
+  "section": null,
+  "base_tag": "mashiro",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "mashiro_(blue_archive),1girl,red_halo,winged_halo,black_wings,feathered_wings,black_serafuku,long_sleeves,black_choker,black_skirt,low_wings",
+    "tags": [
+     "mashiro_(blue_archive)",
+     "1girl",
+     "red_halo",
+     "winged_halo",
+     "black_wings",
+     "feathered_wings",
+     "black_serafuku",
+     "long_sleeves",
+     "black_choker",
+     "black_skirt",
+     "low_wings"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "mashiro_(swimsuit)_(blue_archive),mashiro_(blue_archive),1girl,black_bikini,black_wings,white_hairband,frilled_bikini,official_alternate_costume,navel,collarbone,pink_jacket,holding_food,popsicle,bare_shoulders,off_shoulder",
+    "tags": [
+     "mashiro_(swimsuit)_(blue_archive)",
+     "mashiro_(blue_archive)",
+     "1girl",
+     "black_bikini",
+     "black_wings",
+     "white_hairband",
+     "frilled_bikini",
+     "official_alternate_costume",
+     "navel",
+     "collarbone",
+     "pink_jacket",
+     "holding_food",
+     "popsicle",
+     "bare_shoulders",
+     "off_shoulder"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Ichika",
+  "japanese": "イチカ",
+  "note": null,
+  "school": "Justice Task Force",
+  "section": null,
+  "base_tag": "ichika",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, ichika_(blue_archive), hairclip, thighs, navel, absurdres, highres, black_gloves, black_serafuku, black_shirt, armband, low_wings, pleated_skirt, long_sleeves, red_halo, black_skirt, black_choker",
+    "tags": [
+     "1girl",
+     "ichika_(blue_archive)",
+     "hairclip",
+     "thighs",
+     "navel",
+     "absurdres",
+     "highres",
+     "black_gloves",
+     "black_serafuku",
+     "black_shirt",
+     "armband",
+     "low_wings",
+     "pleated_skirt",
+     "long_sleeves",
+     "red_halo",
+     "black_skirt",
+     "black_choker"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Utazumi Sakurako",
+  "japanese": "サクラコ",
+  "note": null,
+  "school": "Sisterhood",
+  "section": null,
+  "base_tag": "sakurako",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,sakurako_(blue_archive),nun,habit,halo,black_thighhighs,justina_follower_(blue_archive),large_breasts,black_leotard,highleg_leotard,black_gloves,latex_leotard",
+    "tags": [
+     "1girl",
+     "sakurako_(blue_archive)",
+     "nun",
+     "habit",
+     "halo",
+     "black_thighhighs",
+     "justina_follower_(blue_archive)",
+     "large_breasts",
+     "black_leotard",
+     "highleg_leotard",
+     "black_gloves",
+     "latex_leotard"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Wakaba Hinata",
+  "japanese": "ヒナタ",
+  "note": null,
+  "school": "Sisterhood",
+  "section": null,
+  "base_tag": "hinata",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "hinata_(blue_archive),1girl,hair_over_one_eye,large_breasts,nun,habit,white_thighhighs,cleavage_cutout,cross_earrings,pelvic_curtain,long_sleeves",
+    "tags": [
+     "hinata_(blue_archive)",
+     "1girl",
+     "hair_over_one_eye",
+     "large_breasts",
+     "nun",
+     "habit",
+     "white_thighhighs",
+     "cleavage_cutout",
+     "cross_earrings",
+     "pelvic_curtain",
+     "long_sleeves"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,hinata_(swimsuit)_(blue_archive),hinata_(blue_archive),official_alternate_costume,hair_over_one_eye,large_breasts,white_one-piece_swimsuit,cleavage,casual_one-piece_swimsuit,sun_hat,collarbone,hat_flower,bare_shoulders,outdoors,black_choker",
+    "tags": [
+     "1girl",
+     "hinata_(swimsuit)_(blue_archive)",
+     "hinata_(blue_archive)",
+     "official_alternate_costume",
+     "hair_over_one_eye",
+     "large_breasts",
+     "white_one-piece_swimsuit",
+     "cleavage",
+     "casual_one-piece_swimsuit",
+     "sun_hat",
+     "collarbone",
+     "hat_flower",
+     "bare_shoulders",
+     "outdoors",
+     "black_choker"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Iochi Marī",
+  "japanese": "マリー",
+  "note": null,
+  "school": "Sisterhood",
+  "section": null,
+  "base_tag": "mari",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,mari_(blue_archive),white_flower,animal_ear_fluff,hair_flower,cat_ears,long_sleeves,animal_ear_headwear,hab",
+    "tags": [
+     "1girl",
+     "mari_(blue_archive)",
+     "white_flower",
+     "animal_ear_fluff",
+     "hair_flower",
+     "cat_ears",
+     "long_sleeves",
+     "animal_ear_headwear",
+     "hab"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,mari_(blue_archive),mari_(swimsuit)_(blue_archive),hair_flower,black_one-piece_swimsuit,frills,casual_one-piece_swimsuit,frilled_one-piece_swimsuit,animal_ear_fluff,official_alternate_costume,paw_print,small_breasts,animal_ears,white_flower",
+    "tags": [
+     "1girl",
+     "mari_(blue_archive)",
+     "mari_(swimsuit)_(blue_archive)",
+     "hair_flower",
+     "black_one-piece_swimsuit",
+     "frills",
+     "casual_one-piece_swimsuit",
+     "frilled_one-piece_swimsuit",
+     "animal_ear_fluff",
+     "official_alternate_costume",
+     "paw_print",
+     "small_breasts",
+     "animal_ears",
+     "white_flower"
+    ]
+   },
+   {
+    "costume": "track",
+    "prompt": "mari_(blue_archive),mari_(track)_(blue_archive),1girl,official_alternate_costume,animal_ear_fluff,hair_flower,white_flower,white_hairband,track_jacket,gym_uniform,white_shirt,animal_ears,long_sleeves",
+    "tags": [
+     "mari_(blue_archive)",
+     "mari_(track)_(blue_archive)",
+     "1girl",
+     "official_alternate_costume",
+     "animal_ear_fluff",
+     "hair_flower",
+     "white_flower",
+     "white_hairband",
+     "track_jacket",
+     "gym_uniform",
+     "white_shirt",
+     "animal_ears",
+     "long_sleeves"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Ajitani Hifumi",
+  "japanese": "ヒフミ",
+  "note": null,
+  "school": "Make-Up Work Club",
+  "section": null,
+  "base_tag": "hifumi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,hifumi_(blue_archive),yellow_halo,long_sleeves,white_cardigan,black_pantyhose,pleated_skirt,halo",
+    "tags": [
+     "1girl",
+     "hifumi_(blue_archive)",
+     "yellow_halo",
+     "long_sleeves",
+     "white_cardigan",
+     "black_pantyhose",
+     "pleated_skirt",
+     "halo"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,hifumi_(blue_archive),hifumi_(swimsuit)_(blue_archive),frilled_bikini,white_bikini,sunglasses,eyewear_on_head,official_alternate_costume,navel,side-tie_bikini_bottom,round_eyewear,collarbone,bare_shoulders,small_breasts",
+    "tags": [
+     "1girl",
+     "hifumi_(blue_archive)",
+     "hifumi_(swimsuit)_(blue_archive)",
+     "frilled_bikini",
+     "white_bikini",
+     "sunglasses",
+     "eyewear_on_head",
+     "official_alternate_costume",
+     "navel",
+     "side-tie_bikini_bottom",
+     "round_eyewear",
+     "collarbone",
+     "bare_shoulders",
+     "small_breasts"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Urawa Hanako",
+  "japanese": "ハナコ",
+  "note": "-",
+  "school": "Make-Up Work Club",
+  "section": null,
+  "base_tag": "hanako",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "hanako_(blue_archive),1girl,large_breasts,navel,ass,serafuku,white_skirt,blue_sailor_collar,short_sleeves,white_socks,pleated_skirt",
+    "tags": [
+     "hanako_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "navel",
+     "ass",
+     "serafuku",
+     "white_skirt",
+     "blue_sailor_collar",
+     "short_sleeves",
+     "white_socks",
+     "pleated_skirt"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "hanako_(swimsuit)_(blue_archive),hanako_(blue_archive),1girl,white_shirt,official_alternate_costume,large_breasts,cleavage,long_sleeves,hair_bow,holding_hose,collared_shirt,collarbone",
+    "tags": [
+     "hanako_(swimsuit)_(blue_archive)",
+     "hanako_(blue_archive)",
+     "1girl",
+     "white_shirt",
+     "official_alternate_costume",
+     "large_breasts",
+     "cleavage",
+     "long_sleeves",
+     "hair_bow",
+     "holding_hose",
+     "collared_shirt",
+     "collarbone"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Shirasu Azusa",
+  "japanese": "アズサ",
+  "note": "-",
+  "school": "Make-Up Work Club",
+  "section": null,
+  "base_tag": "azusa",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, azusa_(blue_archive), angel_wings, white_jacket, open_jacket, black_sailor_collar, long_sleeves, white_wings, l feathered_wings, black_dress",
+    "tags": [
+     "1girl",
+     "azusa_(blue_archive)",
+     "angel_wings",
+     "white_jacket",
+     "open_jacket",
+     "black_sailor_collar",
+     "long_sleeves",
+     "white_wings",
+     "l feathered_wings",
+     "black_dress"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,azusa_(blue_archive),azusa_(swimsuit)_(blue_archive),hair_flower,frilled_bikini,white_wings,official_alternate_costume,navel,feathered_wings,bead_necklace,purple_flower,bare_shoulders,angel_wings,small_breasts",
+    "tags": [
+     "1girl",
+     "azusa_(blue_archive)",
+     "azusa_(swimsuit)_(blue_archive)",
+     "hair_flower",
+     "frilled_bikini",
+     "white_wings",
+     "official_alternate_costume",
+     "navel",
+     "feathered_wings",
+     "bead_necklace",
+     "purple_flower",
+     "bare_shoulders",
+     "angel_wings",
+     "small_breasts"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Shimoe Koharu",
+  "japanese": "コハル",
+  "note": null,
+  "school": "Make-Up Work Club",
+  "section": null,
+  "base_tag": "koharu",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "koharu_(blue_archive),1girl,head_wings,black_wings,beret,black_hat,feathered_wings,long_sleeves,black_shirt,white_sailor_collar,low_wings,pleated_skirt",
+    "tags": [
+     "koharu_(blue_archive)",
+     "1girl",
+     "head_wings",
+     "black_wings",
+     "beret",
+     "black_hat",
+     "feathered_wings",
+     "long_sleeves",
+     "black_shirt",
+     "white_sailor_collar",
+     "low_wings",
+     "pleated_skirt"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "koharu_(blue_archive),koharu_(swimsuit)_(blue_archive),1girl,head_wings,black_bikini,black_wings,print_bikini,floral_print,official_alternate_costume,low_wings,feathered_wings,hair_bow,small_breasts,navel,black_bow",
+    "tags": [
+     "koharu_(blue_archive)",
+     "koharu_(swimsuit)_(blue_archive)",
+     "1girl",
+     "head_wings",
+     "black_bikini",
+     "black_wings",
+     "print_bikini",
+     "floral_print",
+     "official_alternate_costume",
+     "low_wings",
+     "feathered_wings",
+     "hair_bow",
+     "small_breasts",
+     "navel",
+     "black_bow"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kurimura Airi",
+  "japanese": "アイリ",
+  "note": null,
+  "school": "After-School Sweets Club",
+  "section": null,
+  "base_tag": "airi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, airi_(blue_archive), halo, long_sleeves, white_shirt, pleated_skirt, white_skirt, green_halo, white_thighhighs, holding_food",
+    "tags": [
+     "1girl",
+     "airi_(blue_archive)",
+     "halo",
+     "long_sleeves",
+     "white_shirt",
+     "pleated_skirt",
+     "white_skirt",
+     "green_halo",
+     "white_thighhighs",
+     "holding_food"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Ibaraki Yoshimi",
+  "japanese": "ヨシミ",
+  "note": "?",
+  "school": "After-School Sweets Club",
+  "section": null,
+  "base_tag": "yoshimi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,yoshimi_(blue_archive),red_jacket,halo,hair_ribbon,black_thighhighs,long_sleeves,pink_skirt,track_jacket,pleated_skirt,miniskirt",
+    "tags": [
+     "1girl",
+     "yoshimi_(blue_archive)",
+     "red_jacket",
+     "halo",
+     "hair_ribbon",
+     "black_thighhighs",
+     "long_sleeves",
+     "pink_skirt",
+     "track_jacket",
+     "pleated_skirt",
+     "miniskirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Yutori Natsu",
+  "japanese": "ナツ",
+  "note": null,
+  "school": "After-School Sweets Club",
+  "section": null,
+  "base_tag": "natsu",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, natsu_(blue_archive), long_sleeves, black_thighhighs, red_neckerchief, pleated_skirt, pink_halo, halo, black_skirt, white_cardigan, black_sailor_collar, serafuku",
+    "tags": [
+     "1girl",
+     "natsu_(blue_archive)",
+     "long_sleeves",
+     "black_thighhighs",
+     "red_neckerchief",
+     "pleated_skirt",
+     "pink_halo",
+     "halo",
+     "black_skirt",
+     "white_cardigan",
+     "black_sailor_collar",
+     "serafuku"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kyoyama Kazusa",
+  "japanese": "カズサ",
+  "note": null,
+  "school": "After-School Sweets Club",
+  "section": null,
+  "base_tag": "kazusa",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,kazusa_(blue_archive),black_choker,pink_halo,hairclip,black_jacket,long_sleeves,black_pantyhose,halo,hooded_jacket,white_skirt",
+    "tags": [
+     "1girl",
+     "kazusa_(blue_archive)",
+     "black_choker",
+     "pink_halo",
+     "hairclip",
+     "black_jacket",
+     "long_sleeves",
+     "black_pantyhose",
+     "halo",
+     "hooded_jacket",
+     "white_skirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Aomori Mine",
+  "japanese": "ミネ",
+  "note": null,
+  "school": "Remedial Knights",
+  "section": null,
+  "base_tag": "mine",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,mine_(blue_archive),nurse_cap,halo,large_breasts,white_gloves,blue_wings,twin_braids,juliet_sleeves,white_dress,hair_ribbon,pink_bowtie,feathered_wings,pink_ribbon",
+    "tags": [
+     "1girl",
+     "mine_(blue_archive)",
+     "nurse_cap",
+     "halo",
+     "large_breasts",
+     "white_gloves",
+     "blue_wings",
+     "twin_braids",
+     "juliet_sleeves",
+     "white_dress",
+     "hair_ribbon",
+     "pink_bowtie",
+     "feathered_wings",
+     "pink_ribbon"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Sumi Serina",
+  "japanese": "セリナ",
+  "note": null,
+  "school": "Remedial Knights",
+  "section": null,
+  "base_tag": "serina",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,natsu_(blue_archive),long_sleeves,black_thighhighs,red_neckerchief,pleated_skirt,pink_halo,halo,black_skirt,white_cardigan,black_sailor_collar,serafuku",
+    "tags": [
+     "1girl",
+     "natsu_(blue_archive)",
+     "long_sleeves",
+     "black_thighhighs",
+     "red_neckerchief",
+     "pleated_skirt",
+     "pink_halo",
+     "halo",
+     "black_skirt",
+     "white_cardigan",
+     "black_sailor_collar",
+     "serafuku"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Asagao Hanae",
+  "japanese": "ハナエ",
+  "note": "?",
+  "school": "Remedial Knights",
+  "section": null,
+  "base_tag": "hanae",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "hanae_(blue_archive),1girl,large_breasts,nurse_cap,hairclip,skin_fang,white_thighhighs,long_sleeves,pink_jacket",
+    "tags": [
+     "hanae_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "nurse_cap",
+     "hairclip",
+     "skin_fang",
+     "white_thighhighs",
+     "long_sleeves",
+     "pink_jacket"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kozeki Ui",
+  "japanese": "ウイ",
+  "note": null,
+  "school": "Library Committee",
+  "section": null,
+  "base_tag": "ui",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "ui_(blue_archive),1girl,long_sleeves,blue_hairband,white_sailor_collar,white_skirt,purple_hairband,black_pantyhose,blue_neckerchief,brown_cardigan,grey_cardigan",
+    "tags": [
+     "ui_(blue_archive)",
+     "1girl",
+     "long_sleeves",
+     "blue_hairband",
+     "white_sailor_collar",
+     "white_skirt",
+     "purple_hairband",
+     "black_pantyhose",
+     "blue_neckerchief",
+     "brown_cardigan",
+     "grey_cardigan"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,ui_(blue_archive),ui_(swimsuit)_(blue_archive),black_bikini,official_alternate_costume,small_breasts,navel,purple_hairband,long_sleeves,collarbone,grey_cardigan,necklace",
+    "tags": [
+     "1girl",
+     "ui_(blue_archive)",
+     "ui_(swimsuit)_(blue_archive)",
+     "black_bikini",
+     "official_alternate_costume",
+     "small_breasts",
+     "navel",
+     "purple_hairband",
+     "long_sleeves",
+     "collarbone",
+     "grey_cardigan",
+     "necklace"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Endō Shimiko",
+  "japanese": "シミコ",
+  "note": "?",
+  "school": "Library Committee",
+  "section": null,
+  "base_tag": "shimiko",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,shimiko_(blue_archive),glasses,hair_bow,halo,hairclip,long_sleeves,white_skirt,holding_book,white_shirt,book",
+    "tags": [
+     "1girl",
+     "shimiko_(blue_archive)",
+     "glasses",
+     "hair_bow",
+     "halo",
+     "hairclip",
+     "long_sleeves",
+     "white_skirt",
+     "holding_book",
+     "white_shirt",
+     "book"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Morizuki Suzumi",
+  "japanese": "スズミ",
+  "note": "?",
+  "school": "Vigilante Crew",
+  "section": null,
+  "base_tag": "suzumi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, suzumi_(blue_archive), head_wings, long_sleeves, single_head_wing, halo, grey_skirt, black_thighhighs, school_uniform, neck_ribbon, grey_jacket, red_ribbon",
+    "tags": [
+     "1girl",
+     "suzumi_(blue_archive)",
+     "head_wings",
+     "long_sleeves",
+     "single_head_wing",
+     "halo",
+     "grey_skirt",
+     "black_thighhighs",
+     "school_uniform",
+     "neck_ribbon",
+     "grey_jacket",
+     "red_ribbon"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Uzawa Reisa",
+  "japanese": "レイサ",
+  "note": null,
+  "school": "Vigilante Crew",
+  "section": null,
+  "base_tag": "reisa",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, reisa_(blue_archive), black_neckerchief, pleated_skirt, white_sailor_collar, long_sleeves, grey_skirt, grey_serafuku, pink_halo, open_jacket, black_jacket",
+    "tags": [
+     "1girl",
+     "reisa_(blue_archive)",
+     "black_neckerchief",
+     "pleated_skirt",
+     "white_sailor_collar",
+     "long_sleeves",
+     "grey_skirt",
+     "grey_serafuku",
+     "pink_halo",
+     "open_jacket",
+     "black_jacket"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Jōmae Saori",
+  "japanese": "サオリ",
+  "note": null,
+  "school": "Arius Satellite School",
+  "section": "Arius Squad",
+  "base_tag": "saori",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "saori_(blue_archive),1girl,large_breasts,navel,baseball_cap,black_shirt,sleeveless_shirt,bare_shoulders,stomach,black_hat,black_gloves,black_pants,midriff",
+    "tags": [
+     "saori_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "navel",
+     "baseball_cap",
+     "black_shirt",
+     "sleeveless_shirt",
+     "bare_shoulders",
+     "stomach",
+     "black_hat",
+     "black_gloves",
+     "black_pants",
+     "midriff"
+    ]
+   },
+   {
+    "costume": "dress",
+    "prompt": "1girl,saori_(dress)_(blue_archive),saori_(blue_archive),white_dress,elbow_gloves,white_gloves,official_alternate_costume,large_breasts,strapless_dress,white_choker,cleavage,earrings,bare_shoulders",
+    "tags": [
+     "1girl",
+     "saori_(dress)_(blue_archive)",
+     "saori_(blue_archive)",
+     "white_dress",
+     "elbow_gloves",
+     "white_gloves",
+     "official_alternate_costume",
+     "large_breasts",
+     "strapless_dress",
+     "white_choker",
+     "cleavage",
+     "earrings",
+     "bare_shoulders"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Hakari Atsuko",
+  "japanese": "アツコ",
+  "note": null,
+  "school": "Arius Satellite School",
+  "section": "Arius Squad",
+  "base_tag": "atsuko",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "atsuko_(blue_archive), halo, long_sleeves, white_jacket, hair_bow, hooded_jacket, twin_braids, black_gloves, hood_up, white_dress",
+    "tags": [
+     "atsuko_(blue_archive)",
+     "halo",
+     "long_sleeves",
+     "white_jacket",
+     "hair_bow",
+     "hooded_jacket",
+     "twin_braids",
+     "black_gloves",
+     "hood_up",
+     "white_dress"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Imashino Misaki",
+  "japanese": "ミサキ",
+  "note": null,
+  "school": "Arius Satellite School",
+  "section": "Arius Squad",
+  "base_tag": "misaki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,misaki_(blue_archive),halo,black_hoodie,bandaged_neck,long_sleeves,mask_pull,ear_piercing,black_mask,black_pants,white_jacket,hood_down",
+    "tags": [
+     "1girl",
+     "misaki_(blue_archive)",
+     "halo",
+     "black_hoodie",
+     "bandaged_neck",
+     "long_sleeves",
+     "mask_pull",
+     "ear_piercing",
+     "black_mask",
+     "black_pants",
+     "white_jacket",
+     "hood_down"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Tsuchinaga Hiyori",
+  "japanese": "ヒヨリ",
+  "note": "?",
+  "school": "Arius Satellite School",
+  "section": "Arius Squad",
+  "base_tag": "hiyori",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,hiyori_(blue_archive),hair_over_one_eye,hairclip,large_breasts,halo,long_sleeves,star_hat_ornament,navel,cabbie_hat,black_hat,white_skirt",
+    "tags": [
+     "1girl",
+     "hiyori_(blue_archive)",
+     "hair_over_one_eye",
+     "hairclip",
+     "large_breasts",
+     "halo",
+     "long_sleeves",
+     "star_hat_ornament",
+     "navel",
+     "cabbie_hat",
+     "black_hat",
+     "white_skirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Tsukatsuki Rio",
+  "japanese": "調月リオ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Seminar",
+  "base_tag": "rio",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "rio_(blue_archive), 1girl, large_breasts, alternate_costume, hairclip, cleavage, black_pantyhose, long_sleeves, navel, hairpin, white_sweater",
+    "tags": [
+     "rio_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "alternate_costume",
+     "hairclip",
+     "cleavage",
+     "black_pantyhose",
+     "long_sleeves",
+     "navel",
+     "hairpin",
+     "white_sweater"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Hayase Yuuka",
+  "japanese": "ユウカ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Seminar",
+  "base_tag": "yuuka",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "yuuka_(blue_archive), 1girl, white_shirt, large_breasts, long_sleeves, collared_shirt, blue_necktie, black_skirt, pleated_skirt, medium_breasts, white_jacket",
+    "tags": [
+     "yuuka_(blue_archive)",
+     "1girl",
+     "white_shirt",
+     "large_breasts",
+     "long_sleeves",
+     "collared_shirt",
+     "blue_necktie",
+     "black_skirt",
+     "pleated_skirt",
+     "medium_breasts",
+     "white_jacket"
+    ]
+   },
+   {
+    "costume": "track",
+    "prompt": "1girl,yuuka_(blue_archive),yuuka_(track)_(blue_archive),official_alternate_costume,black_shirt,blue_buruma,blue_jacket,short_sleeves,star_(symbol),lanyard,track_jacket,id_card,medium_breasts",
+    "tags": [
+     "1girl",
+     "yuuka_(blue_archive)",
+     "yuuka_(track)_(blue_archive)",
+     "official_alternate_costume",
+     "black_shirt",
+     "blue_buruma",
+     "blue_jacket",
+     "short_sleeves",
+     "star_(symbol)",
+     "lanyard",
+     "track_jacket",
+     "id_card",
+     "medium_breasts"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Ushio Noa",
+  "japanese": "ノア",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Seminar",
+  "base_tag": "noa",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, noa_(blue_archive), mechanical_halo, large_breasts, long_sleeves, alternate_costume, cleavage, white_shirt, white_jacket, blue_necktie",
+    "tags": [
+     "1girl",
+     "noa_(blue_archive)",
+     "mechanical_halo",
+     "large_breasts",
+     "long_sleeves",
+     "alternate_costume",
+     "cleavage",
+     "white_shirt",
+     "white_jacket",
+     "blue_necktie"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kurosaki Koyuki",
+  "japanese": "コユキ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Seminar",
+  "base_tag": "koyuki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "koyuki_(blue_archive),1girl,halo,blue_necktie,long_sleeves,blush_stickers,white_jacket,white_shirt,skin_fang,+_+,collared_shirt,black_gloves",
+    "tags": [
+     "koyuki_(blue_archive)",
+     "1girl",
+     "halo",
+     "blue_necktie",
+     "long_sleeves",
+     "blush_stickers",
+     "white_jacket",
+     "white_shirt",
+     "skin_fang",
+     "+_+",
+     "collared_shirt",
+     "black_gloves"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Mikamo Neru",
+  "japanese": "ネル",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Cleaning &amp; Clearing",
+  "base_tag": "neru",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "neru_(blue_archive),1girl,sukajan,small_breasts,maid_headdress,long_sleeves,open_jacket,white_shirt",
+    "tags": [
+     "neru_(blue_archive)",
+     "1girl",
+     "sukajan",
+     "small_breasts",
+     "maid_headdress",
+     "long_sleeves",
+     "open_jacket",
+     "white_shirt"
+    ]
+   },
+   {
+    "costume": "bunny",
+    "prompt": "neru_(bunny)_(blue_archive),1girl,neru_(blue_archive),red_leotard,playboy_bunny,fake_animal_ears,rabbit_ears,detached_collar,strapless_leotard,official_alternate_costume,mole_under_eye,small_breasts,red_bowtie,sukajan",
+    "tags": [
+     "neru_(bunny)_(blue_archive)",
+     "1girl",
+     "neru_(blue_archive)",
+     "red_leotard",
+     "playboy_bunny",
+     "fake_animal_ears",
+     "rabbit_ears",
+     "detached_collar",
+     "strapless_leotard",
+     "official_alternate_costume",
+     "mole_under_eye",
+     "small_breasts",
+     "red_bowtie",
+     "sukajan"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Ichinose Asuna",
+  "japanese": "アスナ",
+  "note": "-",
+  "school": "Millennium Science School",
+  "section": "Cleaning &amp; Clearing",
+  "base_tag": "asuna",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "asuna_(blue_archive),1girl,large_breasts,hair_over_one_eye,cleavage,hair_ribbon,grin,blue_ribbon,alternate_costume,white_shirt,white_gloves",
+    "tags": [
+     "asuna_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "hair_over_one_eye",
+     "cleavage",
+     "hair_ribbon",
+     "grin",
+     "blue_ribbon",
+     "alternate_costume",
+     "white_shirt",
+     "white_gloves"
+    ]
+   },
+   {
+    "costume": "bunny",
+    "prompt": "1girl,asuna_(bunny)_(blue_archive),asuna_(blue_archive),official_alternate_costume,fake_animal_ears,rabbit_ears,playboy_bunny,blue_leotard,detached_collar,large_breasts,white_gloves,hair_over_one_eye,strapless_leotard,cleavage,mole_on_breast,black_pantyhose",
+    "tags": [
+     "1girl",
+     "asuna_(bunny)_(blue_archive)",
+     "asuna_(blue_archive)",
+     "official_alternate_costume",
+     "fake_animal_ears",
+     "rabbit_ears",
+     "playboy_bunny",
+     "blue_leotard",
+     "detached_collar",
+     "large_breasts",
+     "white_gloves",
+     "hair_over_one_eye",
+     "strapless_leotard",
+     "cleavage",
+     "mole_on_breast",
+     "black_pantyhose"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kakudate Karin",
+  "japanese": "カリン",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Cleaning &amp; Clearing",
+  "base_tag": "karin",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, karin_(blue_archive), maid_headdress, maid_apron, solo, large_breasts, high_heels, white_gloves, white_background, white_apron, short_sleeves, black_dress, frilled_dress, white_pantyhose",
+    "tags": [
+     "1girl",
+     "karin_(blue_archive)",
+     "maid_headdress",
+     "maid_apron",
+     "solo",
+     "large_breasts",
+     "high_heels",
+     "white_gloves",
+     "white_background",
+     "white_apron",
+     "short_sleeves",
+     "black_dress",
+     "frilled_dress",
+     "white_pantyhose"
+    ]
+   },
+   {
+    "costume": "normal",
+    "prompt": "1girl, karin_(blue_archive), maid_headdress, maid_apron, solo, large_breasts, high_heels, white_gloves, white_background, white_apron, short_sleeves, black_dress, frilled_dress, white_pantyhose",
+    "tags": [
+     "1girl",
+     "karin_(blue_archive)",
+     "maid_headdress",
+     "maid_apron",
+     "solo",
+     "large_breasts",
+     "high_heels",
+     "white_gloves",
+     "white_background",
+     "white_apron",
+     "short_sleeves",
+     "black_dress",
+     "frilled_dress",
+     "white_pantyhose"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Murokasa Akane",
+  "japanese": "アカネ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Cleaning &amp; Clearing",
+  "base_tag": "akane",
+  "costumes": [
+   {
+    "costume": "bunny",
+    "prompt": "1girl, akane_(blue_archive), akane_(bunny)_(blue_archive), playboy_bunny, white_leotard, official_alternate_costume, glasses, rabbit_ears, fake_animal_ears, large_breasts, detached_collar, white_gloves, white_pantyhose, cleavage, strapless_leotard, bare_shoulders",
+    "tags": [
+     "1girl",
+     "akane_(blue_archive)",
+     "akane_(bunny)_(blue_archive)",
+     "playboy_bunny",
+     "white_leotard",
+     "official_alternate_costume",
+     "glasses",
+     "rabbit_ears",
+     "fake_animal_ears",
+     "large_breasts",
+     "detached_collar",
+     "white_gloves",
+     "white_pantyhose",
+     "cleavage",
+     "strapless_leotard",
+     "bare_shoulders"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Asuma Toki",
+  "japanese": "飛鳥馬トキ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Cleaning &amp; Clearing",
+  "base_tag": "toki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "toki_(blue_archive),1girl,medium_breasts,maid_headdress,white_thighhighs,long_sleeves,large_breasts",
+    "tags": [
+     "toki_(blue_archive)",
+     "1girl",
+     "medium_breasts",
+     "maid_headdress",
+     "white_thighhighs",
+     "long_sleeves",
+     "large_breasts"
+    ]
+   },
+   {
+    "costume": "bunny",
+    "prompt": "toki_(bunny)_(blue_archive),toki_(blue_archive),1girl,fake_animal_ears,blue_leotard,rabbit_ears,playboy_bunny,official_alternate_costume,white_thighhighs,detached_collar,strapless_leotard,medium_breasts,wrist_cuffs",
+    "tags": [
+     "toki_(bunny)_(blue_archive)",
+     "toki_(blue_archive)",
+     "1girl",
+     "fake_animal_ears",
+     "blue_leotard",
+     "rabbit_ears",
+     "playboy_bunny",
+     "official_alternate_costume",
+     "white_thighhighs",
+     "detached_collar",
+     "strapless_leotard",
+     "medium_breasts",
+     "wrist_cuffs"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Hanaoka Yuzu",
+  "japanese": "ユズ",
+  "note": "?",
+  "school": "Millennium Science School",
+  "section": "Game Development Department",
+  "base_tag": "yuzu",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, yuzu_(blue_archive), , hair_bow, long_sleeves, parted_lips, white_bow, hooded_jacket, white_jacket",
+    "tags": [
+     "1girl",
+     "yuzu_(blue_archive)",
+     "hair_bow",
+     "long_sleeves",
+     "parted_lips",
+     "white_bow",
+     "hooded_jacket",
+     "white_jacket"
+    ]
+   },
+   {
+    "costume": "maid",
+    "prompt": "1girl,yuzu_(maid)_(blue_archive),yuzu_(blue_archive),maid_headdress,official_alternate_costume,maid_apron,white_apron,black_dress,puffy_short_sleeves,frilled_apron,white_bow,hair_bow,hair_ribbon",
+    "tags": [
+     "1girl",
+     "yuzu_(maid)_(blue_archive)",
+     "yuzu_(blue_archive)",
+     "maid_headdress",
+     "official_alternate_costume",
+     "maid_apron",
+     "white_apron",
+     "black_dress",
+     "puffy_short_sleeves",
+     "frilled_apron",
+     "white_bow",
+     "hair_bow",
+     "hair_ribbon"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Saiba Momoi",
+  "japanese": "モモイ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Game Development Department",
+  "base_tag": "momoi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,momoi_(blue_archive),hair_bow,pink_halo,white_shirt,red_bow,long_sleeves,animal_ear_headphones,blue_necktie,collared_shirt,white_jacket",
+    "tags": [
+     "1girl",
+     "momoi_(blue_archive)",
+     "hair_bow",
+     "pink_halo",
+     "white_shirt",
+     "red_bow",
+     "long_sleeves",
+     "animal_ear_headphones",
+     "blue_necktie",
+     "collared_shirt",
+     "white_jacket"
+    ]
+   },
+   {
+    "costume": "maid",
+    "prompt": "1girl,momoi_(blue_archive),momoi_(maid)_(blue_archive),official_alternate_costume,maid_headdress,cat_ear_headphones,maid_apron,black_dress,white_apron,long_sleeves,white_pantyhose,frilled_apron",
+    "tags": [
+     "1girl",
+     "momoi_(blue_archive)",
+     "momoi_(maid)_(blue_archive)",
+     "official_alternate_costume",
+     "maid_headdress",
+     "cat_ear_headphones",
+     "maid_apron",
+     "black_dress",
+     "white_apron",
+     "long_sleeves",
+     "white_pantyhose",
+     "frilled_apron"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Saiba Midori",
+  "japanese": "ミドリ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Game Development Department",
+  "base_tag": "midori",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "midori_(blue_archive),1girl,hair_bow,animal_ear_headphones,blue_necktie,white_shirt,long_sleeves,cat_ear_headphones,white_jacket,collared_shirt,green_bow",
+    "tags": [
+     "midori_(blue_archive)",
+     "1girl",
+     "hair_bow",
+     "animal_ear_headphones",
+     "blue_necktie",
+     "white_shirt",
+     "long_sleeves",
+     "cat_ear_headphones",
+     "white_jacket",
+     "collared_shirt",
+     "green_bow"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Tendou Arisu",
+  "japanese": "アリス",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Game Development Department",
+  "base_tag": "aris",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "aris_(blue_archive),1girl,white_shirt,collared_shirt,blue_necktie,long_sleeves,black_skirt,pleated_skirt,black_hairband,white_jacket,open_jacket",
+    "tags": [
+     "aris_(blue_archive)",
+     "1girl",
+     "white_shirt",
+     "collared_shirt",
+     "blue_necktie",
+     "long_sleeves",
+     "black_skirt",
+     "pleated_skirt",
+     "black_hairband",
+     "white_jacket",
+     "open_jacket"
+    ]
+   },
+   {
+    "costume": "maid",
+    "prompt": "1girl,aris_(blue_archive),aris_(maid)_(blue_archive),maid_headdress,white_apron,official_alternate_costume,black_dress,maid_apron,frilled_apron,puffy_short_sleeves,white_pantyhose",
+    "tags": [
+     "1girl",
+     "aris_(blue_archive)",
+     "aris_(maid)_(blue_archive)",
+     "maid_headdress",
+     "white_apron",
+     "official_alternate_costume",
+     "black_dress",
+     "maid_apron",
+     "frilled_apron",
+     "puffy_short_sleeves",
+     "white_pantyhose"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Shiraishi Utaha",
+  "japanese": "ウタハ",
+  "note": "?",
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "utaha",
+  "costumes": []
+ },
+ {
+  "character": "Nekozuka Hibiki",
+  "japanese": "ヒビキ",
+  "note": "-",
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "hibiki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,hibiki_(blue_archive),dog_girl,boots,high_heels,absurdres,goggles_on_head,fishnet_pantyhose",
+    "tags": [
+     "1girl",
+     "hibiki_(blue_archive)",
+     "dog_girl",
+     "boots",
+     "high_heels",
+     "absurdres",
+     "goggles_on_head",
+     "fishnet_pantyhose"
+    ]
+   },
+   {
+    "costume": "cheer_squad",
+    "prompt": "hibiki_(blue_archive), hibiki_(cheer_squad)_(blue_archive), 1girl, dog_ears, official_alternate_costume, millennium_cheerleader_outfit_(blue_archive), dog_girl, eyewear_on_head, navel, holding_pom_poms, white_skirt, bare_shoulders, goggles_on_head, crop_top",
+    "tags": [
+     "hibiki_(blue_archive)",
+     "hibiki_(cheer_squad)_(blue_archive)",
+     "1girl",
+     "dog_ears",
+     "official_alternate_costume",
+     "millennium_cheerleader_outfit_(blue_archive)",
+     "dog_girl",
+     "eyewear_on_head",
+     "navel",
+     "holding_pom_poms",
+     "white_skirt",
+     "bare_shoulders",
+     "goggles_on_head",
+     "crop_top"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Toyomi Kotori",
+  "japanese": "コトリ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "kotori",
+  "costumes": [
+   {
+    "costume": "cheer_squad",
+    "prompt": "1girl, kotori_(blue_archive), kotori_(cheer_squad)_(blue_archive), navel, millennium_cheerleader_outfit_(blue_archive), large_breasts, white_skirt, cleavage, official_alternate_costume, yellow_halo, holding_pom_poms, pleated_skirt, white_gloves",
+    "tags": [
+     "1girl",
+     "kotori_(blue_archive)",
+     "kotori_(cheer_squad)_(blue_archive)",
+     "navel",
+     "millennium_cheerleader_outfit_(blue_archive)",
+     "large_breasts",
+     "white_skirt",
+     "cleavage",
+     "official_alternate_costume",
+     "yellow_halo",
+     "holding_pom_poms",
+     "pleated_skirt",
+     "white_gloves"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kagami Chihiro",
+  "japanese": "チヒロ",
+  "note": "?",
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "chihiro",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,chihiro_(blue_archive),halo,glasses,large_breasts,white_shirt,long_sleeves,blue_necktie,blue-framed_eyewear,open_jacket,collared_shirt",
+    "tags": [
+     "1girl",
+     "chihiro_(blue_archive)",
+     "halo",
+     "glasses",
+     "large_breasts",
+     "white_shirt",
+     "long_sleeves",
+     "blue_necktie",
+     "blue-framed_eyewear",
+     "open_jacket",
+     "collared_shirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Otose Kotama",
+  "japanese": "コタマ",
+  "note": "?",
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "kotama",
+  "costumes": [
+   {
+    "costume": "camp",
+    "prompt": "1girl,kotama_(blue_archive),glasses,long_sleeves,black-framed_eyewear,open_jacket,hairclip,kotama_(camp)_(blue_archive),halo,purple_halo,official_alternate_costume,yellow_jacket,black_pantyhose",
+    "tags": [
+     "1girl",
+     "kotama_(blue_archive)",
+     "glasses",
+     "long_sleeves",
+     "black-framed_eyewear",
+     "open_jacket",
+     "hairclip",
+     "kotama_(camp)_(blue_archive)",
+     "halo",
+     "purple_halo",
+     "official_alternate_costume",
+     "yellow_jacket",
+     "black_pantyhose"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Omagari Hare",
+  "japanese": "ハレ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "hare",
+  "costumes": [
+   {
+    "costume": "camp",
+    "prompt": "1girl,hare_(blue_archive),long_sleeves,halo,hare_(camp)_(blue_archive),green_jacket,official_alternate_costume,white_hat,hood_down,black_scarf,open_jacket",
+    "tags": [
+     "1girl",
+     "hare_(blue_archive)",
+     "long_sleeves",
+     "halo",
+     "hare_(camp)_(blue_archive)",
+     "green_jacket",
+     "official_alternate_costume",
+     "white_hat",
+     "hood_down",
+     "black_scarf",
+     "open_jacket"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Konuri Maki",
+  "japanese": "マキ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "maki",
+  "costumes": [
+   {
+    "costume": "camp",
+    "prompt": "1girl,maki_(blue_archive),maki_(camp)_(blue_archive),official_alternate_costume,long_sleeves,beanie,red_halo,twin_braids,white_shirt,collared_shirt,open_jacket,official_alternate_hairstyle",
+    "tags": [
+     "1girl",
+     "maki_(blue_archive)",
+     "maki_(camp)_(blue_archive)",
+     "official_alternate_costume",
+     "long_sleeves",
+     "beanie",
+     "red_halo",
+     "twin_braids",
+     "white_shirt",
+     "collared_shirt",
+     "open_jacket",
+     "official_alternate_hairstyle"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Akeboshi Himari",
+  "japanese": "ヒマリ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "himari",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "himari_(blue_archive),1girl,hair_flower,black_hairband,long_sleeves,halo,white_flower,hair_tubes,black_gloves,sitting,striped_hairband",
+    "tags": [
+     "himari_(blue_archive)",
+     "1girl",
+     "hair_flower",
+     "black_hairband",
+     "long_sleeves",
+     "halo",
+     "white_flower",
+     "hair_tubes",
+     "black_gloves",
+     "sitting",
+     "striped_hairband"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Izumimoto Eimi",
+  "japanese": "エイミ",
+  "note": null,
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "eimi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "eimi_(blue_archive),1girl,large_breasts,black_bikini,headphones_around_neck,cleavage,red_necktie,necktie_between_breasts,bare_shoulders,navel,long_sleeves,huge_breasts,zipper_biki",
+    "tags": [
+     "eimi_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "black_bikini",
+     "headphones_around_neck",
+     "cleavage",
+     "red_necktie",
+     "necktie_between_breasts",
+     "bare_shoulders",
+     "navel",
+     "long_sleeves",
+     "huge_breasts",
+     "zipper_biki"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "eimi_(blue_archive),1girl,eimi_(swimsuit)_(blue_archive),black_bikini,goggles_on_head,official_alternate_costume,large_breasts,white_scarf,pink_jacket,open_jacket,navel,ski_goggles,cleavage,long_sleeves,side-tie_bikini_bottomni",
+    "tags": [
+     "eimi_(blue_archive)",
+     "1girl",
+     "eimi_(swimsuit)_(blue_archive)",
+     "black_bikini",
+     "goggles_on_head",
+     "official_alternate_costume",
+     "large_breasts",
+     "white_scarf",
+     "pink_jacket",
+     "open_jacket",
+     "navel",
+     "ski_goggles",
+     "cleavage",
+     "long_sleeves",
+     "side-tie_bikini_bottomni"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Otohana Sumire",
+  "japanese": "スミレ",
+  "note": "?",
+  "school": "Millennium Science School",
+  "section": "Engineering Department",
+  "base_tag": "sumire",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,sumire_(blue_archive),white_sports_bra,navel,midriff,black_pants,bare_shoulders,large_breasts,stomach,hair_flower,yoga_pants,hair_scrunchie,green_choker,halo,sidelocks",
+    "tags": [
+     "1girl",
+     "sumire_(blue_archive)",
+     "white_sports_bra",
+     "navel",
+     "midriff",
+     "black_pants",
+     "bare_shoulders",
+     "large_breasts",
+     "stomach",
+     "hair_flower",
+     "yoga_pants",
+     "hair_scrunchie",
+     "green_choker",
+     "halo",
+     "sidelocks"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Renkawa Cherino",
+  "japanese": "チェリノ",
+  "note": "?",
+  "school": "Red Winter Federal Academy",
+  "section": null,
+  "base_tag": "cherino",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,cherino_(blue_archive),fake_mustache,two_side_up,halo,hair_ribbon,white_gloves,randoseru,shako_cap,white_hat,long_sleeves",
+    "tags": [
+     "1girl",
+     "cherino_(blue_archive)",
+     "fake_mustache",
+     "two_side_up",
+     "halo",
+     "hair_ribbon",
+     "white_gloves",
+     "randoseru",
+     "shako_cap",
+     "white_hat",
+     "long_sleeves"
+    ]
+   },
+   {
+    "costume": "hot_spring",
+    "prompt": "1girl,cherino_(blue_archive),cherino_(hot_spring)_(blue_archive),white_one-piece_swimsuit,fake_mustache,name_tag,school_swimsuit,old_school_swimsuit,standing,official_alternate_costume,collarbone,off_shoulder,hair_bow",
+    "tags": [
+     "1girl",
+     "cherino_(blue_archive)",
+     "cherino_(hot_spring)_(blue_archive)",
+     "white_one-piece_swimsuit",
+     "fake_mustache",
+     "name_tag",
+     "school_swimsuit",
+     "old_school_swimsuit",
+     "standing",
+     "official_alternate_costume",
+     "collarbone",
+     "off_shoulder",
+     "hair_bow"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Sashiro Tomoe",
+  "japanese": "トモエ",
+  "note": "?",
+  "school": "Red Winter Federal Academy",
+  "section": null,
+  "base_tag": "tomoe",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "tomoe_(blue_archive), 1girl, large_breasts, long_sleeves, black_shirt, collared_shirt, miniskirt, pencil_skirt, twin_braids, thighs",
+    "tags": [
+     "tomoe_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "long_sleeves",
+     "black_shirt",
+     "collared_shirt",
+     "miniskirt",
+     "pencil_skirt",
+     "twin_braids",
+     "thighs"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Ikekura Marina",
+  "japanese": "マリナ",
+  "note": "?",
+  "school": "Red Winter Federal Academy",
+  "section": null,
+  "base_tag": "marina",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,marina_(blue_archive),large_breasts,halo,white_gloves,military_uniform,long_sleeves,white_jacket,white_pants,navel,cleavage",
+    "tags": [
+     "1girl",
+     "marina_(blue_archive)",
+     "large_breasts",
+     "halo",
+     "white_gloves",
+     "military_uniform",
+     "long_sleeves",
+     "white_jacket",
+     "white_pants",
+     "navel",
+     "cleavage"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Mayoi Shigure",
+  "japanese": "シグレ",
+  "note": "-",
+  "school": "Red Winter Federal Academy",
+  "section": null,
+  "base_tag": "shigure",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,shigure_(blue_archive),blue_halo,bath_yukata,medium_breasts,cleavage,collarbone,grey_kimono,large_breasts,weasel_girl",
+    "tags": [
+     "1girl",
+     "shigure_(blue_archive)",
+     "blue_halo",
+     "bath_yukata",
+     "medium_breasts",
+     "cleavage",
+     "collarbone",
+     "grey_kimono",
+     "large_breasts",
+     "weasel_girl"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Amami Nodoka",
+  "japanese": "ノドカ",
+  "note": "-",
+  "school": "Red Winter Federal Academy",
+  "section": null,
+  "base_tag": "nodoka",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,nodoka_(blue_archive),halo,long_sleeves,collarbone,braid,medium_breasts,pleated_skirt",
+    "tags": [
+     "1girl",
+     "nodoka_(blue_archive)",
+     "halo",
+     "long_sleeves",
+     "collarbone",
+     "braid",
+     "medium_breasts",
+     "pleated_skirt"
+    ]
+   },
+   {
+    "costume": "hot_spring",
+    "prompt": "1girl, nodoka_(hot_spring)_(blue_archive), nodoka_(blue_archive), collarbone, obi, water, onsen, long_sleeves, sitting, yukata, official_alternate_costume",
+    "tags": [
+     "1girl",
+     "nodoka_(hot_spring)_(blue_archive)",
+     "nodoka_(blue_archive)",
+     "collarbone",
+     "obi",
+     "water",
+     "onsen",
+     "long_sleeves",
+     "sitting",
+     "yukata",
+     "official_alternate_costume"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Himeki Meru",
+  "japanese": "メル",
+  "note": "?",
+  "school": "Red Winter Federal Academy",
+  "section": null,
+  "base_tag": "meru",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, meru_(blue_archive), hairclip, glasses, halo, black-framed_eyewear, fur-trimmed_coat, long_sleeves, holding_stylus, white_coat, black_pantyhose, red_sweater",
+    "tags": [
+     "1girl",
+     "meru_(blue_archive)",
+     "hairclip",
+     "glasses",
+     "halo",
+     "black-framed_eyewear",
+     "fur-trimmed_coat",
+     "long_sleeves",
+     "holding_stylus",
+     "white_coat",
+     "black_pantyhose",
+     "red_sweater"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Akīzumi Momiji",
+  "japanese": "モミジ",
+  "note": "?",
+  "school": "Red Winter Federal Academy",
+  "section": null,
+  "base_tag": "momiji",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, momiji_(blue_archive), white_coat, white_gloves, long_sleeves, hood_up, halo, hooded_coat, red_bow, animal_hood, black_pantyhose, fur-trimmed_coat, blue_halo",
+    "tags": [
+     "1girl",
+     "momiji_(blue_archive)",
+     "white_coat",
+     "white_gloves",
+     "long_sleeves",
+     "hood_up",
+     "halo",
+     "hooded_coat",
+     "red_bow",
+     "animal_hood",
+     "black_pantyhose",
+     "fur-trimmed_coat",
+     "blue_halo"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Yasumori Minori",
+  "japanese": "ミノリ",
+  "note": "?",
+  "school": "Red Winter Federal Academy",
+  "section": null,
+  "base_tag": "minori",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, minori_(blue_archive), hard_hat, helmet, halo, white_scarf, long_sleeves, white_skirt, black_pantyhose, holding_megaphone, open_jacket",
+    "tags": [
+     "1girl",
+     "minori_(blue_archive)",
+     "hard_hat",
+     "helmet",
+     "halo",
+     "white_scarf",
+     "long_sleeves",
+     "white_skirt",
+     "black_pantyhose",
+     "holding_megaphone",
+     "open_jacket"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Miyoshi Takane",
+  "japanese": "三善タカネ",
+  "note": "!",
+  "school": "Red Winter Federal Academy",
+  "section": null,
+  "base_tag": "takane",
+  "costumes": []
+ },
+ {
+  "character": "Amachi Niya",
+  "japanese": "ニヤ",
+  "note": "!",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "niya",
+  "costumes": []
+ },
+ {
+  "character": "Kuwakami Kaho",
+  "japanese": "カホ",
+  "note": "?",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "kaho",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,kaho_(blue_archive),sideless_kimono,sideboob,mole_under_mouth,large_breasts,hair_over_one_eye,detached_sleeves,halo,thick_eyebrows,white_kimono,wide_sleeves,bare_shoulders",
+    "tags": [
+     "1girl",
+     "kaho_(blue_archive)",
+     "sideless_kimono",
+     "sideboob",
+     "mole_under_mouth",
+     "large_breasts",
+     "hair_over_one_eye",
+     "detached_sleeves",
+     "halo",
+     "thick_eyebrows",
+     "white_kimono",
+     "wide_sleeves",
+     "bare_shoulders"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Waraku Chise",
+  "japanese": "チセ",
+  "note": "-",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "chise",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "chise_(blue_archive),1girl,hair_flower,striped_clothes,striped_bikini,side-tie_bikini_bottom,small_breasts,white_sailor_collar,navel,detached_sleeves,white_flower",
+    "tags": [
+     "chise_(blue_archive)",
+     "1girl",
+     "hair_flower",
+     "striped_clothes",
+     "striped_bikini",
+     "side-tie_bikini_bottom",
+     "small_breasts",
+     "white_sailor_collar",
+     "navel",
+     "detached_sleeves",
+     "white_flower"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,chise_(swimsuit)_(blue_archive),chise_(blue_archive),striped_clothes,striped_bikini,side-tie_bikini_bottom,hair_flower,small_breasts,navel,official_alternate_costume,white_sailor_collar,outdoors",
+    "tags": [
+     "1girl",
+     "chise_(swimsuit)_(blue_archive)",
+     "chise_(blue_archive)",
+     "striped_clothes",
+     "striped_bikini",
+     "side-tie_bikini_bottom",
+     "hair_flower",
+     "small_breasts",
+     "navel",
+     "official_alternate_costume",
+     "white_sailor_collar",
+     "outdoors"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Goryou Nagusa",
+  "japanese": "ナグサ",
+  "note": "!",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "nagusa",
+  "costumes": []
+ },
+ {
+  "character": "Kadenokouji Yukari",
+  "japanese": "勘解由小路ユカリ",
+  "note": null,
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "yukari",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "yukari_(blue_archive), 1girl, hair_flower, haori, red_neckerchief, purple_halo, pleated_skirt, skin_fang, pink_flower, serafuku, white_sailor_collar",
+    "tags": [
+     "yukari_(blue_archive)",
+     "1girl",
+     "hair_flower",
+     "haori",
+     "red_neckerchief",
+     "purple_halo",
+     "pleated_skirt",
+     "skin_fang",
+     "pink_flower",
+     "serafuku",
+     "white_sailor_collar"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kiryuu Kikyou",
+  "japanese": "桐生キキョウ",
+  "note": null,
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "kikyou",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "kikyou_(blue_archive),1girl,blue_halo,two_tails,long_sleeves,blue_neckerchief,serafuku,pleated_skirt,black_sailor_collar,black_skirt,black_nails,hao",
+    "tags": [
+     "kikyou_(blue_archive)",
+     "1girl",
+     "blue_halo",
+     "two_tails",
+     "long_sleeves",
+     "blue_neckerchief",
+     "serafuku",
+     "pleated_skirt",
+     "black_sailor_collar",
+     "black_skirt",
+     "black_nails",
+     "hao"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kasuga Tsubaki",
+  "japanese": "ツバキ",
+  "note": null,
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "tsubaki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,tsubaki_(blue_archive),,large_breasts,sideboob,collarbone,serafuku,tassel,red_halo,red_skirt,on_side,pleated_skirt,red_gloves,sideless_outfit,two-tone_shirt,bare_shoulders,one_eye_closed,headgear,red_sailor_collar,revealing_clothes,elbow_gloves,parted_lips,breast_curtain,rope_belt",
+    "tags": [
+     "1girl",
+     "tsubaki_(blue_archive)",
+     "large_breasts",
+     "sideboob",
+     "collarbone",
+     "serafuku",
+     "tassel",
+     "red_halo",
+     "red_skirt",
+     "on_side",
+     "pleated_skirt",
+     "red_gloves",
+     "sideless_outfit",
+     "two-tone_shirt",
+     "bare_shoulders",
+     "one_eye_closed",
+     "headgear",
+     "red_sailor_collar",
+     "revealing_clothes",
+     "elbow_gloves",
+     "parted_lips",
+     "breast_curtain",
+     "rope_belt"
+    ]
+   },
+   {
+    "costume": "guide",
+    "prompt": "1girl,tsubaki_(guide)_(blue_archive),,large_breasts,official_alternate_costume,halo,highres,absurdresrown_pantyhose,between_legs,black_jacket,feet_out_of_frame,pencil_skirt,tour_guide,name_tag,black_skirt,tsubaki_(blue_archive),button_gap,garrison_cap,white_shirt,blazer,miniskirt,white_gloves,red_bowtie",
+    "tags": [
+     "1girl",
+     "tsubaki_(guide)_(blue_archive)",
+     "large_breasts",
+     "official_alternate_costume",
+     "halo",
+     "highres",
+     "absurdresrown_pantyhose",
+     "between_legs",
+     "black_jacket",
+     "feet_out_of_frame",
+     "pencil_skirt",
+     "tour_guide",
+     "name_tag",
+     "black_skirt",
+     "tsubaki_(blue_archive)",
+     "button_gap",
+     "garrison_cap",
+     "white_shirt",
+     "blazer",
+     "miniskirt",
+     "white_gloves",
+     "red_bowtie"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Mizuha Mimori",
+  "japanese": "ミモリ",
+  "note": null,
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "mimori",
+  "costumes": [
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl, mimori_(swimsuit)_(blue_archive), mimori_(blue_archive), white_bikini, official_alternate_costume, large_breasts, cleavage, navel, collarbone, outdoors, sidelocks, bare_shoulders, stomach",
+    "tags": [
+     "1girl",
+     "mimori_(swimsuit)_(blue_archive)",
+     "mimori_(blue_archive)",
+     "white_bikini",
+     "official_alternate_costume",
+     "large_breasts",
+     "cleavage",
+     "navel",
+     "collarbone",
+     "outdoors",
+     "sidelocks",
+     "bare_shoulders",
+     "stomach"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Isami Kaede",
+  "japanese": "カエデ",
+  "note": "?",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "kaede",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,kaede_(blue_archive),large_breasts,oppai_loli,halo,detached_sleeves,skin_fang,wide_sleeves,white_thighhighs,red_sailor_collar",
+    "tags": [
+     "1girl",
+     "kaede_(blue_archive)",
+     "large_breasts",
+     "oppai_loli",
+     "halo",
+     "detached_sleeves",
+     "skin_fang",
+     "wide_sleeves",
+     "white_thighhighs",
+     "red_sailor_collar"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kawawa Shizuko",
+  "japanese": "シズコ",
+  "note": null,
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "shizuko",
+  "costumes": [
+   {
+    "costume": "swimsuit",
+    "prompt": "shizuko_(swimsuit)_(blue_archive), shizuko_(blue_archive), 1girl, frilled_bikini, kanzashi, hair_flower, maid_headdress, pink_bikini, small_breasts, navel, official_alternate_costume, collarbone, fake_animal_ears",
+    "tags": [
+     "shizuko_(swimsuit)_(blue_archive)",
+     "shizuko_(blue_archive)",
+     "1girl",
+     "frilled_bikini",
+     "kanzashi",
+     "hair_flower",
+     "maid_headdress",
+     "pink_bikini",
+     "small_breasts",
+     "navel",
+     "official_alternate_costume",
+     "collarbone",
+     "fake_animal_ears"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Asahina Fīna",
+  "japanese": "フィーナ",
+  "note": "?",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "pina",
+  "costumes": [
+   {
+    "costume": "guide",
+    "prompt": "1girl, pina_(blue_archive), large_breasts, cleavage, pina_(guide)_(blue_archive), tour_guide, halo, black_skirt, white_gloves, long_sleeves, collarbone, black_hat, white_shirt",
+    "tags": [
+     "1girl",
+     "pina_(blue_archive)",
+     "large_breasts",
+     "cleavage",
+     "pina_(guide)_(blue_archive)",
+     "tour_guide",
+     "halo",
+     "black_skirt",
+     "white_gloves",
+     "long_sleeves",
+     "collarbone",
+     "black_hat",
+     "white_shirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Satohama Umika",
+  "japanese": "里浜ウミカ",
+  "note": "!",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "umika",
+  "costumes": []
+ },
+ {
+  "character": "Chidori Michiru",
+  "japanese": "ミチル",
+  "note": "?",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "michiru",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, michiru_(blue_archive), ninja, raccoon_girl, halo, black_scarf, pleated_skirt, blue_skirt, bridal_gauntlets, white_shirt, black_pantyhose",
+    "tags": [
+     "1girl",
+     "michiru_(blue_archive)",
+     "ninja",
+     "raccoon_girl",
+     "halo",
+     "black_scarf",
+     "pleated_skirt",
+     "blue_skirt",
+     "bridal_gauntlets",
+     "white_shirt",
+     "black_pantyhose"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kuda Izuna",
+  "japanese": "イズナ",
+  "note": null,
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "izuna",
+  "costumes": [
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl, izuna_(blue_archive), izuna_(swimsuit)_(blue_archive), fox_ears, striped_clothes, striped_bikini, official_alternate_costume, fox_girl, visor_cap, animal_ear_fluff, denim_shorts, navel, medium_breasts, red_scarf",
+    "tags": [
+     "1girl",
+     "izuna_(blue_archive)",
+     "izuna_(swimsuit)_(blue_archive)",
+     "fox_ears",
+     "striped_clothes",
+     "striped_bikini",
+     "official_alternate_costume",
+     "fox_girl",
+     "visor_cap",
+     "animal_ear_fluff",
+     "denim_shorts",
+     "navel",
+     "medium_breasts",
+     "red_scarf"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Oono Tsukuyo",
+  "japanese": "ツクヨ",
+  "note": "?",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "tsukuyo",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, tsukuyo_(blue_archive), hair_over_one_eye, large_breasts, halo, purple_scarf, serafuku, rabbit_girl, navel, bandaged_leg, see-through_cleavage, long_sleeves, purple_cardigan",
+    "tags": [
+     "1girl",
+     "tsukuyo_(blue_archive)",
+     "hair_over_one_eye",
+     "large_breasts",
+     "halo",
+     "purple_scarf",
+     "serafuku",
+     "rabbit_girl",
+     "navel",
+     "bandaged_leg",
+     "see-through_cleavage",
+     "long_sleeves",
+     "purple_cardigan"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Yabuki Shuro",
+  "japanese": "箭吹シュロ",
+  "note": "!",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "shuro",
+  "costumes": []
+ },
+ {
+  "character": "Kokuriko",
+  "japanese": "コクリコ",
+  "note": "!",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "kokuriko",
+  "costumes": []
+ },
+ {
+  "character": "Kosaka Wakamo",
+  "japanese": "ワカモ",
+  "note": "?",
+  "school": "Allied Hyakkiyako Academy",
+  "section": null,
+  "base_tag": "wakamo",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "wakamo_(blue_archive), 1girl, fox_ears, animal_ear_fluff, fox_girl, large_breasts, hair_flower, long_sleeves, cleavage, fox_mask",
+    "tags": [
+     "wakamo_(blue_archive)",
+     "1girl",
+     "fox_ears",
+     "animal_ear_fluff",
+     "fox_girl",
+     "large_breasts",
+     "hair_flower",
+     "long_sleeves",
+     "cleavage",
+     "fox_mask"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,wakamo_(swimsuit)_(blue_archive),wakamo_(blue_archive),fox_ears,large_breasts,hair_flower,fox_girl,official_alternate_costume,navel,white_bikini,animal_ear_fluff,cleavage,stomach,thigh_strap, Negative prompt: nsfw,low quality,worst quality",
+    "tags": [
+     "1girl",
+     "wakamo_(swimsuit)_(blue_archive)",
+     "wakamo_(blue_archive)",
+     "fox_ears",
+     "large_breasts",
+     "hair_flower",
+     "fox_girl",
+     "official_alternate_costume",
+     "navel",
+     "white_bikini",
+     "animal_ear_fluff",
+     "cleavage",
+     "stomach",
+     "thigh_strap",
+     "Negative prompt: nsfw",
+     "low quality",
+     "worst quality"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Akeshiro Rumi",
+  "japanese": "朱城ルミ",
+  "note": null,
+  "school": "Shanhaijing Senior Secondary School",
+  "section": null,
+  "base_tag": "rumi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,rumi_(blue_archive),large_breasts,halo,black_skirt,short_sleeves,red_halo,sweat,chinese_clothes,brown_pantyhose,red_shirt",
+    "tags": [
+     "1girl",
+     "rumi_(blue_archive)",
+     "large_breasts",
+     "halo",
+     "black_skirt",
+     "short_sleeves",
+     "red_halo",
+     "sweat",
+     "chinese_clothes",
+     "brown_pantyhose",
+     "red_shirt"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kayama Reijo",
+  "japanese": "鹿山レイジョ",
+  "note": "!",
+  "school": "Shanhaijing Senior Secondary School",
+  "section": null,
+  "base_tag": "reijo",
+  "costumes": []
+ },
+ {
+  "character": "Ryuuge Kisaki",
+  "japanese": "竜華キサキ",
+  "note": null,
+  "school": "Shanhaijing Senior Secondary School",
+  "section": null,
+  "base_tag": "kisaki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, kisaki_(blue_archive), black_dress, china_dress, small_breasts, dragon_print, sleeveless_dress, black_gloves, long_sleeves, vertical-striped_coat, bare_shoulders",
+    "tags": [
+     "1girl",
+     "kisaki_(blue_archive)",
+     "black_dress",
+     "china_dress",
+     "small_breasts",
+     "dragon_print",
+     "sleeveless_dress",
+     "black_gloves",
+     "long_sleeves",
+     "vertical-striped_coat",
+     "bare_shoulders"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Konoe Mina",
+  "japanese": "近衛ミナ",
+  "note": null,
+  "school": "Shanhaijing Senior Secondary School",
+  "section": null,
+  "base_tag": "mina",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,mina_(blue_archive),eyewear_on_head,sunglasses,hair_over_one_eye,white_shirt,halo,black_gloves,high-waist_pants,black_necktie,black_pants,large_breasts,collared_shirt,long_sleeves",
+    "tags": [
+     "1girl",
+     "mina_(blue_archive)",
+     "eyewear_on_head",
+     "sunglasses",
+     "hair_over_one_eye",
+     "white_shirt",
+     "halo",
+     "black_gloves",
+     "high-waist_pants",
+     "black_necktie",
+     "black_pants",
+     "large_breasts",
+     "collared_shirt",
+     "long_sleeves"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Sunohara Shun",
+  "japanese": "シュン",
+  "note": null,
+  "school": "Shanhaijing Senior Secondary School",
+  "section": null,
+  "base_tag": "shun",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, shun_(blue_archive), s large_breasts, cleavage, center_opening, valentine, bridal_gauntlets, simple_background, china_dress, blue_halo, black_dress",
+    "tags": [
+     "1girl",
+     "shun_(blue_archive)",
+     "s large_breasts",
+     "cleavage",
+     "center_opening",
+     "valentine",
+     "bridal_gauntlets",
+     "simple_background",
+     "china_dress",
+     "blue_halo",
+     "black_dress"
+    ]
+   },
+   {
+    "costume": "small",
+    "prompt": "1girl, shun_(blue_archive), shun_(small)_(blue_archive), short_sleeves, black_dress, white_thighhighs, china_dress, tiger_ears, animal_ear_fluff, tiger_girl, animal_ears",
+    "tags": [
+     "1girl",
+     "shun_(blue_archive)",
+     "shun_(small)_(blue_archive)",
+     "short_sleeves",
+     "black_dress",
+     "white_thighhighs",
+     "china_dress",
+     "tiger_ears",
+     "animal_ear_fluff",
+     "tiger_girl",
+     "animal_ears"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Sunohara Kokona",
+  "japanese": "ココナ",
+  "note": null,
+  "school": "Shanhaijing Senior Secondary School",
+  "section": null,
+  "base_tag": "kokona",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, kokona_(blue_archive), black_dress, small_breasts, blue_halo, halo, vertical-striped_clothes, vertical-striped_dress, black_jacket, long_sleeves, sleeveless_dress",
+    "tags": [
+     "1girl",
+     "kokona_(blue_archive)",
+     "black_dress",
+     "small_breasts",
+     "blue_halo",
+     "halo",
+     "vertical-striped_clothes",
+     "vertical-striped_dress",
+     "black_jacket",
+     "long_sleeves",
+     "sleeveless_dress"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Yakushi Saya",
+  "japanese": "サヤ",
+  "note": "?",
+  "school": "Shanhaijing Senior Secondary School",
+  "section": null,
+  "base_tag": "saya",
+  "costumes": [
+   {
+    "costume": "casual",
+    "prompt": "1girl, saya_(blue_archive), ear_tag, halo, mouse_girl, saya_(casual)_(blue_archive), detached_sleeves, blue_dress, china_dress, medium_breasts, nezusuke_(blue_archive), small_breasts",
+    "tags": [
+     "1girl",
+     "saya_(blue_archive)",
+     "ear_tag",
+     "halo",
+     "mouse_girl",
+     "saya_(casual)_(blue_archive)",
+     "detached_sleeves",
+     "blue_dress",
+     "china_dress",
+     "medium_breasts",
+     "nezusuke_(blue_archive)",
+     "small_breasts"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Shintani Kai",
+  "japanese": "申谷カイ",
+  "note": "!",
+  "school": "Shanhaijing Senior Secondary School",
+  "section": null,
+  "base_tag": "kai",
+  "costumes": []
+ },
+ {
+  "character": "Ogata Kanna",
+  "japanese": "カンナ",
+  "note": null,
+  "school": "Valkyrie Police Academy",
+  "section": null,
+  "base_tag": "kanna",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, kanna_(blue_archive), blue_halo, animal_ear_fluff, hair_over_one_eye, large_breasts, blue_shirt, long_sleeves, sharp_teeth, collared_shirt, black_pantyhose, black_gloves, blue_necktie",
+    "tags": [
+     "1girl",
+     "kanna_(blue_archive)",
+     "blue_halo",
+     "animal_ear_fluff",
+     "hair_over_one_eye",
+     "large_breasts",
+     "blue_shirt",
+     "long_sleeves",
+     "sharp_teeth",
+     "collared_shirt",
+     "black_pantyhose",
+     "black_gloves",
+     "blue_necktie"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Nakatsukasa Kirino",
+  "japanese": "キリノ",
+  "note": "?",
+  "school": "Valkyrie Police Academy",
+  "section": null,
+  "base_tag": "kirino",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, kirino_(blue_archive), twin_braids, white_gloves, white_jacket, police_hat, medium_breasts, hairclip, grey_dress, blue_halo, policewoman, handcuffs",
+    "tags": [
+     "1girl",
+     "kirino_(blue_archive)",
+     "twin_braids",
+     "white_gloves",
+     "white_jacket",
+     "police_hat",
+     "medium_breasts",
+     "hairclip",
+     "grey_dress",
+     "blue_halo",
+     "policewoman",
+     "handcuffs"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Nemugaki Fubuki",
+  "japanese": "フブキ",
+  "note": "?",
+  "school": "Valkyrie Police Academy",
+  "section": null,
+  "base_tag": "fubuki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl,fubuki_(blue_archive),white_jacket,doughnut,halo,black_pantyhose,blue_necktie,long_sleeves,white_shirt,hair_bow,blue_vest,holding_food",
+    "tags": [
+     "1girl",
+     "fubuki_(blue_archive)",
+     "white_jacket",
+     "doughnut",
+     "halo",
+     "black_pantyhose",
+     "blue_necktie",
+     "long_sleeves",
+     "white_shirt",
+     "hair_bow",
+     "blue_vest",
+     "holding_food"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kawaru Shinon",
+  "japanese": "シノン",
+  "note": "!",
+  "school": "Kronos School of Journalism",
+  "section": null,
+  "base_tag": "shinon",
+  "costumes": []
+ },
+ {
+  "character": "Kazamaki Mai",
+  "japanese": "マイ",
+  "note": "!",
+  "school": "Kronos School of Journalism",
+  "section": null,
+  "base_tag": "mai",
+  "costumes": []
+ },
+ {
+  "character": "Shichido Yukino",
+  "japanese": "七度ユキノ",
+  "note": "!",
+  "school": "SRT Special Academy",
+  "section": "Fox Platoon",
+  "base_tag": "yukino",
+  "costumes": []
+ },
+ {
+  "character": "Niko",
+  "japanese": "ニコ",
+  "note": "?",
+  "school": "SRT Special Academy",
+  "section": "Fox Platoon",
+  "base_tag": "niko",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "1girl, niko_(blue_archive), fox_ears, animal_ear_fluff, long_sleeves, serafuku, red_neckerchief, fingerless_gloves, black_pantyhose, pleated_skirt, black_gloves",
+    "tags": [
+     "1girl",
+     "niko_(blue_archive)",
+     "fox_ears",
+     "animal_ear_fluff",
+     "long_sleeves",
+     "serafuku",
+     "red_neckerchief",
+     "fingerless_gloves",
+     "black_pantyhose",
+     "pleated_skirt",
+     "black_gloves"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Otogi",
+  "japanese": "オトギ",
+  "note": "!",
+  "school": "SRT Special Academy",
+  "section": "Fox Platoon",
+  "base_tag": "otogi",
+  "costumes": []
+ },
+ {
+  "character": "Kurumi",
+  "japanese": "クルミ",
+  "note": "!",
+  "school": "SRT Special Academy",
+  "section": "Fox Platoon",
+  "base_tag": "kurumi",
+  "costumes": []
+ },
+ {
+  "character": "Tsukiyuki Miyako",
+  "japanese": "ミヤコ",
+  "note": "-",
+  "school": "SRT Special Academy",
+  "section": "Rabbit Platoon",
+  "base_tag": "miyako",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "miyako_(blue_archive),1girl,fake_animal_ears,rabbit_ears,long_sleeves,white_sailor_collar,pink_neckerchief,black_gloves,blue_skirt,small_breasts",
+    "tags": [
+     "miyako_(blue_archive)",
+     "1girl",
+     "fake_animal_ears",
+     "rabbit_ears",
+     "long_sleeves",
+     "white_sailor_collar",
+     "pink_neckerchief",
+     "black_gloves",
+     "blue_skirt",
+     "small_breasts"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl,miyako_(swimsuit)_(blue_archive),miyako_(blue_archive),frills,official_alternate_costume,frilled_one-piece_swimsuit,off-shoulder_one-piece_swimsuit,off_shoulder,bare_shoulders,blue_one-piece_swimsuit,bare_legs,collarbone,black_one-piece_swimsuit,covered_navel,bare_ar",
+    "tags": [
+     "1girl",
+     "miyako_(swimsuit)_(blue_archive)",
+     "miyako_(blue_archive)",
+     "frills",
+     "official_alternate_costume",
+     "frilled_one-piece_swimsuit",
+     "off-shoulder_one-piece_swimsuit",
+     "off_shoulder",
+     "bare_shoulders",
+     "blue_one-piece_swimsuit",
+     "bare_legs",
+     "collarbone",
+     "black_one-piece_swimsuit",
+     "covered_navel",
+     "bare_ar"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Sorai Saki",
+  "japanese": "サキ",
+  "note": null,
+  "school": "SRT Special Academy",
+  "section": "Rabbit Platoon",
+  "base_tag": "saki",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "saki_(blue_archive), 1girl, large_breasts, long_sleeves, yellow_neckerchief, navel, black_gloves, rabbit_ears, blue_serafuku, blue_sailor_collar",
+    "tags": [
+     "saki_(blue_archive)",
+     "1girl",
+     "large_breasts",
+     "long_sleeves",
+     "yellow_neckerchief",
+     "navel",
+     "black_gloves",
+     "rabbit_ears",
+     "blue_serafuku",
+     "blue_sailor_collar"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl, saki_(swimsuit)_(blue_archive), saki_(blue_archive), official_alternate_costume, navel, large_breasts, long_sleeves, rash_guard, blue_bikini, stomach, raglan_sleeves, bucket_hat, bikini_bottom_only, black_hat",
+    "tags": [
+     "1girl",
+     "saki_(swimsuit)_(blue_archive)",
+     "saki_(blue_archive)",
+     "official_alternate_costume",
+     "navel",
+     "large_breasts",
+     "long_sleeves",
+     "rash_guard",
+     "blue_bikini",
+     "stomach",
+     "raglan_sleeves",
+     "bucket_hat",
+     "bikini_bottom_only",
+     "black_hat"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kasumizawa Miyu",
+  "japanese": "ミユ",
+  "note": null,
+  "school": "SRT Special Academy",
+  "section": "Rabbit Platoon",
+  "base_tag": "miyu",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "miyu_(blue_archive),1girl,leaf_on_head,fake_animal_ears,rabbit_ears,white_sailor_collar,long_sleeves,white_pantyhose,blue_skirt,green_neckerchief,blue_serafuku,black_gloves",
+    "tags": [
+     "miyu_(blue_archive)",
+     "1girl",
+     "leaf_on_head",
+     "fake_animal_ears",
+     "rabbit_ears",
+     "white_sailor_collar",
+     "long_sleeves",
+     "white_pantyhose",
+     "blue_skirt",
+     "green_neckerchief",
+     "blue_serafuku",
+     "black_gloves"
+    ]
+   },
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl, miyu_(swimsuit)_(blue_archive), miyu_(blue_archive), official_alternate_costume, twin_braids, white_bikini, leaf_print, print_bikini, straw_hat, navel, leaf_on_head, flat_chest, , hat_on_back",
+    "tags": [
+     "1girl",
+     "miyu_(swimsuit)_(blue_archive)",
+     "miyu_(blue_archive)",
+     "official_alternate_costume",
+     "twin_braids",
+     "white_bikini",
+     "leaf_print",
+     "print_bikini",
+     "straw_hat",
+     "navel",
+     "leaf_on_head",
+     "flat_chest",
+     "hat_on_back"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Kazekura Moe",
+  "japanese": "モエ",
+  "note": null,
+  "school": "SRT Special Academy",
+  "section": "Rabbit Platoon",
+  "base_tag": "moe",
+  "costumes": [
+   {
+    "costume": "swimsuit",
+    "prompt": "1girl, moe_(blue_archive), moe_(swimsuit)_(blue_archive), official_alternate_costume, large_breasts, navel, black_bikini, blue_hoodie, halo, stomach, side-tie_bikini_bottom, long_sleeves, glasses",
+    "tags": [
+     "1girl",
+     "moe_(blue_archive)",
+     "moe_(swimsuit)_(blue_archive)",
+     "official_alternate_costume",
+     "large_breasts",
+     "navel",
+     "black_bikini",
+     "blue_hoodie",
+     "halo",
+     "stomach",
+     "side-tie_bikini_bottom",
+     "long_sleeves",
+     "glasses"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Hikari",
+  "japanese": "橘 ヒカリ",
+  "note": null,
+  "school": "Highlander Railway Academy 铁道学院",
+  "section": null,
+  "base_tag": "hikari",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "hikari_(blue_archive), 1girl, green_hair, yellow_eyes, pointy_ears, white_gloves, long_hair, long_sleeves, green_halo, peaked_cap, demon_tail, white_pantyhose, black_hat",
+    "tags": [
+     "hikari_(blue_archive)",
+     "1girl",
+     "green_hair",
+     "yellow_eyes",
+     "pointy_ears",
+     "white_gloves",
+     "long_hair",
+     "long_sleeves",
+     "green_halo",
+     "peaked_cap",
+     "demon_tail",
+     "white_pantyhose",
+     "black_hat"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Nozomi",
+  "japanese": "橘 ノゾミ",
+  "note": null,
+  "school": "Highlander Railway Academy 铁道学院",
+  "section": null,
+  "base_tag": "nozomi",
+  "costumes": [
+   {
+    "costume": "normal",
+    "prompt": "nozomi_(blue_archive), green_hair, yellow_eyes, 1girl, pointy_ears, twintails, white_gloves, long_sleeves, white_pantyhose, peaked_cap, long_hair, demon_tail, black_hat",
+    "tags": [
+     "nozomi_(blue_archive)",
+     "green_hair",
+     "yellow_eyes",
+     "1girl",
+     "pointy_ears",
+     "twintails",
+     "white_gloves",
+     "long_sleeves",
+     "white_pantyhose",
+     "peaked_cap",
+     "long_hair",
+     "demon_tail",
+     "black_hat"
+    ]
+   }
+  ]
+ },
+ {
+  "character": "Suou",
+  "japanese": "朝霧 スオウ",
+  "note": null,
+  "school": "Highlander Railway Academy 铁道学院",
+  "section": null,
+  "base_tag": "suou",
+  "costumes": []
+ }
+]

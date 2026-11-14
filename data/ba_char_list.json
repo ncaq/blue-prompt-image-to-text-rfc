@@ -1,0 +1,2109 @@
+[
+ {
+  "school": "SCHALE - Independent Federal Investigation Club",
+  "section": null,
+  "tag": "Sensei (Blue Archive)",
+  "display": null,
+  "japanese": "先生"
+ },
+ {
+  "school": "SCHALE - Independent Federal Investigation Club",
+  "section": null,
+  "tag": "Arona (Blue Archive)",
+  "display": null,
+  "japanese": "アロナ"
+ },
+ {
+  "school": "SCHALE - Independent Federal Investigation Club",
+  "section": "Angel 24",
+  "tag": "Sora (Blue Archive)",
+  "display": null,
+  "japanese": "ソラ"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "General Student Council President (blue archive)",
+  "display": null,
+  "japanese": "連邦生徒会長"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "Blonde Student Council President (Blue Archive)",
+  "display": null,
+  "japanese": "偽連邦生徒会長(仮)"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "Rin (Blue Archive)",
+  "display": "Nanagami Rin",
+  "japanese": "七神 リン"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "Ayumu (Blue Archive)",
+  "display": "Iwabitsu Ayumu",
+  "japanese": "岩櫃 アユム"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "Momoka (Blue Archive)",
+  "display": "Yuragi Momoka",
+  "japanese": "由良木 モモカ"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "Kaya (Blue Archive)",
+  "display": "Shiranui Kaya",
+  "japanese": "不知火 カヤ"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "Aoi (Blue Archive)",
+  "display": "Oki Aoi",
+  "japanese": "扇喜 アオイ"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "Haine (Blue Archive)",
+  "display": null,
+  "japanese": "ハイネ"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "Sumomo (Blue Archive)",
+  "display": null,
+  "japanese": "スモモ"
+ },
+ {
+  "school": "General Student Council",
+  "section": null,
+  "tag": "General Student Council Member (Blue Archive)",
+  "display": null,
+  "japanese": "行政官"
+ },
+ {
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force (blue archive)",
+  "tag": "Hoshino (Blue Archive)",
+  "display": "Takanashi Hoshino",
+  "japanese": "小鳥遊 ホシノ"
+ },
+ {
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force (blue archive)",
+  "tag": "Shiroko (Blue Archive)",
+  "display": "Sunaōkami Shiroko",
+  "japanese": "砂狼 シロコ"
+ },
+ {
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force (blue archive)",
+  "tag": "Nonomi (Blue Archive)",
+  "display": "Izayoi Nonomi",
+  "japanese": "十六夜 ノノミ"
+ },
+ {
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force (blue archive)",
+  "tag": "Serika (Blue Archive)",
+  "display": "Kuromi Serika",
+  "japanese": "黒見 セリカ"
+ },
+ {
+  "school": "Abydos High School",
+  "section": "Foreclosure Task Force (blue archive)",
+  "tag": "Ayane (Blue Archive)",
+  "display": "Okusora Ayane",
+  "japanese": "奥空  アヤネ"
+ },
+ {
+  "school": "Abydos High School",
+  "section": "Former",
+  "tag": "Yume (Blue Archive)",
+  "display": "Kuchinashi Yume",
+  "japanese": "梔子 ユメ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society (blue archive)",
+  "tag": "Makoto (Blue Archive)",
+  "display": "Hanuma Makoto",
+  "japanese": "羽沼 マコト"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society (blue archive)",
+  "tag": "Satsuki (Blue Archive)",
+  "display": "Kyōgoku Satsuki",
+  "japanese": "京極 サツキ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society (blue archive)",
+  "tag": "Iroha (Blue Archive)",
+  "display": "Natsume Iroha",
+  "japanese": "棗 イロハ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society (blue archive)",
+  "tag": "Ibuki (Blue Archive)",
+  "display": "Tanga Ibuki",
+  "japanese": "丹花 イブキ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society (blue archive)",
+  "tag": "Chiaki (blue archive)",
+  "display": "Motomiya Chiaki",
+  "japanese": "元宮 チアキ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Pandemonium Society (blue archive)",
+  "tag": "Pandemonium Society Member (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Prefect Team (blue archive)",
+  "tag": "Hina (Blue Archive)",
+  "display": "Sorasaki Hina",
+  "japanese": "空崎 ヒナ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Prefect Team (blue archive)",
+  "tag": "Ako (Blue Archive)",
+  "display": "Amau Ako",
+  "japanese": "天雨 アコ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Prefect Team (blue archive)",
+  "tag": "Iori (Blue Archive)",
+  "display": "Shiromi Iori",
+  "japanese": "銀鏡 イオリ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Prefect Team (blue archive)",
+  "tag": "Chinatsu (Blue Archive)",
+  "display": "Hinomiya Chinatsu",
+  "japanese": "火宮 チナツ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Prefect Team (blue archive)",
+  "tag": "Prefect Team Member (blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Problem Solver 68 (blue archive)",
+  "tag": "Aru (Blue Archive)",
+  "display": "Rikuhachima Aru",
+  "japanese": "陸八魔 アル"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Problem Solver 68 (blue archive)",
+  "tag": "Kayoko (Blue Archive)",
+  "display": "Onikata Kayoko",
+  "japanese": "鬼方 カヨコ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Problem Solver 68 (blue archive)",
+  "tag": "Mutsuki (Blue Archive)",
+  "display": "Asagi Mutsuki",
+  "japanese": "浅黄 ムツキ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Problem Solver 68 (blue archive)",
+  "tag": "Haruka (Blue Archive)",
+  "display": "Igusa Haruka",
+  "japanese": "伊草 ハルカ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society (blue archive)",
+  "tag": "Haruna (Blue Archive)",
+  "display": "Kurodate Haruna",
+  "japanese": "黒舘 ハルナ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society (blue archive)",
+  "tag": "Akari (Blue Archive)",
+  "display": "Wanibuchi Akari",
+  "japanese": "鰐渕 アカリ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society (blue archive)",
+  "tag": "Izumi (Blue Archive)",
+  "display": "Shishidō Izumi",
+  "japanese": "獅子堂 イズミ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Gourmet Research Society (blue archive)",
+  "tag": "Junko (Blue Archive)",
+  "display": "Akashi Junko",
+  "japanese": "赤司 ジュンコ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "School Lunch Club",
+  "tag": "Fuuka (Blue Archive)",
+  "display": "Aikiyo Fuuka",
+  "japanese": "愛清 フウカ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "School Lunch Club",
+  "tag": "Juri (Blue Archive)",
+  "display": "Ushimaki Juri",
+  "japanese": "牛牧 ジュリ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Medical Emergency Club",
+  "tag": "Sena (Blue Archive)",
+  "display": "Himuro Sena",
+  "japanese": "氷室 セナ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Medical Emergency Club",
+  "tag": "Medical Emergency Club Member (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Hot Springs Development Department",
+  "tag": "Kasumi (Blue Archive)",
+  "display": "Kinugawa Kasumi",
+  "japanese": "鬼怒川 カスミ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Hot Springs Development Department",
+  "tag": "Megu (Blue Archive)",
+  "display": "Shimokura Megu",
+  "japanese": "下倉 メグ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Hot Springs Development Department",
+  "tag": "Hot Springs Department Member (blue archive)",
+  "display": null,
+  "japanese": "温泉開発部員"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Twinkle Twinkle Club",
+  "tag": "Erika (Blue Archive)",
+  "display": "Hatami Erika",
+  "japanese": "旗見 エリカ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Twinkle Twinkle Club",
+  "tag": "Kirara (Blue Archive)",
+  "display": "Yozakura Kirara",
+  "japanese": "夜桜 キララ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Gehenna Revival Force",
+  "tag": "Mayumi (Blue Archive)",
+  "display": "Furihata Mayumi",
+  "japanese": "降旗マユミ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Gehenna Revival Force",
+  "tag": "Karen (Blue Archive)",
+  "display": "Myoraku Karen",
+  "japanese": "明楽カレン"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Gehenna Revival Force",
+  "tag": "Shouko (Blue Archive)",
+  "display": "Igarashi Shouko",
+  "japanese": "五十嵐ショウコ"
+ },
+ {
+  "school": "Gehenna Academy",
+  "section": "Others",
+  "tag": "Gehenna Student (Blue Archive)",
+  "display": null,
+  "japanese": "ゲヘナ生徒"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Tea Party (blue archive)",
+  "tag": "Nagisa (Blue Archive)",
+  "display": "Kirifuji Nagisa",
+  "japanese": "桐藤 ナギサ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Tea Party (blue archive)",
+  "tag": "Mika (Blue Archive)",
+  "display": "Misono Mika",
+  "japanese": "聖園 ミカ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Tea Party (blue archive)",
+  "tag": "Seia (Blue Archive)",
+  "display": "Yurizono Seia",
+  "japanese": "百合園 セイア"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Tea Party (blue archive)",
+  "tag": "Tea Party Militant (Blue Archive)",
+  "display": "Tea Party Member / Militant",
+  "japanese": null
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Justice Task Force (blue archive)",
+  "tag": "Tsurugi (Blue Archive)",
+  "display": "Kenzaki Tsurugi",
+  "japanese": "剣先 ツルギ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Justice Task Force (blue archive)",
+  "tag": "Hasumi (Blue Archive)",
+  "display": "Hanekawa Hasumi",
+  "japanese": "羽川 ハスミ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Justice Task Force (blue archive)",
+  "tag": "Mashiro (Blue Archive)",
+  "display": "Shizuyama Mashiro",
+  "japanese": "静山 マシロ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Justice Task Force (blue archive)",
+  "tag": "Ichika (Blue Archive)",
+  "display": "Nakamasa Ichika",
+  "japanese": "仲正 イチカ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Justice Task Force (blue archive)",
+  "tag": "Justice Task Force Member (blue Archive)",
+  "display": null,
+  "japanese": "正義実現委員会部員"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Sisterhood (blue archive)",
+  "tag": "Sakurako (Blue Archive)",
+  "display": "Utazumi Sakurako",
+  "japanese": "歌住 サクラコ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Sisterhood (blue archive)",
+  "tag": "Hinata (Blue Archive)",
+  "display": "Wakaba Hinata",
+  "japanese": "若葉 ヒナタ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Sisterhood (blue archive)",
+  "tag": "Mari (Blue Archive)",
+  "display": "Iochi Mari",
+  "japanese": "伊落 マリー"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Make-Up Work Club (blue archive)",
+  "tag": "Hifumi (Blue Archive)",
+  "display": "Ajitani Hifumi",
+  "japanese": "阿慈谷 ヒフミ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Make-Up Work Club (blue archive)",
+  "tag": "Hanako (Blue Archive)",
+  "display": "Urawa Hanako",
+  "japanese": "浦和 ハナコ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Make-Up Work Club (blue archive)",
+  "tag": "Azusa (Blue Archive)",
+  "display": "Shirasu Azusa",
+  "japanese": "白洲 アズサ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Make-Up Work Club (blue archive)",
+  "tag": "Koharu (Blue Archive)",
+  "display": "Shimoe Koharu",
+  "japanese": "下江 コハル"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "After-School Sweets Club (blue archive)",
+  "tag": "Airi (Blue Archive)",
+  "display": "Kurimura Airi",
+  "japanese": "栗村 アイリ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "After-School Sweets Club (blue archive)",
+  "tag": "Yoshimi (Blue Archive)",
+  "display": "Ibaraki Yoshimi",
+  "japanese": "伊原木 ヨシミ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "After-School Sweets Club (blue archive)",
+  "tag": "Natsu (Blue Archive)",
+  "display": "Yutori Natsu",
+  "japanese": "柚鳥 ナツ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "After-School Sweets Club (blue archive)",
+  "tag": "Kazusa (Blue Archive)",
+  "display": "Kyoyama Kazusa",
+  "japanese": "杏山 カズサ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Remedial Knights (blue archive)",
+  "tag": "Mine (Blue Archive)",
+  "display": "Aomori Mine",
+  "japanese": "蒼森 ミネ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Remedial Knights (blue archive)",
+  "tag": "Serina (Blue Archive)",
+  "display": "Sumi Serina",
+  "japanese": "鷲見 セリナ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Remedial Knights (blue archive)",
+  "tag": "Hanae (Blue Archive)",
+  "display": "Asagao Hanae",
+  "japanese": "朝顔 ハナエ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Library Committee",
+  "tag": "Ui (Blue Archive)",
+  "display": "Kozeki Ui",
+  "japanese": "古関 ウイ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Library Committee",
+  "tag": "Shimiko (Blue Archive)",
+  "display": "Endō Shimiko",
+  "japanese": "円堂 シミコ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Vigilante Crew",
+  "tag": "Suzumi (Blue Archive)",
+  "display": "Morizuki Suzumi",
+  "japanese": "守月 スズミ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Vigilante Crew",
+  "tag": "Reisa (Blue Archive)",
+  "display": "Uzawa Reisa",
+  "japanese": "宇沢 レイサ"
+ },
+ {
+  "school": "Trinity General School",
+  "section": "Others",
+  "tag": "Trinity Student (Blue Archive)",
+  "display": null,
+  "japanese": "トリニティ生徒"
+ },
+ {
+  "school": "Arius Satellite School",
+  "section": "Arius Squad (blue archive)",
+  "tag": "Saori (Blue Archive)",
+  "display": "Jōmae Saori",
+  "japanese": "錠前 サオリ"
+ },
+ {
+  "school": "Arius Satellite School",
+  "section": "Arius Squad (blue archive)",
+  "tag": "Atsuko (Blue Archive)",
+  "display": "Hakari Atsuko",
+  "japanese": "秤 アツコ"
+ },
+ {
+  "school": "Arius Satellite School",
+  "section": "Arius Squad (blue archive)",
+  "tag": "Misaki (Blue Archive)",
+  "display": "Imashino Misaki",
+  "japanese": "戒野 ミサキ"
+ },
+ {
+  "school": "Arius Satellite School",
+  "section": "Arius Squad (blue archive)",
+  "tag": "Hiyori (Blue Archive)",
+  "display": "Tsuchinaga Hiyori",
+  "japanese": "槌永 ヒヨリ"
+ },
+ {
+  "school": "Arius Satellite School",
+  "section": "Nicomedia's Troop",
+  "tag": "Subaru (blue archive)",
+  "display": "Kakehashi Subaru",
+  "japanese": "梯スバル"
+ },
+ {
+  "school": "Arius Satellite School",
+  "section": "Nicomedia's Troop",
+  "tag": "Maia (Blue Archive)",
+  "display": "Tachiki Maia",
+  "japanese": "立木マイア"
+ },
+ {
+  "school": "Arius Satellite School",
+  "section": "Others",
+  "tag": "Arius Student (Blue Archive)",
+  "display": null,
+  "japanese": "アリウスの生徒"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Seminar (blue archive)",
+  "tag": "Rio (Blue Archive)",
+  "display": "Tsukatsuki Rio",
+  "japanese": "調月 リオ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Seminar (blue archive)",
+  "tag": "Yuuka (Blue Archive)",
+  "display": "Hayase Yuuka",
+  "japanese": "早瀬 ユウカ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Seminar (blue archive)",
+  "tag": "Noa (Blue Archive)",
+  "display": "Ushio Noa",
+  "japanese": "生塩 ノア"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Seminar (blue archive)",
+  "tag": "Koyuki (Blue Archive)",
+  "display": "Kurosaki Koyuki",
+  "japanese": "黒崎 コユキ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Cleaning & Clearing (blue archive)",
+  "tag": "Neru (Blue Archive)",
+  "display": "Mikamo Neru",
+  "japanese": "美甘 ネル"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Cleaning & Clearing (blue archive)",
+  "tag": "Asuna (Blue Archive)",
+  "display": "Ichinose Asuna",
+  "japanese": "一之瀬 アスナ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Cleaning & Clearing (blue archive)",
+  "tag": "Karin (Blue Archive)",
+  "display": "Kakudate Karin",
+  "japanese": "角楯 カリン"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Cleaning & Clearing (blue archive)",
+  "tag": "Akane (Blue Archive)",
+  "display": "Murokasa Akane",
+  "japanese": "室笠 アカネ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Cleaning & Clearing (blue archive)",
+  "tag": "Toki (Blue Archive)",
+  "display": "Asuma Toki",
+  "japanese": "飛鳥馬 トキ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Game Development Department (blue archive)",
+  "tag": "Yuzu (Blue Archive)",
+  "display": "Hanaoka Yuzu",
+  "japanese": "花岡 ユズ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Game Development Department (blue archive)",
+  "tag": "Momoi (Blue Archive)",
+  "display": "Saiba Momoi",
+  "japanese": "才羽 モモイ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Game Development Department (blue archive)",
+  "tag": "Midori (Blue Archive)",
+  "display": "Saiba Midori",
+  "japanese": "才羽 ミドリ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Game Development Department (blue archive)",
+  "tag": "Aris (blue archive)",
+  "display": "Tendou Arisu",
+  "japanese": "天童 アリス"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Engineering Department (blue archive)",
+  "tag": "Utaha (Blue Archive)",
+  "display": "Shiraishi Utaha",
+  "japanese": "白石 ウタハ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Engineering Department (blue archive)",
+  "tag": "Hibiki (Blue Archive)",
+  "display": "Nekozuka Hibiki",
+  "japanese": "猫塚 ヒビキ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Engineering Department (blue archive)",
+  "tag": "Kotori (Blue Archive)",
+  "display": "Toyomi Kotori",
+  "japanese": "豊見 コトリ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Veritas (blue archive)",
+  "tag": "Chihiro (Blue Archive)",
+  "display": "Kagami Chihiro",
+  "japanese": "各務 チヒロ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Veritas (blue archive)",
+  "tag": "Kotama (Blue Archive)",
+  "display": "Otose Kotama",
+  "japanese": "音瀬  コタマ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Veritas (blue archive)",
+  "tag": "Hare (Blue Archive)",
+  "display": "Omagari Hare",
+  "japanese": "小鈎 ハレ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Veritas (blue archive)",
+  "tag": "Maki (Blue Archive)",
+  "display": "Konuri Maki",
+  "japanese": "小塗 マキ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Super Phenomenon Task Force (blue archive)",
+  "tag": "Himari (Blue Archive)",
+  "display": "Akeboshi Himari",
+  "japanese": "明星 ヒマリ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Super Phenomenon Task Force (blue archive)",
+  "tag": "Eimi (Blue Archive)",
+  "display": "Izumimoto Eimi",
+  "japanese": "和泉元  エイミ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Super Phenomenon Task Force (blue archive)",
+  "tag": "Kei (blue archive)",
+  "display": "Tendou Kei",
+  "japanese": "天童ケイ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Athletic Training Club",
+  "tag": "rei (blue archive)",
+  "display": "Nomasa Rei",
+  "japanese": "野正レイ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Athletic Training Club",
+  "tag": "Sumire (Blue Archive)",
+  "display": "Otohana Sumire",
+  "japanese": "乙花 スミレ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Pseudoscience Club",
+  "tag": "Mirai (blue archive)",
+  "display": "Azuma Mirai",
+  "japanese": "ミライ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Pseudoscience Club",
+  "tag": "Tsubasa (blue Archive)",
+  "display": "Hanemoto Tsubasa",
+  "japanese": "羽咋ツバサ"
+ },
+ {
+  "school": "Millennium Science School",
+  "section": "Others",
+  "tag": "Millennium Science School Student (blue archive)",
+  "display": null,
+  "japanese": "ミレニアム生徒"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Red Winter Secretariat",
+  "tag": "Cherino (Blue Archive)",
+  "display": "Renkawa Cherino",
+  "japanese": "連河 チェリノ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Red Winter Secretariat",
+  "tag": "Tomoe (Blue Archive)",
+  "display": "Sashiro Tomoe",
+  "japanese": "佐城 トモエ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Red Winter Secretariat",
+  "tag": "Marina (Blue Archive)",
+  "display": "Ikekura Marina",
+  "japanese": "池倉 マリナ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Red Winter Secretariat",
+  "tag": "Red Winter Guard (blue archive)",
+  "display": null,
+  "japanese": "レッドウィンター親衛隊"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Spec Ops No. 227",
+  "tag": "Shigure (Blue Archive)",
+  "display": "Mayoi Shigure",
+  "japanese": "間宵 シグレ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Spec Ops No. 227",
+  "tag": "Nodoka (Blue Archive)",
+  "display": "Amami Nodoka",
+  "japanese": "天見 ノドカ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Knowledge Liberation Front",
+  "tag": "Meru (Blue Archive)",
+  "display": "Himeki Meru",
+  "japanese": "姫木 メル"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Knowledge Liberation Front",
+  "tag": "Momiji (Blue Archive)",
+  "display": "Akīzumi Momiji",
+  "japanese": "秋泉 モミジ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Labor Party",
+  "tag": "Minori (Blue Archive)",
+  "display": "Yasumori Minori",
+  "japanese": "安守 ミノリ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Labor Party",
+  "tag": "Labor Party Member (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Publishing Department",
+  "tag": "Yakumo (Blue Archive)",
+  "display": "Aramaki Yakumo",
+  "japanese": "荒槇 ヤクモ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Publishing Department",
+  "tag": "Takane (Blue Archive)",
+  "display": "Miyoshi Takane",
+  "japanese": "三善 タカネ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "spec_ops_no._183_(blue_archive)",
+  "tag": "Anna (Blue Archive)",
+  "display": "Niki Anna",
+  "japanese": "仁木アンナ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "spec_ops_no._183_(blue_archive)",
+  "tag": "Erina (Blue Archive)",
+  "display": "Niki Erina",
+  "japanese": "二木エリナ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "spec_ops_no._183_(blue_archive)",
+  "tag": "Rana (Blue Archive)",
+  "display": "Furuhata Rana",
+  "japanese": "古畑ラナ"
+ },
+ {
+  "school": "Red Winter Federal Academy",
+  "section": "Others",
+  "tag": "Red Winter Student (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Yin-Yang Club (blue_archive)",
+  "tag": "Niya (Blue Archive)",
+  "display": "Amachi Niya",
+  "japanese": "天地 ニヤ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Yin-Yang Club (blue_archive)",
+  "tag": "Kaho (Blue Archive)",
+  "display": "Kuwakami Kaho",
+  "japanese": "桑上 カホ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Yin-Yang Club (blue_archive)",
+  "tag": "Chise (Blue Archive)",
+  "display": "Waraku Chise",
+  "japanese": "和楽 チセ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "hyakkaryouran_(blue_archive)",
+  "tag": "Ayame (blue archive)",
+  "display": "Nanakado Ayame",
+  "japanese": "七稜 アヤメ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "hyakkaryouran_(blue_archive)",
+  "tag": "Nagusa (Blue Archive)",
+  "display": "Goryou Nagusa",
+  "japanese": "御稜 ナグサ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "hyakkaryouran_(blue_archive)",
+  "tag": "Yukari (Blue Archive)",
+  "display": "Kadenokouji Yukari",
+  "japanese": "勘解由小路 ユカリ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "hyakkaryouran_(blue_archive)",
+  "tag": "Kikyou (Blue Archive)",
+  "display": "Kiryuu Kikyou",
+  "japanese": "桐生 キキョウ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "hyakkaryouran_(blue_archive)",
+  "tag": "Renge (Blue Archive)",
+  "display": "Fuwa Renge",
+  "japanese": "不破 レンゲ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Inner Discipline Club (blue archive)",
+  "tag": "Tsubaki (Blue Archive)",
+  "display": "Kasuga Tsubaki",
+  "japanese": "春日 ツバキ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Inner Discipline Club (blue archive)",
+  "tag": "Mimori (Blue Archive)",
+  "display": "Mizuha Mimori",
+  "japanese": "水羽 ミモリ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Inner Discipline Club (blue archive)",
+  "tag": "Kaede (Blue Archive)",
+  "display": "Isami Kaede",
+  "japanese": "勇美 カエデ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Festival Operations Department",
+  "tag": "Shizuko (Blue Archive)",
+  "display": "Kawawa Shizuko",
+  "japanese": "河和 シズコ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Festival Operations Department",
+  "tag": "Pina (Blue Archive)",
+  "display": "Asahina Pina",
+  "japanese": "朝比奈 フィーナ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Festival Operations Department",
+  "tag": "Umika (Blue Archive)",
+  "display": "Satohama Umika",
+  "japanese": "里浜 ウミカ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Ninjutsu Research Club (blue archive)",
+  "tag": "Michiru (Blue Archive)",
+  "display": "Chidori Michiru",
+  "japanese": "千鳥 ミチル"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Ninjutsu Research Club (blue archive)",
+  "tag": "Izuna (Blue Archive)",
+  "display": "Kuda Izuna",
+  "japanese": "久田 イズナ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Ninjutsu Research Club (blue archive)",
+  "tag": "Tsukuyo (Blue Archive)",
+  "display": "Oono Tsukuyo",
+  "japanese": "大野 ツクヨ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Flowers, Birds, Wind and Moon Club",
+  "tag": "shuro (blue archive)",
+  "display": "Yabuki Shuro",
+  "japanese": "箭吹 シュロ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Flowers, Birds, Wind and Moon Club",
+  "tag": "Azami (blue archive)",
+  "display": "Habu Azami",
+  "japanese": "土生 アザミ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Others",
+  "tag": "Kuzunoha (blue archive)",
+  "display": null,
+  "japanese": "クズノハ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Others",
+  "tag": "Battle Karuta Club Member (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Others",
+  "tag": "Chlorella Observation Club Member (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Others",
+  "tag": "Rakugo Fitness Club Member (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Others",
+  "tag": "Natsuki (blue archive)",
+  "display": "Asakusa Natsuki",
+  "japanese": "浅草ナツキ"
+ },
+ {
+  "school": "Allied Hyakkiyako Academy",
+  "section": "Suspended",
+  "tag": "Wakamo (blue archive)",
+  "display": "Kosaka Wakamo",
+  "japanese": "狐坂 ワカモ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Black Tortoise Promenade",
+  "tag": "Rumi (Blue Archive)",
+  "display": "Akeshiro Rumi",
+  "japanese": "朱城 ルミ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Black Tortoise Promenade",
+  "tag": "Reijo (blue archive)",
+  "display": "Kayama Reijo",
+  "japanese": "鹿山 レイジョ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Black Tortoise Promenade",
+  "tag": "Black Tortoise Promenade Member (SG) (blue archive)",
+  "display": null,
+  "japanese": "玄武商会メンバー"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Genryumon",
+  "tag": "Kisaki (blue_archive)",
+  "display": "Ryuuge Kisaki",
+  "japanese": "竜華 キサキ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Genryumon",
+  "tag": "Mina (blue archive)",
+  "display": "Konoe Mina",
+  "japanese": "近衛 ミナ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Genryumon",
+  "tag": "Kanae (Blue Archive)",
+  "display": "Miyauchi Kanae",
+  "japanese": "宮内 カナエ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Genryumon",
+  "tag": "Genryumon Member (blue archive)",
+  "display": null,
+  "japanese": "玄龍門の構成員"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Plum Blossom Garden",
+  "tag": "Shun (Blue Archive)",
+  "display": "Sunohara Shun",
+  "japanese": "春原 シュン"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Plum Blossom Garden",
+  "tag": "Kokona (Blue Archive)",
+  "display": "Sunohara Kokona",
+  "japanese": "春原 ココナ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Fledglings Class (blue archive)",
+  "tag": "Nagomi (blue Archive)",
+  "display": "Iojaku Nagomi",
+  "japanese": "五百雀 ナゴミ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Fledglings Class (blue archive)",
+  "tag": "Suiko (Blue Archive)",
+  "display": "Takanosu Suiko",
+  "japanese": "鷹野主 スイコ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Fledglings Class (blue archive)",
+  "tag": "Youko (Blue Archive)",
+  "display": "Utou Youko",
+  "japanese": "烏頭尾 ヨウコ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Eastern Alchemy Society",
+  "tag": "Saya (Blue Archive)",
+  "display": "Yakushi Saya",
+  "japanese": "薬子 サヤ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Peking Opera Club",
+  "tag": "Kaguya (Blue Archive)",
+  "display": "Urushibara Kaguya",
+  "japanese": "漆原 カグヤ"
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Peking Opera Club",
+  "tag": "Ponytail Peking Opera Club Student (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Peking Opera Club",
+  "tag": "Twin Bun Peking Opera Club Student (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Others",
+  "tag": "Shanhaijing Secondary School Student (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Shanhaijing Senior Secondary School",
+  "section": "Suspended",
+  "tag": "Kai (Blue Archive)",
+  "display": "Shintani Kai",
+  "japanese": "申谷 カイ"
+ },
+ {
+  "school": "Valkyrie Police Academy",
+  "section": "Public Security Bureau",
+  "tag": "kanna (blue archive)",
+  "display": "Ogata Kanna",
+  "japanese": "尾刃 カンナ"
+ },
+ {
+  "school": "Valkyrie Police Academy",
+  "section": "Public Security Bureau",
+  "tag": "Konoka (Blue Archive)",
+  "display": "Shima Konoka",
+  "japanese": "志真コノカ"
+ },
+ {
+  "school": "Valkyrie Police Academy",
+  "section": "Community Safety Bureau",
+  "tag": "Kirino (Blue Archive)",
+  "display": "Nakatsukasa Kirino",
+  "japanese": "中務 キリノ"
+ },
+ {
+  "school": "Valkyrie Police Academy",
+  "section": "Community Safety Bureau",
+  "tag": "Fubuki (Blue Archive)",
+  "display": "Nemugaki Fubuki",
+  "japanese": "合歓垣 フブキ"
+ },
+ {
+  "school": "Valkyrie Police Academy",
+  "section": "Corrections Bureau",
+  "tag": "Misuzu (blue Archive)",
+  "display": "Kanbara Misuzu",
+  "japanese": "ミスズ"
+ },
+ {
+  "school": "Valkyrie Police Academy",
+  "section": "Fire Department",
+  "tag": "Blonde Firefighter Girl (blue_archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Valkyrie Police Academy",
+  "section": "Fire Department",
+  "tag": "Grey-Haired Firefighter Girl (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Valkyrie Police Academy",
+  "section": "Others",
+  "tag": "Valkyrie Police Academy Student (blue_archive)",
+  "display": null,
+  "japanese": "ヴァルキューレ生徒"
+ },
+ {
+  "school": "Kronos School of Journalism",
+  "section": "Kronos Press Bureau",
+  "tag": "Shinon (Blue Archive)",
+  "display": "Kawaru Shinon",
+  "japanese": "川流 シノン"
+ },
+ {
+  "school": "Kronos School of Journalism",
+  "section": "Kronos Press Bureau",
+  "tag": "Mai (Blue Archive)",
+  "display": "Kazamaki Mai",
+  "japanese": "風巻 マイ"
+ },
+ {
+  "school": "SRT Special Academy",
+  "section": "Fox Platoon (blue archive)",
+  "tag": "Yukino (Blue Archive)",
+  "display": "Shichido Yukino",
+  "japanese": "七度 ユキノ"
+ },
+ {
+  "school": "SRT Special Academy",
+  "section": "Fox Platoon (blue archive)",
+  "tag": "Niko (blue archive)",
+  "display": "Yoshino Niko",
+  "japanese": "ニコ"
+ },
+ {
+  "school": "SRT Special Academy",
+  "section": "Fox Platoon (blue archive)",
+  "tag": "Otogi (Blue Archive)",
+  "display": "Tenjinyama Otogi",
+  "japanese": "オトギ"
+ },
+ {
+  "school": "SRT Special Academy",
+  "section": "Fox Platoon (blue archive)",
+  "tag": "Kurumi (Blue Archive)",
+  "display": "Takakura Kurumi",
+  "japanese": "クルミ"
+ },
+ {
+  "school": "SRT Special Academy",
+  "section": "Rabbit Platoon (blue archive)",
+  "tag": "Miyako (Blue Archive)",
+  "display": "Tsukiyuki Miyako",
+  "japanese": "月雪 ミヤコ"
+ },
+ {
+  "school": "SRT Special Academy",
+  "section": "Rabbit Platoon (blue archive)",
+  "tag": "Saki (Blue Archive)",
+  "display": "Sorai Saki",
+  "japanese": "空井 サキ"
+ },
+ {
+  "school": "SRT Special Academy",
+  "section": "Rabbit Platoon (blue archive)",
+  "tag": "Miyu (Blue Archive)",
+  "display": "Kasumizawa Miyu",
+  "japanese": "霞沢 ミユ"
+ },
+ {
+  "school": "SRT Special Academy",
+  "section": "Rabbit Platoon (blue archive)",
+  "tag": "Moe (Blue Archive)",
+  "display": "Kazekura Moe",
+  "japanese": "風倉 モエ"
+ },
+ {
+  "school": "Highlander Railway Academy",
+  "section": "Central Control Center",
+  "tag": "Hikari (Blue Archive)",
+  "display": "Tachibana Hikari",
+  "japanese": "橘 ヒカリ"
+ },
+ {
+  "school": "Highlander Railway Academy",
+  "section": "Central Control Center",
+  "tag": "Nozomi (Blue Archive)",
+  "display": "Tachibana Nozomi",
+  "japanese": "橘 ノゾミ"
+ },
+ {
+  "school": "Highlander Railway Academy",
+  "section": "Highlander Supervision Office",
+  "tag": "Suou (Blue Archive)",
+  "display": "Asagiri Suou",
+  "japanese": "朝霧 スオウ"
+ },
+ {
+  "school": "Highlander Railway Academy",
+  "section": "Freight Logistics Department",
+  "tag": "Aoba (Blue Archive)",
+  "display": "Utsumi Aoba",
+  "japanese": "内海 アオバ"
+ },
+ {
+  "school": "Highlander Railway Academy",
+  "section": "Others",
+  "tag": "Highlander Railway Academy Student (Blue Archive)",
+  "display": null,
+  "japanese": "ハイランダー生徒"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Occult Studies Club (blue archive)",
+  "tag": "Eri (Blue Archive)",
+  "display": "Shirao Eri",
+  "japanese": "白尾 エリ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Occult Studies Club (blue archive)",
+  "tag": "Kanoe (Blue Archive)",
+  "display": "Itagaki Kanoe",
+  "japanese": "板垣 カノエ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Occult Studies Club (blue archive)",
+  "tag": "Rena (Blue Archive)",
+  "display": "Kinui Rena",
+  "japanese": "衣斐 レナ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Occult Studies Club (blue archive)",
+  "tag": "Tsumugi (Blue Archive)",
+  "display": "Shiina Tsumugi",
+  "japanese": "椎名 ツムギ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Free Trade Cartel (blue archive)",
+  "tag": "Miyo (Blue Archive)",
+  "display": "Sakurai Miyo",
+  "japanese": "桜井 ミヨ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Free Trade Cartel (blue archive)",
+  "tag": "Ritsu (Blue Archive)",
+  "display": "Usuba Ritsu",
+  "japanese": "薄葉 リツ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Free Trade Cartel (blue archive)",
+  "tag": "Fuyu (Blue Archive)",
+  "display": "Wakasa Fuyu",
+  "japanese": "若狭 フユ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Arts Council",
+  "tag": "Manami (Blue Archive)",
+  "display": null,
+  "japanese": "マナミ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Dormitory Supervisor Corps",
+  "tag": "Akira (Blue Archive)",
+  "display": "Kiyosumi Akira",
+  "japanese": "清澄 アキラ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Dormitory Supervisor Corps",
+  "tag": "Hiromi (Blue Archive)",
+  "display": null,
+  "japanese": "ヒロミ"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Others",
+  "tag": "Wildhunt Art Academy Student (AR) (Blue Archive)",
+  "display": null,
+  "japanese": "ワイルドハント アート アカデミーの学生(AR)"
+ },
+ {
+  "school": "Wild Hunt Academy of Arts",
+  "section": "Others",
+  "tag": "Wildhunt Art Academy Student (SMG) (Blue Archive)",
+  "display": null,
+  "japanese": "ワイルドハント アート アカデミーの学生(SMG)"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Trident",
+  "tag": "sumika (blue archive)",
+  "display": "Komori Sumika",
+  "japanese": "小森スミカ"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Diving Club (blue archive)",
+  "tag": "Kokoro (Blue Archive)",
+  "display": "Toumi Kokoro",
+  "japanese": "渡海ココロ"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Diving Club (blue archive)",
+  "tag": "Sayuri (Blue Archive)",
+  "display": null,
+  "japanese": "サユリ"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Diving Club (blue archive)",
+  "tag": "Kotone (Blue Archive)",
+  "display": "Fuchigami Kotone",
+  "japanese": "淵上コトネ"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Diving Club (blue archive)",
+  "tag": "Makina (Blue Archive)",
+  "display": null,
+  "japanese": "マキナ"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Others",
+  "tag": "Ami (Blue Archive)",
+  "display": "Tomoshita Ami",
+  "japanese": "灯下アミ"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Others",
+  "tag": "Minato (blue archive)",
+  "display": "Umiji Minato",
+  "japanese": "海路ミナト"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Others",
+  "tag": "Mitsuki (blue archive)",
+  "display": "Sengoku Mitsuki",
+  "japanese": "千石ミツキ"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Others",
+  "tag": "Sanae (Blue Archive)",
+  "display": "Funamori Sanae",
+  "japanese": "船守サナエ"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Others",
+  "tag": "Odyssey Maritime School NPC (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Others",
+  "tag": "Bunny Girl Guard (SR) (blue archive)",
+  "display": null,
+  "japanese": "バニーガール・ガード (SR)"
+ },
+ {
+  "school": "Odyssey Maritime School",
+  "section": "Others",
+  "tag": "Nanami (Blue Archive)",
+  "display": "Gonokami Nanami",
+  "japanese": "護守ナナミ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Gematria",
+  "tag": "Underground Dweller (blue Archive)",
+  "display": null,
+  "japanese": "地下生活者"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Gematria",
+  "tag": "Black Suit (Blue Archive)",
+  "display": null,
+  "japanese": "黒服"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Gematria",
+  "tag": "Maestro (blue Archive)",
+  "display": null,
+  "japanese": "マエストロ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Gematria",
+  "tag": "Golconda & Decalcomania (blue archive)",
+  "display": null,
+  "japanese": "ゴルコンダ＆デカルコマニー"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Gematria",
+  "tag": "Beatrice (blue archive)",
+  "display": null,
+  "japanese": "ベアトリーチェ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Chroma",
+  "tag": "Phrenapates (Blue Archive)",
+  "display": null,
+  "japanese": "プレナパテス"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Chroma",
+  "tag": "Plana (Blue Archive)",
+  "display": null,
+  "japanese": "プラナ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Chroma",
+  "tag": "Shiroko Terror (blue archive)",
+  "display": null,
+  "japanese": "シロコ・テラー"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Chroma",
+  "tag": "Hoshino Terror (blue archive)",
+  "display": null,
+  "japanese": "ホシノ*テラー"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Decagrammaton (blue archive)",
+  "display": null,
+  "japanese": "デカグラマトン"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Malkuth (blue archive)",
+  "display": null,
+  "japanese": "マルクト"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Ein (blue archive)",
+  "display": null,
+  "japanese": "アイン"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Ohr (blue archive)",
+  "display": null,
+  "japanese": "オウル"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Sof (blue archive)",
+  "display": null,
+  "japanese": "ソフ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Binah (Blue Archive)",
+  "display": null,
+  "japanese": "ビナー"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Chesed (Blue Archive)",
+  "display": null,
+  "japanese": "ケセド"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Hod (Blue Archive)",
+  "display": null,
+  "japanese": "ホド"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Kether (Blue Archive)",
+  "display": null,
+  "japanese": "ケテル"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Geburah (Blue Archive)",
+  "display": null,
+  "japanese": "ゲブラ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Chokmah (Blue Archive)",
+  "display": null,
+  "japanese": "コクマー"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Tiphareth (blue archive)",
+  "display": null,
+  "japanese": "ティファレト"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Yesod (Blue Archive)",
+  "display": null,
+  "japanese": "イェソド"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Daath (Blue Archive)",
+  "display": null,
+  "japanese": "ダアト"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Goliath (blue archive)",
+  "display": null,
+  "japanese": "ゴリアテ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Decagrammaton",
+  "tag": "Sweeper (blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "The Kaitengers",
+  "tag": "Kaiten FX Mk.0 (blue archive)",
+  "display": null,
+  "japanese": "無限回転寿司戦隊カイテンジャー"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Other Bosses",
+  "tag": "Hieronymus (Blue Archive)",
+  "display": null,
+  "japanese": "ヒエロニムス"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Other Bosses",
+  "tag": "Perorodzilla (blue archive)",
+  "display": null,
+  "japanese": "ペロロジラ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Other Bosses",
+  "tag": "Goz (Blue Archive)",
+  "display": null,
+  "japanese": "ゴズ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Other Bosses",
+  "tag": "The Fury of Set (blue archive)",
+  "display": null,
+  "japanese": "セトの憤怒"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Other Bosses",
+  "tag": "Gregorius (blue archive)",
+  "display": null,
+  "japanese": "グレゴリオ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Other Bosses",
+  "tag": "Kurokage (blue archive)",
+  "display": null,
+  "japanese": "クロカゲ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Other Bosses",
+  "tag": "Drumbarka (Blue Archive)",
+  "display": null,
+  "japanese": "ドラム缶ガニ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Helmet Gang",
+  "tag": "Rabu (Blue Archive)",
+  "display": "Komakaze Rabu",
+  "japanese": "河駒風 ラブ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Helmet Gang",
+  "tag": "Helmet Gang Officer (blue archive)",
+  "display": null,
+  "japanese": "ヘルメット団 幹部"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Helmet Gang",
+  "tag": "Helmet Gangster (blue archive)",
+  "display": null,
+  "japanese": "ヘルメット団"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Delinquents",
+  "tag": "Akemi (Blue Archive)",
+  "display": "Kurihama Akemi",
+  "japanese": "栗浜アケミ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Delinquents",
+  "tag": "Sukeban (MG) (blue archive)",
+  "display": null,
+  "japanese": "スケバン (MG)"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Delinquents",
+  "tag": "Sukeban (SMG) (blue archive)",
+  "display": null,
+  "japanese": "スケバン (SMG)"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Delinquents",
+  "tag": "Sukeban (SR) (blue archive)",
+  "display": null,
+  "japanese": "スケバン (SR)"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Delinquents",
+  "tag": "Seaside Sukeban (MG) (blue archive)",
+  "display": null,
+  "japanese": "海辺のスケバン (MG)"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Delinquents",
+  "tag": "Seaside Sukeban (SMG) (blue archive)",
+  "display": null,
+  "japanese": "海辺のスケバン (SMG)"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Delinquents",
+  "tag": "Seaside Sukeban (SR) (blue archive)",
+  "display": null,
+  "japanese": "海辺のスケバン (SR)"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Street Mouryou",
+  "tag": "Arata (Blue Archive)",
+  "display": null,
+  "japanese": "アラタ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Street Mouryou",
+  "tag": "Street Mouryo (MG) (blue archive)",
+  "display": null,
+  "japanese": "魑魅一座・路上流 (MG)"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Street Mouryou",
+  "tag": "Street Mouryo (RL) (Blue Archive)",
+  "display": null,
+  "japanese": "魑魅一座・路上流 (RL)"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Biker Gang",
+  "tag": "Biker Gang Boss (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Biker Gang",
+  "tag": "Biker Gang Member (SG) (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Biker Gang",
+  "tag": "Biker Gang Member (AR) (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Biker Gang",
+  "tag": "Biker Gang Member (MG) (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Kaiser Corp.",
+  "tag": "Kaiser President (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Kaiser Corp.",
+  "tag": "Kaiser PMC General (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Kaiser Corp.",
+  "tag": "Kaiser PMC Director (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Kaiser Corp.",
+  "tag": "Kaiser PMC Robot Mercenary (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Kaiser Corp.",
+  "tag": "Kaiser PMC Mercenary (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Mystic",
+  "tag": "Ambrosius (blue archive)",
+  "display": null,
+  "japanese": "アンブロジウス"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Mystic",
+  "tag": "Barbara (blue archive)",
+  "display": null,
+  "japanese": "バルバラ"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Mystic",
+  "tag": "Justina Follower (blue archive)",
+  "display": null,
+  "japanese": "ユスティナ信徒"
+ },
+ {
+  "school": "Villains, Enemies, and Mobs",
+  "section": "Mystic",
+  "tag": "Angel of Revelation (Blue Archive)",
+  "display": null,
+  "japanese": "黙示録の天使"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": null,
+  "tag": "professor niyaniya (blue archive)",
+  "display": "Professor Smug",
+  "japanese": "ニヤニヤ教授"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Kivotos Residents",
+  "tag": "Master Shiba (blue archive)",
+  "display": null,
+  "japanese": "柴大将"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Kivotos Residents",
+  "tag": "Android (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Kivotos Residents",
+  "tag": "Descartes (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Kivotos Residents",
+  "tag": "Nameless Priest (blue archive)",
+  "display": null,
+  "japanese": "無名の司祭"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Kivotos Residents",
+  "tag": "Angler (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Momo Friends",
+  "tag": "Peroro (Blue Archive)",
+  "display": null,
+  "japanese": "ペロロ"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Momo Friends",
+  "tag": "Big Brother (Blue Archive)",
+  "display": null,
+  "japanese": "ビッグブラザー"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Momo Friends",
+  "tag": "Mr. Nicholai (Blue Archive)",
+  "display": null,
+  "japanese": "Mr.ニコライ"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Momo Friends",
+  "tag": "Angry Adelie (Blue Archive)",
+  "display": null,
+  "japanese": "アングリーアデリー"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Momo Friends",
+  "tag": "Skullman (Blue Archive)",
+  "display": null,
+  "japanese": "スカルマン"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Momo Friends",
+  "tag": "Pinky-Paca (Blue Archive)",
+  "display": null,
+  "japanese": "ピンキーパカ"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Momo Friends",
+  "tag": "Wavecat (Blue Archive)",
+  "display": null,
+  "japanese": "ウェーブキャット"
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Extra Characters",
+  "tag": "An (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Extra Characters",
+  "tag": "Ao (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Unused",
+  "tag": "Kanna (Unused Character) (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Unused",
+  "tag": "Miria (Unused Character) (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Unused",
+  "tag": "Nao (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Unused",
+  "tag": "Reijo (Unused Character) (Blue Archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Unused",
+  "tag": "Rone (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Unused",
+  "tag": "Pei (blue archive)",
+  "display": null,
+  "japanese": null
+ },
+ {
+  "school": "Other Students, NPCs and Misc.",
+  "section": "Unused",
+  "tag": "Yukari (Unused Character) (Blue Archive)",
+  "display": null,
+  "japanese": null
+ }
+]
