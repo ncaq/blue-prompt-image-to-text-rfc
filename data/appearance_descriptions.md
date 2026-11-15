@@ -1,11 +1,14 @@
 # 外見記述の生成結果
 
-00-attributes.md の分類体系に `data/appearance_dataset.json` のタグを解決した結果です。
+`00-attributes.md`の分類体系に`data/appearance_dataset.json`のタグを当てはめた結果です。
+`scripts/build_appearance_descriptions.py`で生成しています。
 
-- キャラ: 126 / 衣装ペア: 181
-- 保持タグ: 2021 / 除外(トリガー・メタ): 286
+- キャラ: 126
+- 衣装: 181
+- 保持したタグ: 2021
+- 除外したタグ(トリガー以外のメタタグなど): 286
 
-記述は Identity セグメント → Outfit セグメントの順で並べます。
+記述はIdentityセグメント、Outfitセグメントの順に並べます。
 
 ---
 
@@ -79,7 +82,7 @@
 
 - Identity: `pink_hair, long_hair, yellow_eyes, large_breasts, horns, demon_horns, brown_horns`
 - Outfit: `white_shirt, collared_shirt, coat_on_shoulders, long_sleeves, fur_trim, black_skirt, neck_ribbon, red_ribbon, white_gloves`
-- 注記: coat_on_shouldersd -> coat_on_shoulders (stray d)
+- 注記: `coat_on_shouldersd -> coat_on_shoulders (stray d)`
 
 ### dress
 
@@ -110,7 +113,7 @@
 - Identity: `twin_braids, hair_bow, hood_up, halo`
 - Outfit: `white_jacket, hooded_jacket, white_dress, long_sleeves, black_gloves`
 
-## 奥空  アヤネ (ayane)
+## 奥空 アヤネ (ayane)
 
 ### normal
 
@@ -130,7 +133,7 @@
 
 - Identity: `angel_wings, white_wings, feathered_wings`
 - Outfit: `white_jacket, open_jacket, black_dress, black_sailor_collar, long_sleeves`
-- 注記: l_feathered_wings -> feathered_wings (leading char dropped)
+- 注記: `l_feathered_wings -> feathered_wings (leading char dropped)`
 
 ### swimsuit
 
@@ -180,7 +183,7 @@
 - Identity: `hair_flower, small_breasts, navel`
 - Outfit: `striped_bikini, white_sailor_collar, striped_clothes, side-tie_bikini_bottom`
 
-## 和泉元  エイミ (eimi)
+## 和泉元 エイミ (eimi)
 
 ### normal
 
@@ -191,7 +194,7 @@
 
 - Identity: `pink_hair, long_hair, ponytail, pink_eyes, purple_eyes, goggles_on_head, ski_goggles, goggles, large_breasts, cleavage, navel`
 - Outfit: `black_bikini, pink_jacket, open_jacket, long_sleeves, side-tie_bikini_bottom, white_scarf`
-- 注記: side-tie_bikini_bottomni -> side-tie_bikini_bottom (stray ni)
+- 注記: `side-tie_bikini_bottomni -> side-tie_bikini_bottom (stray ni)`
 
 ## 旗見 エリカ (erika)
 
@@ -568,7 +571,7 @@
 - Identity: `small_breasts, blue_halo, halo`
 - Outfit: `black_dress, black_jacket, sleeveless_dress, long_sleeves, vertical-striped_clothes, vertical-striped_dress`
 
-## 音瀬  コタマ (kotama)
+## 音瀬 コタマ (kotama)
 
 ### camp
 
@@ -609,7 +612,7 @@
 
 - Identity: `orange_hair, long_hair, white_flower, hair_flower, blue_eyes, animal_ear_fluff, cat_ears, animal_ear_headwear, animal_ears, cat_girl, nun`
 - Outfit: `habit, white_shirt, track_jacket, gym_uniform, black_dress, sailor_collar, long_sleeves, shorts`
-- 注記: hab -> habit (truncated)
+- 注記: `hab -> habit (truncated)`
 
 ### swimsuit
 
@@ -721,7 +724,7 @@
 
 - Identity: `grey_hair, white_hair, long_hair, one_side_up, purple_eyes, bare_shoulders, bare_legs, collarbone, covered_navel, bare_arms, animal_ears, fake_animal_ears`
 - Outfit: `frilled_one-piece_swimsuit, off-shoulder_one-piece_swimsuit, blue_one-piece_swimsuit, black_one-piece_swimsuit, serafuku, off_shoulder, frills`
-- 注記: bare_ar -> bare_arms (truncated)
+- 注記: `bare_ar -> bare_arms (truncated)`
 
 ## 霞沢 ミユ (miyu)
 
@@ -1025,7 +1028,7 @@
 
 - Identity: `large_breasts, cleavage, blue_halo`
 - Outfit: `center_opening, valentine, china_dress, black_dress, bridal_gauntlets`
-- 注記: s_large_breasts -> large_breasts (leading char dropped)
+- 注記: `s_large_breasts -> large_breasts (leading char dropped)`
 
 ### small
 
@@ -1083,7 +1086,7 @@
 
 - Identity: `black_hair, short_hair, hair_between_eyes, garrison_cap, black_eyes, large_breasts, animal_ears, halo`
 - Outfit: `black_jacket, tour_guide, button_gap, white_shirt, blazer, pencil_skirt, black_skirt, miniskirt, brown_pantyhose, name_tag, red_bowtie, white_gloves`
-- 注記: absurdresrown_pantyhose -> absurdres + brown_pantyhose (run-on)
+- 注記: `absurdresrown_pantyhose -> absurdres + brown_pantyhose (run-on)`
 
 ## 大野 ツクヨ (tsukuyo)
 
@@ -1177,20 +1180,20 @@
 
 ## 未分類のロングテールタグ
 
-カテゴリへは解決したが 00-attributes.md の値リストに無いため
+カテゴリには解決できたものの、`00-attributes.md`の値リストに無いタグです。
+正規化しないルールに従い、原文のままカテゴリの末尾に置いています。
 
-カテゴリ残置へ入れたタグです(非正規化ルールで原文を保持)。
-
+該当するタグはありません。
 
 ## パース由来の汚れ
 
-- +_+ (closed-eye emoticon substitute) x1
-- absurdresrown_pantyhose -> absurdres + brown_pantyhose (run-on) x1
-- bare_ar -> bare_arms (truncated) x1
-- coat_on_shouldersd -> coat_on_shoulders (stray d) x1
-- hab -> habit (truncated) x1
-- hao (1-char fragment, dropped) x1
-- j (1-char fragment, dropped) x1
-- l_feathered_wings -> feathered_wings (leading char dropped) x1
-- s_large_breasts -> large_breasts (leading char dropped) x1
-- side-tie_bikini_bottomni -> side-tie_bikini_bottom (stray ni) x1
+- `+_+ (closed-eye emoticon substitute)`: 1件
+- `absurdresrown_pantyhose -> absurdres + brown_pantyhose (run-on)`: 1件
+- `bare_ar -> bare_arms (truncated)`: 1件
+- `coat_on_shouldersd -> coat_on_shoulders (stray d)`: 1件
+- `hab -> habit (truncated)`: 1件
+- `hao (1-char fragment, dropped)`: 1件
+- `j (1-char fragment, dropped)`: 1件
+- `l_feathered_wings -> feathered_wings (leading char dropped)`: 1件
+- `s_large_breasts -> large_breasts (leading char dropped)`: 1件
+- `side-tie_bikini_bottomni -> side-tie_bikini_bottom (stray ni)`: 1件

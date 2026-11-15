@@ -1,0 +1,35 @@
+[project]
+name = "blue-prompt-image-to-text-rfc"
+version = "0.1.0"
+description = "Collect and analyze appearance attributes of Blue Archive characters."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv]
+# スクリプト集なのでパッケージとしてはビルドしません。
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+  "B",   # flake8-bugbear
+  "C4",  # flake8-comprehensions
+  "E",   # pycodestyle errors
+  "F",   # pyflakes
+  "I",   # isort
+  "PTH", # flake8-use-pathlib
+  "RUF", # ruff-specific rules
+  "SIM", # flake8-simplify
+  "UP",  # pyupgrade
+  "W",   # pycodestyle warnings
+]
+
+[tool.pyright]
+include = ["scripts"]
+extraPaths = ["scripts"]
+pythonVersion = "3.13"
+typeCheckingMode = "standard"

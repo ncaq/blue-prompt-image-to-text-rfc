@@ -8,25 +8,33 @@ character, with each entry formatted:
 
 grouped under school / club section headings (h3, h5, ...).
 
+Input: the wiki page JSON saved from
+        https://danbooru.donmai.us/wiki_pages/list_of_blue_archive_characters.json
+        (not committed)
 Output: data/ba_char_list.json
-  {school, section, tag, japanese} per character (deduped by tag).
+    {school, section, tag, display, japanese} per character (deduped by tag).
+
+Usage: parse_danbooru_charlist.py WIKI_JSON
 """
 
 import json
 import re
+import sys
+from collections import Counter
+from pathlib import Path
 
-WIKI_JSON = "/tmp/opencode/ba_char_list.json"
-OUT_PATH = "/home/ncaq/Downloads/blue-prompt-rfc/data/ba_char_list.json"
+OUT_PATH = Path(__file__).resolve().parent.parent / "data" / "ba_char_list.json"
 
 
-def main():
-    with open(WIKI_JSON, encoding="utf-8") as f:
-        body = json.load(f)["body"]
+def main() -> None:
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    body: str = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))["body"]
     body = body.replace("\r", "")
 
-    entries = []
-    school = None
-    section = None
+    entries: list[dict[str, str | None]] = []
+    school: str | None = None
+    section: str | None = None
 
     # heading: h3#feds. General Student Council
     #          h5#foreclosure. [[Foreclosure Task Force (blue archive)|]] [tn]...[/tn]
@@ -34,9 +42,7 @@ def main():
     # character: * [[Hoshino (Blue Archive)|Takanashi Hoshino]] / 小鳥遊 ホシノ
     #            * [[Sensei (Blue Archive)|]] / 先生
     #            * [[Pandemonium Society Member (blue archive)|]]
-    char_re = re.compile(
-        r"^\s*\*\s*\[\[([^\]|]+)(?:\|([^\]]*))?\]\]\s*(?:/\s*(.*?))?\s*$"
-    )
+    char_re = re.compile(r"^\s*\*\s*\[\[([^\]|]+)(?:\|([^\]]*))?\]\]\s*(?:/\s*(.*?))?\s*$")
 
     for line in body.split("\n"):
         line = line.rstrip()
@@ -74,22 +80,21 @@ def main():
             continue
 
     # dedupe by tag (keep first)
-    seen = set()
-    unique = []
+    seen: set[str | None] = set()
+    unique: list[dict[str, str | None]] = []
     for e in entries:
         if e["tag"] in seen:
             continue
         seen.add(e["tag"])
         unique.append(e)
 
-    with open(OUT_PATH, "w") as f:
-        json.dump(unique, f, ensure_ascii=False, indent=1)
+    with OUT_PATH.open("w", encoding="utf-8") as f:
+        json.dump(unique, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
     # summary by school
-    from collections import Counter
     c = Counter(e["school"] or "?" for e in unique)
-    print(f"parsed {len(unique)} unique characters "
-          f"({len(entries)} raw) -> {OUT_PATH}")
+    print(f"parsed {len(unique)} unique characters ({len(entries)} raw) -> {OUT_PATH}")
     for k, v in c.most_common():
         print(f"  {k:45} {v}")
 

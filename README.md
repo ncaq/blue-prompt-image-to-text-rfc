@@ -1,33 +1,62 @@
-# ブルーアーカイブ生徒の外見記述属性分類(RFC 下書き)
+# ブルーアーカイブ生徒の外見記述属性分類 (RFC下書き)
 
 ## 目的
 
 <https://github.com/ncaq/blue-prompt/issues/191>
-のためのデータや実際の構造を整理する。
+のためのデータを収集して、
+外見記述の属性の構造を整理します。
 
 ---
 
-## 成果物の構成
+## 構成
 
-- 00-attributes.md: 属性カテゴリと属性値(最終的な分類体系)
-- 01-research-sources.md: 情報源と取得方法
-- 02-blue-archive-sample.md: ブルアカ生徒の実測タグ例
-- 200-char-lora-attribute-corpus.txt: 全225キャラLoRAから抽出した実タグ列
-- data/: 元データ(取得済みJSON/CSV)
-- scripts/: 取得・解析スクリプト
+- `00-attributes.md`: 属性のカテゴリと値(最終的な分類体系)
+- `01-research-sources.md`: 情報源と取得方法
+- `02-blue-archive-sample.md`: ブルアカ生徒の実測タグの例
+- `data/`: 取得したデータと、それを加工したデータ
+- `scripts/`: 取得と解析のスクリプト
 
 ---
 
 ## 収集した情報源の概要
 
-- booru系(danbooru/Gelbooru/Suikei): 成熟したタグ体系。髪/髪色/目/体/服装/
-  種族/衣装/装飾/背景/作画/フレーミングに自然に枝分かれする
-- pixiv: 日本語タグ。髪型121・髪色80・目114・ファッション435と分類が細かく、
-  アニメ描き分けに即した(ぱっつん前髪, アホ毛, 谷間, 絶対領域 など)
-- WD14 Tagger (selected_tags.csv, general 6947件): AI画像キャプタのタグ辞書。
-  使用頻度は top500 で 74.7% をカバーし、実践語彙の優先度を示す
-- Civitai LoRA記述 (blue archive 検索 308件 + Anima系全キャラLoRA 225キャラ):
-  実在キャラクターの再現に実際に効くタグ列。Identity tags(人物固有)と
-  Canon outfit(衣装)の二段区分が標準化されている
-- キャラデザ実践ガイド: 「描き分けで効く」上位数の知見
-- ブルアカwikiru/公式サイト: 記録されている公式属性(身長/誕生日/性別/学年/趣味/各バージョン一覧)
+- booru系(danbooru, Gelbooru): 成熟したタグ体系。
+  髪、髪色、目、体、服装、種族、衣装、装飾、背景、作画、構図などに自然に分かれている
+- pixiv: 日本語のタグ。
+  髪型121、髪色80、目114、ファッション435と分類が細かく、
+  アニメ絵の描き分けに即している(ぱっつん前髪、アホ毛、谷間、絶対領域など)
+- WD14 Tagger(`selected_tags.csv`のgeneralタグ6947件): 画像にタグを付けるモデルのタグ辞書。
+  上位500タグで使用回数の74.7%を占め、実際によく使われる語彙の優先度が分かる
+- Civitai LoRAの説明文(blue archiveの検索結果308件と、全キャラLoRAの225キャラ):
+  実在キャラクターの再現に実際に効くタグ列。
+  Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の標準になっている
+- キャラクターデザインの実践ガイド: 描き分けに効く代表的な知見
+- ブルアカwikiruと公式サイト: 公式の属性(身長、誕生日、性別、学年、趣味、各バージョンの一覧)
+
+---
+
+## 開発環境
+
+[Nix](https://nixos.org/)のflakeで開発環境を提供しています。
+
+```console
+nix develop
+```
+
+フォーマットとリントは以下で実行します。
+
+```console
+nix fmt
+```
+
+統合チェックは以下で実行します。
+
+```console
+nix-fast-build --option eval-cache false --no-link --skip-cached --no-nom
+```
+
+スクリプトはリポジトリのどこからでも以下のように実行できます。
+
+```console
+uv run scripts/build_appearance_descriptions.py
+```

@@ -1,27 +1,42 @@
-"""Generate the final practical attribute list: top tags by usage count from WD14 CSV."""
+"""List the WD14 general tags by usage count, the de-facto practical attribute vocabulary.
+
+Input: data/wd14_tags.csv
+Output: data/wd14_top_by_count.txt
+"""
 
 import csv
-import re
-from collections import Counter
+from pathlib import Path
 
-with open("/tmp/opencode/wd14_tags.csv") as f:
-    rows = [r for r in csv.DictReader(f)]
+DATA = Path(__file__).resolve().parent.parent / "data"
+RATING_TAGS = ("general", "sensitive", "questionable", "explicit")
+TOP_N = 200
+COVERAGE_POINTS = (10, 20, 50, 100, 200, 500)
 
-general = [r for r in rows if r["category"] == "0"
-           and r["name"] not in ("general", "sensitive", "questionable", "explicit")]
-print(f"general tags: {len(general)}")
 
-# Top by count - these are the de-facto practical attribute vocabulary
-top = sorted(general, key=lambda r: -int(r["count"] if r["count"] else 0))
+def main() -> None:
+    with (DATA / "wd14_tags.csv").open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
 
-with open("/home/ncaq/Downloads/blue-prompt-rfc/data/wd14_top_by_count.txt", "w") as f:
-    for r in top[:200]:
-        f.write(f"{r['count']:>10}  {r['name']}\n")
+    general = [r for r in rows if r["category"] == "0" and r["name"] not in RATING_TAGS]
+    print(f"general tags: {len(general)}")
 
-# Cumulative coverage check
-total = sum(int(r["count"] or 0) for r in general)
-cum = 0
-for i, r in enumerate(top, 1):
-    cum += int(r["count"] or 0)
-    if i in (10, 20, 50, 100, 200, 500):
-        print(f"top {i}: {cum/total*100:.1f}% of usage")
+    def count(r: dict[str, str]) -> int:
+        return int(r["count"] or 0)
+
+    top = sorted(general, key=count, reverse=True)
+
+    with (DATA / "wd14_top_by_count.txt").open("w", encoding="utf-8") as f:
+        for r in top[:TOP_N]:
+            f.write(f"{r['count']:>10}  {r['name']}\n")
+
+    # Cumulative coverage check.
+    total = sum(count(r) for r in general)
+    cum = 0
+    for i, r in enumerate(top, 1):
+        cum += count(r)
+        if i in COVERAGE_POINTS:
+            print(f"top {i}: {cum / total * 100:.1f}% of usage")
+
+
+if __name__ == "__main__":
+    main()

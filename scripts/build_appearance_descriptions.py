@@ -4,70 +4,40 @@ Reads data/appearance_dataset.json (one entry per character; per-costume 200char
 tag lists plus the Anima "Identity tags" / "Canon outfit" lists) and resolves each
 tag into the 00-attributes.md classification, emitting:
 
-  data/appearance.json          machine-readable, all costume pairs
-  data/appearance_descriptions.md  human-readable record
+    data/appearance.json          machine-readable, all costume pairs
+    data/appearance_descriptions.md  human-readable record
 
-Resolution order for every tag (see 00-attributes.md):
-  1. trigger tag        -> dropped, recorded on the costume as its trigger
-  2. meta / non-look    -> dropped (person count, quality, official_alternate, ...)
-  3. parse dirt         -> clean tag recovered, corruption noted
-  4. 00-attributes value-> exact (segment, category, attribute)
-  5. residual table     -> hand-mapped (segment, category, attribute)
-  6. wd14 category      -> category-level (segment, category) fallback
-  7. else               -> residual of a guessed segment, noted
+Resolution order for every tag (see 00-attributes.md), first match wins:
+    - trigger tag         -> dropped, recorded on the costume as its trigger
+    - meta / non-look     -> dropped (person count, quality, official_alternate, ...)
+    - parse dirt          -> clean tag recovered, corruption noted
+    - 00-attributes value -> exact (segment, category, attribute)
+    - residual table      -> hand-mapped (segment, category, attribute)
+    - wd14 category       -> category-level (segment, category) fallback
+    - else                -> residual of a guessed segment, noted
 
 Priority between sources (02-blue-archive-sample.md):
-  - 200char normal-costume snake_case tags are primary.
-  - Anima identity supplements every costume; Anima outfit (the normal-costume
+    - 200char normal-costume snake_case tags are primary.
+    - Anima identity supplements every costume; Anima outfit (the normal-costume
     outfit) supplements only the normal costume.
-  - Exact duplicate tags are collapsed (non-normalization rule keeps a tag once).
+    - Exact duplicate tags are collapsed (non-normalization rule keeps a tag once).
 """
 
-import json
-import re
 import collections
+import json
+from collections.abc import Callable
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any
 
-ROOT = "/home/ncaq/Downloads/blue-prompt-rfc"
+from attributes import Target, parse_attributes
 
-
-# --- parse 00-attributes.md tables into an ordered value map ------------------
-def parse_attributes(path):
-    text = open(path).read()
-    segment = None
-    category = None
-    value_map = {}
-    order = []  # (segment, category, attribute) in document order
-
-    for line in text.split("\n"):
-        m = re.match(r"^## (Identity|Outfit) セグメント", line)
-        if m:
-            segment, category = m.group(1), None
-            continue
-        m = re.match(r"^### (.+)$", line)
-        if m and segment:
-            category = m.group(1).strip()
-            continue
-        m = re.match(r"^\| (.+?) \| (.+?) \| (.+?) \| (.+?) \|$", line)
-        if m and segment and category:
-            attr, _sel, _pri, values = m.groups()
-            if attr == "属性" or set(attr) <= {"-"}:
-                continue
-            key = (segment, category, attr)
-            # the 上衣 / 下衣 cells group values as "shirt系: a, b / dress系: c"
-            # and "serafuku: a, b / 体操服: c" (prefix without 系 as well)
-            values = values.replace(" / ", ", ")
-            for token in values.split(","):
-                v = re.sub(r"^[^:,]+: ", "", token.strip()).strip()
-                if v:
-                    value_map.setdefault(v, key)
-            order.append(key)
-
-    return value_map, order
+DATA = Path(__file__).resolve().parent.parent / "data"
 
 
 # --- wd14 category -> (segment, category) ------------------------------------
 # category names must match the ### headings in 00-attributes.md
-WD14_SEGMENT = {
+WD14_SEGMENT: dict[str, tuple[str, str] | None] = {
     "hair_style": ("Identity", "髪"),
     "hair_color": ("Identity", "髪"),
     "hair_detail": ("Identity", "髪"),
@@ -82,7 +52,7 @@ WD14_SEGMENT = {
     "jewelry": ("Outfit", "小物 (Outfit)"),
     "creature": ("Identity", "種族部位"),
     "clothing_detail": ("Outfit", "上衣"),
-    # background / camera / pose / person_count / misc are handled below
+    # background / camera / pose / person_count / misc are not appearance
     "background": None,
     "camera": None,
     "pose": None,
@@ -92,13 +62,18 @@ WD14_SEGMENT = {
 
 # non-appearance tags that fall into the wd14 misc/pose/background buckets
 NON_LOOK = {
-    "outdoors", "water", "white_background", "simple_background",
-    "feet_out_of_frame", "sitting", "standing",
+    "outdoors",
+    "water",
+    "white_background",
+    "simple_background",
+    "feet_out_of_frame",
+    "sitting",
+    "standing",
 }
 
 # --- residual table: real look tags absent from both value lists --------------
 # keys use the exact (segment, category, attribute) names of 00-attributes.md
-RESIDUAL = {
+RESIDUAL: dict[str, Target] = {
     # Identity / 種族部位
     "low_wings": ("Identity", "種族部位", "翼"),
     "single_head_wing": ("Identity", "種族部位", "翼"),
@@ -362,239 +337,327 @@ RESIDUAL = {
 }
 
 # --- parse corruption: map the dirty token to (clean tag or None, note) -------
-DIRT = {
+DIRT: dict[str, tuple[str | None, str]] = {
     "+_+": (None, "+_+ (closed-eye emoticon substitute)"),
     "j": (None, "j (1-char fragment, dropped)"),
     "hao": (None, "hao (1-char fragment, dropped)"),
     "hab": ("habit", "hab -> habit (truncated)"),
     "s_large_breasts": ("large_breasts", "s_large_breasts -> large_breasts (leading char dropped)"),
-    "l_feathered_wings": ("feathered_wings", "l_feathered_wings -> feathered_wings (leading char dropped)"),
-    "coat_on_shouldersd": ("coat_on_shoulders", "coat_on_shouldersd -> coat_on_shoulders (stray d)"),
-    "absurdresrown_pantyhose": ("brown_pantyhose", "absurdresrown_pantyhose -> absurdres + brown_pantyhose (run-on)"),
+    "l_feathered_wings": (
+        "feathered_wings",
+        "l_feathered_wings -> feathered_wings (leading char dropped)",
+    ),
+    "coat_on_shouldersd": (
+        "coat_on_shoulders",
+        "coat_on_shouldersd -> coat_on_shoulders (stray d)",
+    ),
+    "absurdresrown_pantyhose": (
+        "brown_pantyhose",
+        "absurdresrown_pantyhose -> absurdres + brown_pantyhose (run-on)",
+    ),
     "bare_ar": ("bare_arms", "bare_ar -> bare_arms (truncated)"),
-    "side-tie_bikini_bottomni": ("side-tie_bikini_bottom", "side-tie_bikini_bottomni -> side-tie_bikini_bottom (stray ni)"),
+    "side-tie_bikini_bottomni": (
+        "side-tie_bikini_bottom",
+        "side-tie_bikini_bottomni -> side-tie_bikini_bottom (stray ni)",
+    ),
 }
 
 
-def norm(t):
-    return t.strip().replace(" ", "_")
-
-
-def is_trigger(t):
-    return "_(blue_archive)" in t
-
-
-def is_meta(t):
-    return t.lower() in {
-        "1girl", "2girls", "solo", "highres", "absurdres", "irl",
-        "low_quality", "worst_quality", "negative_prompt:_nsfw",
-        "official_alternate_costume", "official_alternate_hairstyle",
+META = frozenset(
+    {
+        "1girl",
+        "2girls",
+        "solo",
+        "highres",
+        "absurdres",
+        "irl",
+        "low_quality",
+        "worst_quality",
+        "negative_prompt:_nsfw",
+        "official_alternate_costume",
+        "official_alternate_hairstyle",
         "alternate_costume",  # a marker, not a look
         "no_eyewear",  # a negation, not a look
         "onsen",  # a setting, not a look
         "between_legs",  # a pose, not a look
         "on_side",  # ambiguous single occurrence, dropped
-    } | NON_LOOK
+    }
+    | NON_LOOK
+)
+
+# Keywords that make an uncurated tag look like an Identity tag.
+IDENTITY_KEYWORDS = (
+    "hair",
+    "eye",
+    "ear",
+    "halo",
+    "horn",
+    "wing",
+    "tail",
+    "skin",
+    "breast",
+    "chest",
+    "cleavage",
+    "body",
+    "mole",
+    "scar",
+    "fang",
+    "mark",
+    "glasses",
+    "goggle",
+    "mask",
+    "eyewear",
+    "blush",
+    "hairclip",
+    "headband",
+)
 
 
-def resolve(tag, value_map, wd14_map):
-    """Return (kind, target, note, emit). emit is the tag recorded in the output."""
-    if is_trigger(tag):
-        return "trigger", None, None, tag
-    if is_meta(tag):
-        return "meta", None, None, None
-    if tag in DIRT:
-        clean, note = DIRT[tag]
-        if clean is None:
-            return "meta", None, note, None
-        return "ok", _place(clean, value_map, wd14_map), note, clean
-    if tag in value_map:
-        return "ok", value_map[tag], None, tag
-    if tag in RESIDUAL:
-        return "ok", RESIDUAL[tag], None, tag
-    if tag in wd14_map:
-        seg_cat = WD14_SEGMENT.get(wd14_map[tag])
-        if seg_cat is None:
-            return "meta", None, None, None
-        return "ok", seg_cat + (None,), None, tag  # category-level
-    return "ok", _guess_segment(tag), None, tag
+@dataclass(frozen=True)
+class Resolution:
+    """How a single source tag is handled."""
+
+    kind: str  # "trigger", "meta" or "ok"
+    target: Target | None = None
+    note: str | None = None
+    emit: str | None = None  # the tag recorded in the output
 
 
-def _place(clean, value_map, wd14_map):
-    if clean in value_map:
-        return value_map[clean]
-    if clean in RESIDUAL:
-        return RESIDUAL[clean]
-    if clean in wd14_map:
-        seg_cat = WD14_SEGMENT.get(wd14_map[clean])
-        if seg_cat is not None:
-            return seg_cat + (None,)
-    return _guess_segment(clean)
+@dataclass
+class Summary:
+    """Counters accumulated over the whole dataset."""
+
+    kept: int = 0
+    dropped: int = 0
+    residual_tags: collections.Counter[str] = field(default_factory=collections.Counter)
+    residual_where: dict[str, str] = field(default_factory=dict[str, str])
+    dirt_notes: collections.Counter[str] = field(default_factory=collections.Counter)
 
 
-def _guess_segment(tag):
+class Resolver:
+    def __init__(self, value_map: dict[str, Target], wd14_map: dict[str, str]) -> None:
+        self.value_map = value_map
+        self.wd14_map = wd14_map
+
+    def resolve(self, tag: str) -> Resolution:
+        if "_(blue_archive)" in tag:
+            return Resolution("trigger", emit=tag)
+        if tag.lower() in META:
+            return Resolution("meta")
+        if tag in DIRT:
+            clean, note = DIRT[tag]
+            if clean is None:
+                return Resolution("meta", note=note)
+            return Resolution("ok", self.place(clean), note, clean)
+        if tag in self.value_map:
+            return Resolution("ok", self.value_map[tag], emit=tag)
+        if tag in RESIDUAL:
+            return Resolution("ok", RESIDUAL[tag], emit=tag)
+        if tag in self.wd14_map:
+            seg_cat = WD14_SEGMENT.get(self.wd14_map[tag])
+            if seg_cat is None:
+                return Resolution("meta")
+            return Resolution("ok", (*seg_cat, None), emit=tag)  # category-level
+        return Resolution("ok", guess_segment(tag), emit=tag)
+
+    def place(self, clean: str) -> Target:
+        if clean in self.value_map:
+            return self.value_map[clean]
+        if clean in RESIDUAL:
+            return RESIDUAL[clean]
+        if clean in self.wd14_map:
+            seg_cat = WD14_SEGMENT.get(self.wd14_map[clean])
+            if seg_cat is not None:
+                return (*seg_cat, None)
+        return guess_segment(clean)
+
+
+def guess_segment(tag: str) -> Target:
     """Heuristic segment/category for a look tag we have not curated."""
-    if any(k in tag for k in ("hair", "eye", "ear", "halo", "horn", "wing", "tail",
-                              "skin", "breast", "chest", "cleavage", "body", "mole",
-                              "scar", "fang", "mark", "glasses", "goggle", "mask",
-                              "eyewear", "blush", "hairclip", "headband")):
+    if any(k in tag for k in IDENTITY_KEYWORDS):
         return ("Identity", "髪", None) if "hair" in tag else ("Identity", "体", None)
     return ("Outfit", "上衣", None)
 
 
-def main():
-    value_map, order = parse_attributes(f"{ROOT}/00-attributes.md")
-    wd14 = json.load(open(f"{ROOT}/data/wd14_categorized.json"))
-    wd14_map = {}
-    for cat, tags in wd14.items():
-        for t in tags:
-            wd14_map.setdefault(t, cat)
-
-    data = json.load(open(f"{ROOT}/data/appearance_dataset.json"))
-
-    # canonical ordering helper: attributes in doc order, then segment residual
+def make_rank(order: list[Target]) -> Callable[[Target], tuple[int, int]]:
+    """Canonical ordering: attributes in document order, then category residuals."""
     attr_rank = {key: i for i, key in enumerate(order)}
 
-    def first_cat_rank(seg, cat):
+    def first_cat_rank(seg: str, cat: str) -> int:
         for i, k in enumerate(order):
             if k[0] == seg and k[1] == cat:
                 return i
         return len(order)
 
-    def rank(target):
+    def rank(target: Target) -> tuple[int, int]:
         seg, cat, attr = target
         if attr is not None:
-            key = (seg, cat, attr)
-            if key in attr_rank:
-                return 0, attr_rank[key]
+            if target in attr_rank:
+                return 0, attr_rank[target]
             # a residual attribute inside a known category
             return 1, first_cat_rank(seg, cat)
         # category-level (wd14 fallback or unclassified): after all attributes
         return 2, first_cat_rank(seg, cat)
 
-    out = []
-    stats = collections.Counter()
-    residual_tags = collections.Counter()
-    residual_where = {}
-    dirt_notes = collections.Counter()
+    return rank
 
-    for rec in data:
-        base = rec["base_tag"]
-        char_out = {
-            "base": base,
+
+def build_costume(
+    rec: dict[str, Any],
+    costume: dict[str, Any],
+    resolver: Resolver,
+    rank: Callable[[Target], tuple[int, int]],
+    summary: Summary,
+) -> dict[str, Any]:
+    bucket: dict[Target, list[str]] = collections.defaultdict(list)
+    triggers: list[str] = []
+    notes: list[str] = []
+
+    def add(tag_raw: str) -> None:
+        tag = tag_raw.strip().replace(" ", "_")
+        if not tag:
+            return
+        r = resolver.resolve(tag)
+        if r.kind == "trigger":
+            if r.emit is not None:
+                triggers.append(r.emit)
+            return
+        if r.kind == "meta":
+            if r.note:
+                summary.dirt_notes[r.note] += 1
+            summary.dropped += 1
+            return
+        assert r.target is not None
+        assert r.emit is not None
+        summary.kept += 1
+        if r.note:
+            summary.dirt_notes[r.note] += 1
+            notes.append(r.note)
+        if r.emit not in bucket[r.target]:
+            bucket[r.target].append(r.emit)
+        seg, cat, attr = r.target
+        if attr is None:
+            summary.residual_tags[r.emit] += 1
+            summary.residual_where[r.emit] = f"{seg} / {cat}"
+
+    # 200char tags first (primary), then Anima supplement.
+    # Anima identity is character-specific, so it supplements every costume.
+    # Anima outfit is the normal-costume outfit, so it only supplements normal.
+    for t in costume["tags"]:
+        add(t)
+    anima = rec.get("anima")
+    if anima:
+        for t in anima["identity"]:
+            add(t)
+        if costume["costume"] == "normal":
+            for t in anima["outfit"]:
+                add(t)
+
+    def ordered(seg: str) -> list[str]:
+        keys = sorted((k for k in bucket if k[0] == seg), key=rank)
+        return list(dict.fromkeys(t for k in keys for t in bucket[k]))
+
+    identity = ordered("Identity")
+    outfit = ordered("Outfit")
+    return {
+        "costume": costume["costume"],
+        "trigger": sorted(set(triggers)) or None,
+        "identity": identity,
+        "outfit": outfit,
+        "tags_kept": len(identity) + len(outfit),
+        "notes": sorted(set(notes)),
+    }
+
+
+def render_markdown(out: list[dict[str, Any]], summary: Summary) -> str:
+    n_pairs = sum(len(c["costumes"]) for c in out)
+    md = [
+        "# 外見記述の生成結果",
+        "",
+        "`00-attributes.md`の分類体系に`data/appearance_dataset.json`のタグを当てはめた結果です。",
+        "`scripts/build_appearance_descriptions.py`で生成しています。",
+        "",
+        f"- キャラ: {len(out)}",
+        f"- 衣装: {n_pairs}",
+        f"- 保持したタグ: {summary.kept}",
+        f"- 除外したタグ(トリガー以外のメタタグなど): {summary.dropped}",
+        "",
+        "記述はIdentityセグメント、Outfitセグメントの順に並べます。",
+        "",
+        "---",
+        "",
+    ]
+    for rec in out:
+        japanese = " ".join(str(rec["japanese"]).split())
+        md += [f"## {japanese} ({rec['base']})", ""]
+        for c in rec["costumes"]:
+            md += [f"### {c['costume']}", ""]
+            for label, key in (("Identity", "identity"), ("Outfit", "outfit")):
+                tags = c[key]
+                md.append(f"- {label}: `{', '.join(tags)}`" if tags else f"- {label}: 無し")
+            if c["notes"]:
+                md.append(f"- 注記: {', '.join(f'`{n}`' for n in c['notes'])}")
+            md.append("")
+    md += [
+        "---",
+        "",
+        "## 未分類のロングテールタグ",
+        "",
+        "カテゴリには解決できたものの、`00-attributes.md`の値リストに無いタグです。",
+        "正規化しないルールに従い、原文のままカテゴリの末尾に置いています。",
+        "",
+    ]
+    residual = sorted(summary.residual_tags.items(), key=lambda kv: (-kv[1], kv[0]))
+    if residual:
+        for tag, n in residual:
+            md.append(f"- `{tag}`: {n}件 ({summary.residual_where.get(tag, '?')})")
+    else:
+        md.append("該当するタグはありません。")
+    md += ["", "## パース由来の汚れ", ""]
+    for note, n in sorted(summary.dirt_notes.items(), key=lambda kv: (-kv[1], kv[0])):
+        md.append(f"- `{note}`: {n}件")
+    return "\n".join(md) + "\n"
+
+
+def main() -> None:
+    value_map, order = parse_attributes()
+    wd14: dict[str, list[str]] = json.loads(
+        (DATA / "wd14_categorized.json").read_text(encoding="utf-8")
+    )
+    wd14_map: dict[str, str] = {}
+    for cat, tags in wd14.items():
+        for t in tags:
+            wd14_map.setdefault(t, cat)
+    data = json.loads((DATA / "appearance_dataset.json").read_text(encoding="utf-8"))
+
+    resolver = Resolver(value_map, wd14_map)
+    rank = make_rank(order)
+    summary = Summary()
+    out = [
+        {
+            "base": rec["base_tag"],
             "character": rec["character"],
             "japanese": rec["japanese"],
             "sources": rec["sources"],
-            "costumes": [],
+            "costumes": [
+                build_costume(rec, costume, resolver, rank, summary) for costume in rec["costumes"]
+            ],
         }
-        for costume in rec["costumes"]:
-            bucket = collections.defaultdict(list)  # target -> [tags]
-            triggers = []
-            notes = []
+        for rec in data
+    ]
 
-            def add(tag_raw):
-                tag = norm(tag_raw)
-                if not tag:
-                    return
-                kind, target, note, emit = resolve(tag, value_map, wd14_map)
-                if kind == "trigger":
-                    triggers.append(tag)
-                    return
-                if kind == "meta":
-                    if note:
-                        dirt_notes[note] += 1
-                    stats["dropped"] += 1
-                    return
-                stats["kept"] += 1
-                if note:
-                    dirt_notes[note] += 1
-                    notes.append(note)
-                seg, cat, attr = target
-                key = (seg, cat, attr) if attr is not None else (seg, cat, None)
-                if emit not in bucket[key]:
-                    bucket[key].append(emit)
-                if attr is None:
-                    residual_tags[emit] += 1
-                    residual_where[emit] = f"{seg} / {cat}"
+    with (DATA / "appearance.json").open("w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    (DATA / "appearance_descriptions.md").write_text(
+        render_markdown(out, summary), encoding="utf-8"
+    )
 
-            # 200char tags first (primary), then Anima supplement.
-            # Anima identity is character-specific, so it supplements every costume.
-            # Anima outfit is the normal-costume outfit, so it only supplements normal.
-            for t in costume["tags"]:
-                add(t)
-            anima = rec.get("anima")
-            if anima:
-                for t in anima["identity"]:
-                    add(t)
-                if costume["costume"] == "normal":
-                    for t in anima["outfit"]:
-                        add(t)
-
-            def ordered(seg):
-                tags = []
-                keys = [k for k in bucket if k[0] == seg]
-                keys.sort(key=rank)
-                for k in keys:
-                    tags.extend(bucket[k])
-                return tags
-
-            identity = ordered("Identity")
-            outfit = ordered("Outfit")
-
-            def dedupe(xs):
-                res, s = [], set()
-                for x in xs:
-                    if x not in s:
-                        s.add(x)
-                        res.append(x)
-                return res
-
-            identity, outfit = dedupe(identity), dedupe(outfit)
-            char_out["costumes"].append({
-                "costume": costume["costume"],
-                "trigger": sorted(set(triggers)) or None,
-                "identity": identity,
-                "outfit": outfit,
-                "tags_kept": len(identity) + len(outfit),
-                "notes": sorted(set(notes)),
-            })
-        out.append(char_out)
-
-    json.dump(out, open(f"{ROOT}/data/appearance.json", "w"),
-              ensure_ascii=False, indent=2)
-
-    # human-readable record
-    md = []
-    md.append("# 外見記述の生成結果\n")
-    md.append("00-attributes.md の分類体系に `data/appearance_dataset.json` のタグを解決した結果です。\n")
-    md.append(f"- キャラ: {len(out)} / 衣装ペア: {sum(len(c['costumes']) for c in out)}")
-    md.append(f"- 保持タグ: {stats['kept']} / 除外(トリガー・メタ): {stats['dropped']}")
-    md.append("\n記述は Identity セグメント → Outfit セグメントの順で並べます。\n")
-    md.append("---\n")
-    for rec in out:
-        md.append(f"## {rec['japanese']} ({rec['base']})\n")
-        for c in rec["costumes"]:
-            md.append(f"### {c['costume']}\n")
-            md.append(f"- Identity: `{', '.join(c['identity'])}`" if c["identity"]
-                      else "- Identity: _無し_")
-            md.append(f"- Outfit: `{', '.join(c['outfit'])}`" if c["outfit"]
-                      else "- Outfit: _無し_")
-            if c["notes"]:
-                md.append(f"- 注記: {', '.join(c['notes'])}")
-            md.append("")
-    md.append("---\n")
-    md.append("## 未分類のロングテールタグ\n")
-    md.append("カテゴリへは解決したが 00-attributes.md の値リストに無いため\n")
-    md.append("カテゴリ残置へ入れたタグです(非正規化ルールで原文を保持)。\n")
-    for tag, n in sorted(residual_tags.items(), key=lambda kv: (-kv[1], kv[0])):
-        md.append(f"- `{tag}` x{n} ({residual_where.get(tag, '?')})")
-    md.append("\n## パース由来の汚れ\n")
-    for note, n in sorted(dirt_notes.items(), key=lambda kv: (-kv[1], kv[0])):
-        md.append(f"- {note} x{n}")
-    open(f"{ROOT}/data/appearance_descriptions.md", "w").write("\n".join(md) + "\n")
-
-    print(f"chars={len(out)} pairs={sum(len(c['costumes']) for c in out)} "
-          f"kept={stats['kept']} dropped={stats['dropped']} residual={len(residual_tags)}")
+    n_pairs = sum(len(c["costumes"]) for c in out)
+    print(
+        f"chars={len(out)} pairs={n_pairs} kept={summary.kept} "
+        f"dropped={summary.dropped} residual={len(summary.residual_tags)}"
+    )
 
 
 if __name__ == "__main__":

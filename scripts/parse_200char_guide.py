@@ -4,13 +4,13 @@ article 4893) into per-character prompt lists.
 The article page embeds its HTML body double-escaped (JSON string escape
 applied twice). Unescape twice, then parse in document order:
 
-  h3 ... <a ...><strong>School</strong></a>    (school heading)
-  <p><a ...><strong>Club</strong></a></p>      (club heading)
-  <p><a href="https://danbooru.donmai.us/wiki_pages/<tag>_(blue_archive)">
-       Romaji Name</a> / 日本語名 (note)</p>    (name line)
-  <pre><code>base_\\(blue_archive\\),1girl,...</code></pre>
-  <hr />
-  <pre><code>1girl,...,base_\\(version\\)_\\(blue_archive\\),...</code></pre>
+    h3 ... <a ...><strong>School</strong></a>    (school heading)
+    <p><a ...><strong>Club</strong></a></p>      (club heading)
+    <p><a href="https://danbooru.donmai.us/wiki_pages/<tag>_(blue_archive)">
+        Romaji Name</a> / 日本語名 (note)</p>    (name line)
+    <pre><code>base_\\(blue_archive\\),1girl,...</code></pre>
+    <hr />
+    <pre><code>1girl,...,base_\\(version\\)_\\(blue_archive\\),...</code></pre>
 
 Every real character name line contains a danbooru wiki link to
 `<tag>_(blue_archive)`, which is the anchor: the tag in the URL is the
@@ -19,18 +19,18 @@ trigger-word list (which has no wiki links) are therefore excluded
 automatically.
 
 Name-line tail shapes after the link:
-  / 空崎 ヒナ (-)
-  / 空崎 ヒナ
-  アロナ 阿罗娜            (Japanese + Chinese, no slash)
-  (empty: link only)
+    / 空崎 ヒナ (-)
+    / 空崎 ヒナ
+    アロナ 阿罗娜            (Japanese + Chinese, no slash)
+    (empty: link only)
 
 The Japanese name is the CJK run that contains kana; pure-hanzi runs
 are Chinese translations and are skipped.
 
 Each <pre><code> is one costume's prompt. The costume is inferred from
 the version trigger tag inside the prompt:
-  - only base_(blue_archive)        -> "normal"
-  - base_(version)_(blue_archive)   -> that version name
+    - only base_(blue_archive)        -> "normal"
+    - base_(version)_(blue_archive)   -> that version name
 
 School/section is taken from the article's own heading order. The
 article lists every character twice (once in the "character list"
@@ -38,66 +38,68 @@ section and once in the school/club section), so mentions are merged
 by base tag: the first occurrence sets school/section and the second
 supplements note/japanese.
 
+Input: the saved HTML page of https://civitai.com/articles/4893 (not committed),
+        data/ba_char_list.json
 Output: data/ba_200char_prompts.json
-  [{character, japanese, note, school, section, base_tag,
-     costumes: [{costume, prompt, tags}]}, ...]
+    [{character, japanese, note, school, section, base_tag,
+        costumes: [{costume, prompt, tags}]}, ...]
+
+Usage: parse_200char_guide.py ARTICLE_HTML
 """
 
 import json
 import re
+import sys
 import urllib.parse
+from pathlib import Path
+from typing import Any
 
-RAW = "/tmp/opencode/civitai_4893.html"
-CHARDATA = "/home/ncaq/Downloads/blue-prompt-rfc/data/ba_char_list.json"
-OUT = "/home/ncaq/Downloads/blue-prompt-rfc/data/ba_200char_prompts.json"
+DATA = Path(__file__).resolve().parent.parent / "data"
+CHARDATA = DATA / "ba_char_list.json"
+OUT = DATA / "ba_200char_prompts.json"
 
 WIKI_LINK_RE = re.compile(
     r'<a[^>]*href="https://danbooru\.donmai\.us/wiki_pages/([^"]*)"'
-    r'[^>]*>(.*?)</a>',
+    r"[^>]*>(.*?)</a>",
     re.S,
 )
 SCHOOL_RE = re.compile(r"<h3[^>]*>(.*?)</h3>", re.S)
-CLUB_RE = re.compile(
-    r"<p>\s*<a[^>]*>\s*<strong>([^<]+)</strong>\s*</a>\s*</p>", re.S
-)
+CLUB_RE = re.compile(r"<p>\s*<a[^>]*>\s*<strong>([^<]+)</strong>\s*</a>\s*</p>", re.S)
 PROMPT_RE = re.compile(r"<pre>\s*<code>(.*?)</code>\s*</pre>", re.S)
 # note: <p> must not also match <pre>; require '>' or whitespace after 'p'
 PARA_RE = re.compile(r"<p(?:\s[^>]*)?>(.*?)</p>", re.S)
 KANA = re.compile(r"[\u3040-\u309F\u30A0-\u30FF]")
 CJK_RUN = re.compile(r"[\u3040-\u30FF\u4E00-\u9FFF]+")
-NOTE_RE = re.compile(r"^(.*?)\s*[（(]([?!-])[)）]\s*$")
+NOTE_RE = re.compile(r"^(.*?)\s*[（(]([?!-])[)）]\s*$")  # noqa: RUF001
 
 
-def unescape_once(s):
-    def sub(m):
+ESCAPES = {"n": "\n", "t": "\t", "r": "\r", '"': '"', "\\": "\\"}
+
+
+def unescape_once(s: str) -> str:
+    def sub(m: re.Match[str]) -> str:
         hex4 = m.group(2)
         if hex4 is not None:
             return chr(int(hex4, 16))
-        return {
-            "n": "\n",
-            "t": "\t",
-            "r": "\r",
-            '"': '"',
-            "\\": "\\",
-        }.get(m.group(1), m.group(1))
+        return ESCAPES.get(m.group(1), m.group(1))
 
     return re.sub(r"\\(u([0-9a-fA-F]{4})|.)", sub, s)
 
 
-def get_article_html():
-    raw = open(RAW, encoding="utf-8", errors="replace").read()
+def get_article_html(raw_path: Path) -> str:
+    raw = raw_path.read_text(encoding="utf-8", errors="replace")
     return unescape_once(unescape_once(raw))
 
 
-def clean(s):
+def clean(s: str) -> str:
     s = re.sub(r"<[^>]+>", "", s)
     s = s.replace("&amp;", "&").replace("&quot;", '"')
     return re.sub(r"\s+", " ", s).strip()
 
 
-def extract_japanese(text):
+def extract_japanese(text: str) -> str | None:
     """Pick the CJK run that contains kana (the Japanese name)."""
-    runs = CJK_RUN.findall(text)
+    runs: list[str] = CJK_RUN.findall(text)
     for run in runs:
         if KANA.search(run):
             return run
@@ -106,21 +108,21 @@ def extract_japanese(text):
     return None
 
 
-def detect_costume(clean_prompt, base_tag):
+def detect_costume(clean_prompt: str, base_tag: str) -> str:
     """Infer the costume version from the prompt's version trigger tag."""
-    m = re.search(
-        re.escape(base_tag) + r"_\(([^)]+)\)_\(blue_archive\)", clean_prompt
-    )
+    m = re.search(re.escape(base_tag) + r"_\(([^)]+)\)_\(blue_archive\)", clean_prompt)
     if m:
         return m.group(1)
     return "normal"
 
 
-def main():
-    body = get_article_html()
+def main() -> None:
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    body = get_article_html(Path(sys.argv[1]))
 
     # Document-order tokens: school / club / name / prompt
-    tokens = []
+    tokens: list[tuple[int, str, Any]] = []
     for m in SCHOOL_RE.finditer(body):
         tokens.append((m.start(), "school", clean(m.group(1))))
     for m in CLUB_RE.finditer(body):
@@ -139,7 +141,7 @@ def main():
         if not tag:
             continue
         romaji = clean(lm.group(2))
-        tail = inner[lm.end():]
+        tail = inner[lm.end() :]
         tail = re.sub(r"<[^>]+>", " ", tail)
         tail = re.sub(r"\s+", " ", tail).strip()
         tail = re.sub(r"^/\s*", "", tail).strip()
@@ -154,13 +156,13 @@ def main():
         tokens.append((m.start(), "prompt", m.group(1)))
     tokens.sort(key=lambda t: t[0])
 
-    by_base = {}
-    order = []
-    school = None
-    section = None
-    cur_base = None
+    by_base: dict[str, dict[str, Any]] = {}
+    order: list[str] = []
+    school: str | None = None
+    section: str | None = None
+    cur_base: str | None = None
 
-    for pos, kind, payload in tokens:
+    for _pos, kind, payload in tokens:
         if kind == "school":
             school = payload
             section = None
@@ -207,21 +209,17 @@ def main():
             tags = [t.strip() for t in prompt.split(",") if t.strip()]
             rec = by_base[cur_base]
             costume = detect_costume(prompt, rec["base_tag"])
-            rec["costumes"].append(
-                {"costume": costume, "prompt": prompt, "tags": tags}
-            )
+            rec["costumes"].append({"costume": costume, "prompt": prompt, "tags": tags})
 
     chars = [by_base[b] for b in order]
 
     # Backfill japanese names from the danbooru char list for name lines
     # that had no Japanese tail (link-only mentions).
-    charlist = json.load(open(CHARDATA))
-    jp_by_base = {}
-    disp_by_base = {}
+    charlist = json.loads(CHARDATA.read_text(encoding="utf-8"))
+    jp_by_base: dict[str, str] = {}
+    disp_by_base: dict[str, str] = {}
     for e in charlist:
-        m = re.match(
-            r"^(.*?)\s*\(blue archive\)$", e["tag"].lower(), flags=re.I
-        )
+        m = re.match(r"^(.*?)\s*\(blue archive\)$", e["tag"].lower(), flags=re.IGNORECASE)
         base = (m.group(1) if m else e["tag"].lower()).replace(" ", "_")
         if e.get("japanese"):
             jp_by_base[base] = e["japanese"]
@@ -239,13 +237,11 @@ def main():
     n_noprompt = sum(1 for c in chars if not c["costumes"])
     n_nojp = sum(1 for c in chars if not c["japanese"])
     n_noschool = sum(1 for c in chars if not c["school"])
-    with open(OUT, "w") as f:
-        json.dump(chars, f, ensure_ascii=False, indent=1)
+    with OUT.open("w", encoding="utf-8") as f:
+        json.dump(chars, f, ensure_ascii=False, indent=2)
+        f.write("\n")
     print(f"parsed {n_chars} characters, {n_cost} costume prompts")
-    print(
-        f"no prompt: {n_noprompt}, no japanese: {n_nojp}, "
-        f"no school: {n_noschool}"
-    )
+    print(f"no prompt: {n_noprompt}, no japanese: {n_nojp}, no school: {n_noschool}")
     print(f"-> {OUT}")
     for c in chars[:6]:
         print(

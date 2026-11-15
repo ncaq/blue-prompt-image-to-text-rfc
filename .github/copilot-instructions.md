@@ -40,6 +40,21 @@ nix-fast-buildコマンドで統合チェックを実行できます。
 nix-fast-build --option eval-cache false --no-link --skip-cached --no-nom
 ```
 
+Pythonスクリプトのフォーマットとリントはruffで`nix fmt`に含まれています。
+型検査はpyrightで統合チェックに含まれています。
+
+## Pythonスクリプト
+
+`scripts/`のPythonスクリプトは標準ライブラリだけで動きます。
+`nix develop`の環境で以下のように実行します。
+
+```console
+uv run scripts/build_appearance_descriptions.py
+```
+
+入出力のパスはリポジトリのルートからの相対で解決されるため、
+カレントディレクトリに依存しません。
+
 # リポジトリ構成
 
 様々なコーディングエージェント向けの`AGENTS.md`と、

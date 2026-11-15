@@ -26,8 +26,21 @@
       perSystem =
         {
           pkgs,
+          lib,
           ...
         }:
+        let
+          python = pkgs.python313;
+          # Pythonの検査に必要なファイルだけを含めて、
+          # ドキュメントやデータの変更で検査が再実行されないようにします。
+          pythonSrc = lib.fileset.toSource {
+            root = ./.;
+            fileset = lib.fileset.unions [
+              ./pyproject.toml
+              (lib.fileset.fileFilter (file: file.hasExt "py") ./scripts)
+            ];
+          };
+        in
         {
           treefmt.config = {
             projectRootFile = "flake.nix";
@@ -37,6 +50,8 @@
               nixf-diagnose.enable = true;
               nixfmt.enable = true;
               prettier.enable = true;
+              ruff-check.enable = true;
+              ruff-format.enable = true;
               shellcheck.enable = true;
               shfmt.enable = true;
               statix.enable = true;
@@ -46,9 +61,28 @@
               editorconfig-checker = {
                 command = pkgs.editorconfig-checker;
                 includes = [ "*" ];
+                # 他のフォーマッタが整形した後の結果を検査します。
+                priority = 1;
               };
               zizmor.options = [ "--pedantic" ];
             };
+          };
+
+          checks = {
+            pyright =
+              pkgs.runCommand "pyright"
+                {
+                  nativeBuildInputs = [
+                    pkgs.pyright
+                    python
+                  ];
+                }
+                ''
+                  export HOME="$TMPDIR"
+                  cd ${pythonSrc}
+                  pyright --pythonpath ${lib.getExe python}
+                  touch "$out"
+                '';
           };
 
           packages = {
@@ -67,11 +101,17 @@
               nixf-diagnose
               nixfmt
               prettier
+              ruff
               shellcheck
               shfmt
               statix
               typos
               zizmor
+
+              # Python関連ツール。
+              pyright
+              python
+              uv
 
               # nixの関連ツール。
               nix-fast-build
@@ -79,6 +119,11 @@
               # GitHub関連ツール。
               gh
             ];
+            env = {
+              # uvにはNixで用意したPythonを使わせます。
+              UV_PYTHON = lib.getExe python;
+              UV_PYTHON_DOWNLOADS = "never";
+            };
           };
         };
     };
