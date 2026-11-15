@@ -11,20 +11,24 @@ danbooruにはタグの親子階層(tag tree)が存在しないため、
     {attr, id, post_count, category, is_deprecated, exists}
 """
 
-import json
 import time
-import urllib.error
-import urllib.parse
-import urllib.request
-from pathlib import Path
-from typing import Any
+from typing import Any, cast
 
-from attributes import parse_attributes
+from blue_prompt_rfc.attributes import load_attributes
+from blue_prompt_rfc.jsonio import write_json
+from blue_prompt_rfc.paths import Paths
+from blue_prompt_rfc.web import Retry, get_json
 
 BASE = "https://danbooru.donmai.us"
-UA = "blue-prompt-research/1.0 (contact: ncaq@ncaq.net)"
+USER_AGENT = "blue-prompt-research/1.0 (contact: ncaq@ncaq.net)"
 SLEEP = 0.55  # 匿名アクセスのレート制限を超えないための間隔
-DATA = Path(__file__).resolve().parent.parent / "data"
+PAGE_LIMIT = 200
+
+
+class UnexpectedResponseError(Exception):
+    def __init__(self, query: str, response: object) -> None:
+        super().__init__(f"unexpected response for {query!r}: {response!r}")
+
 
 # カテゴリ -> ワイルドカードパターン群 (search[name_matches]はwhere_like)
 CATEGORIES = {
@@ -185,102 +189,94 @@ CATEGORIES = {
 }
 
 
-def get(path: str, params: dict[str, str], retries: int = 4) -> Any:
-    url = f"{BASE}{path}?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    for attempt in range(retries):
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return json.load(r)
-        except (urllib.error.URLError, json.JSONDecodeError):
-            if attempt == retries - 1:
-                raise
-            time.sleep(3 * (attempt + 1))
-    return None
-
-
 def search_tags(
-    name_matches: str,
-    order: str = "count",
-    limit: int = 200,
-    offset: int = 0,
-    hide_empty: bool = True,
-) -> Any:
-    params = {
+    name_matches: str, *, limit: int = PAGE_LIMIT, offset: int = 0, hide_empty: bool = True
+) -> list[dict[str, Any]]:
+    params: dict[str, str | int] = {
         "search[name_matches]": name_matches,
-        "search[order]": order,
-        "limit": str(limit),
-        "offset": str(offset),
+        "search[order]": "count",
+        "limit": limit,
+        "offset": offset,
     }
     if hide_empty:
         params["search[hide_empty]"] = "true"
-    return get("/tags.json", params)
+    rows = get_json(
+        f"{BASE}/tags.json",
+        params=params,
+        headers={"User-Agent": USER_AGENT},
+        retry=Retry(times=4, backoff=3),
+    )
+    if not isinstance(rows, list):
+        raise UnexpectedResponseError(name_matches, rows)
+    return cast(list[dict[str, Any]], rows)
 
 
-def fetch_pattern(pattern: str, max_pages: int = 3, limit: int = 200) -> list[dict[str, Any]]:
-    """ワイルドカードパターンで全ページ取得 (post_count降順)。"""
+def fetch_pattern(pattern: str, max_pages: int = 3) -> list[dict[str, Any]]:
+    """All tags matching a wildcard pattern, by post_count descending."""
     out: list[dict[str, Any]] = []
     for page in range(max_pages):
-        rows = search_tags(pattern, limit=limit, offset=page * limit)
-        if not isinstance(rows, list):
-            print(f"    ERROR {pattern}: {rows}")
+        try:
+            rows = search_tags(pattern, offset=page * PAGE_LIMIT)
+        except UnexpectedResponseError as e:
+            print(f"    ERROR {e}")
             break
         out.extend(rows)
-        if len(rows) < limit:
+        if len(rows) < PAGE_LIMIT:
             break
         time.sleep(SLEEP)
     return out
 
 
-def main() -> None:
-    out: dict[str, dict[str, Any]] = {"categories": {}, "attribute_values": {}}
+def fetch_category(patterns: list[str]) -> list[str]:
+    """Tag names matching any of the patterns, deduplicated, by post_count descending."""
+    tags: dict[str, dict[str, Any]] = {}
+    for pat in patterns:
+        for t in fetch_pattern(pat):
+            if name := t.get("name"):
+                tags.setdefault(name, t)
+        time.sleep(SLEEP)
+    return [t["name"] for t in sorted(tags.values(), key=lambda t: -t.get("post_count", 0))]
 
-    # --- カテゴリ語彙 ---
+
+def validate_value(value: str, attribute: str) -> dict[str, Any]:
+    try:
+        rows = search_tags(value, limit=1, hide_empty=False)
+    except UnexpectedResponseError:
+        rows = []
+    if not rows:
+        return {"attr": attribute, "exists": False}
+    t = rows[0]
+    return {
+        "attr": attribute,
+        "id": t["id"],
+        "post_count": t.get("post_count", 0),
+        "category": t.get("category"),
+        "is_deprecated": t.get("is_deprecated", False),
+        "exists": True,
+    }
+
+
+def run(paths: Paths) -> None:
+    categories: dict[str, list[str]] = {}
     for cat, patterns in CATEGORIES.items():
-        tags: dict[str, dict[str, Any]] = {}
-        for pat in patterns:
-            for t in fetch_pattern(pat):
-                name = t.get("name")
-                if name:
-                    tags.setdefault(name, t)
-            time.sleep(SLEEP)
-        names = sorted(tags.values(), key=lambda t: -t.get("post_count", 0))
-        out["categories"][cat] = [t["name"] for t in names]
-        top = ", ".join(t["name"] for t in names[:5])
-        print(f"  {cat:18} {len(names):4d} tags  top: {top}")
+        names = categories[cat] = fetch_category(patterns)
+        print(f"  {cat:18} {len(names):4d} tags  top: {', '.join(names[:5])}")
 
-    # --- 00-attributes.mdの属性値の検証 ---
-    value_map, _order = parse_attributes()
-    print(f"\nvalidating {len(value_map)} unique attribute values from 00-attributes.md ...")
-    for val, (_seg, _cat, attr) in value_map.items():
-        rows = search_tags(val, limit=1, hide_empty=False)
-        if isinstance(rows, list) and rows:
-            t = rows[0]
-            out["attribute_values"][val] = {
-                "attr": attr,
-                "id": t["id"],
-                "post_count": t.get("post_count", 0),
-                "category": t.get("category"),
-                "is_deprecated": t.get("is_deprecated", False),
-                "exists": True,
-            }
-        else:
-            out["attribute_values"][val] = {"attr": attr, "exists": False}
-            print(f"    MISSING [{attr}] {val}")
+    schema = load_attributes(paths.attributes)
+    print(f"\nvalidating {len(schema.value_map)} unique attribute values from 00-attributes.md ...")
+    attribute_values: dict[str, dict[str, Any]] = {}
+    for value, target in schema.value_map.items():
+        attr = target.attribute or target.category
+        result = attribute_values[value] = validate_value(value, attr)
+        if not result["exists"]:
+            print(f"    MISSING [{attr}] {value}")
         time.sleep(SLEEP)
 
-    out_path = DATA / "danbooru_tags.json"
-    with out_path.open("w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    out_path = paths.data_file("danbooru_tags.json")
+    write_json(out_path, {"categories": categories, "attribute_values": attribute_values})
 
-    n_vals = len(out["attribute_values"])
-    n_ok = sum(1 for v in out["attribute_values"].values() if v.get("exists"))
-    n_cats = sum(len(v) for v in out["categories"].values())
+    n_ok = sum(1 for v in attribute_values.values() if v["exists"])
+    n_names = sum(len(v) for v in categories.values())
     print(f"\nsaved {out_path}")
-    print(f"categories: {len(out['categories'])}, total tag names: {n_cats}")
-    print(f"attribute values: {n_vals}, exist in danbooru: {n_ok}")
-
-
-if __name__ == "__main__":
-    main()
+    print(f"categories: {len(categories)}, total tag names: {n_names}")
+    print(f"attribute values: {len(attribute_values)}, exist in danbooru: {n_ok}")

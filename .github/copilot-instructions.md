@@ -40,20 +40,25 @@ nix-fast-buildコマンドで統合チェックを実行できます。
 nix-fast-build --option eval-cache false --no-link --skip-cached --no-nom
 ```
 
-Pythonスクリプトのフォーマットとリントはruffで`nix fmt`に含まれています。
-型検査はpyrightで統合チェックに含まれています。
+Pythonのフォーマットとリントはruffで`nix fmt`に含まれています。
+型検査(pyrightのstrictモード)とテスト(pytest)は統合チェックに含まれています。
 
-## Pythonスクリプト
+## Pythonパッケージ
 
-`scripts/`のPythonスクリプトは標準ライブラリだけで動きます。
-`nix develop`の環境で以下のように実行します。
+取得と解析の処理は`src/blue_prompt_rfc/`のパッケージにまとまっていて、
+`blue-prompt-rfc`コマンドのサブコマンドとして実行します。
 
 ```console
-uv run scripts/build_appearance_descriptions.py
+blue-prompt-rfc --help
+blue-prompt-rfc rebuild
 ```
 
-入出力のパスはリポジトリのルートからの相対で解決されるため、
-カレントディレクトリに依存しません。
+データの変換処理を変更した場合は`blue-prompt-rfc rebuild`でデータを再生成してコミットしてください。
+`tests/test_regression.py`がコミット済みのデータと再生成の結果の一致を検査しています。
+
+依存パッケージはuvで管理し、uv2nixでNixに取り込んでいます。
+依存を変更したら`uv lock`を実行してください。
+開発シェルの仮想環境はNixが用意するので`uv sync`は不要です。
 
 # リポジトリ構成
 

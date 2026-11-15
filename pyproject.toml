@@ -1,14 +1,20 @@
 [project]
-name = "blue-prompt-image-to-text-rfc"
+name = "blue-prompt-rfc"
 version = "0.1.0"
 description = "Collect and analyze appearance attributes of Blue Archive characters."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
 
-[tool.uv]
-# スクリプト集なのでパッケージとしてはビルドしません。
-package = false
+[project.scripts]
+blue-prompt-rfc = "blue_prompt_rfc.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.12"]
+build-backend = "uv_build"
 
 [tool.ruff]
 line-length = 100
@@ -21,15 +27,29 @@ select = [
   "E",   # pycodestyle errors
   "F",   # pyflakes
   "I",   # isort
+  "N",   # pep8-naming
+  "PL",  # pylint
+  "PT",  # flake8-pytest-style
   "PTH", # flake8-use-pathlib
+  "RET", # flake8-return
   "RUF", # ruff-specific rules
   "SIM", # flake8-simplify
   "UP",  # pyupgrade
   "W",   # pycodestyle warnings
 ]
+ignore = [
+  "PLR2004", # 閾値などの定数は名前を付けるより直接書くほうが読みやすい場合がある
+]
+
+[tool.ruff.lint.per-file-ignores]
+# CivitaiのAPIのフィールド名をそのままJSONのキーにしています。
+"src/blue_prompt_rfc/models.py" = ["N815"]
 
 [tool.pyright]
-include = ["scripts"]
-extraPaths = ["scripts"]
+include = ["src", "tests"]
 pythonVersion = "3.13"
-typeCheckingMode = "standard"
+typeCheckingMode = "strict"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-markers"]

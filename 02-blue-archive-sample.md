@@ -125,7 +125,7 @@ normal衣装を持たず、衣装バージョンのみがあるキャラです�
 - `wakamo`のswimsuitにある`Negative prompt: nsfw` (プロンプト本文に混入している)
 
 `data/appearance_dataset.json`ではこれらを原文のまま保持します。
-`scripts/build_appearance_descriptions.py`で分類する段階で、
+`blue-prompt-rfc build-appearance-descriptions`で分類する段階で、
 元のタグに復元するか除外します。
 
 その他の表記ゆれ:
@@ -140,7 +140,7 @@ normal衣装を持たず、衣装バージョンのみがあるキャラです�
 
 上の例は代表的なキャラだけですが、
 126キャラ181衣装の全体に`00-attributes.md`の分類体系を適用した結果を、
-`scripts/build_appearance_descriptions.py`で出力しています。
+`blue-prompt-rfc build-appearance-descriptions`で出力しています。
 
 - `data/appearance.json`: 機械可読な形式。キャラと衣装の組ごとのIdentity/Outfitのタグ列、トリガー、注記
 - `data/appearance_descriptions.md`: 人間が読むための記録。キャラと衣装ごとの一覧、未分類のロングテールタグ、パース由来の汚れ

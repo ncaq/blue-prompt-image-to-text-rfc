@@ -14,7 +14,8 @@
 - `01-research-sources.md`: 情報源と取得方法
 - `02-blue-archive-sample.md`: ブルアカ生徒の実測タグの例
 - `data/`: 取得したデータと、それを加工したデータ
-- `scripts/`: 取得と解析のスクリプト
+- `src/blue_prompt_rfc/`: 取得と解析を行う`blue-prompt-rfc`コマンドのPythonパッケージ
+- `tests/`: そのテスト
 
 ---
 
@@ -55,8 +56,40 @@ nix fmt
 nix-fast-build --option eval-cache false --no-link --skip-cached --no-nom
 ```
 
-スクリプトはリポジトリのどこからでも以下のように実行できます。
+## データの生成
+
+取得と解析は`blue-prompt-rfc`コマンドのサブコマンドとして実行します。
+開発シェルではソースの変更がすぐ反映される状態でインストールされています。
+リポジトリのルートはカレントディレクトリから上に辿って自動で見つけます。
 
 ```console
-uv run scripts/build_appearance_descriptions.py
+blue-prompt-rfc --help
 ```
+
+コミット済みのデータだけから再生成できる処理は、
+以下でまとめて依存順に実行できます。
+
+```console
+blue-prompt-rfc rebuild
+```
+
+ネットワークからの取得(`fetch-civitai`, `fetch-civitai-details`, `fetch-danbooru`)や、
+コミットしていない生データの解析(`parse-200char-guide`, `parse-danbooru-charlist`)は個別に実行します。
+
+開発シェルの外では以下のように実行できます。
+
+```console
+nix run . -- rebuild
+```
+
+## テスト
+
+テストはpytestで書いています。
+コミット済みのデータから再生成した結果がコミット済みの出力と一致するかを確かめる回帰テストも含みます。
+
+```console
+pytest
+```
+
+Pythonの依存パッケージはuvで管理し、uv2nixでNixの環境に取り込んでいます。
+依存を変更したら`uv lock`で`uv.lock`を更新してください。

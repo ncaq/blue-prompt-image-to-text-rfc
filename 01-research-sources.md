@@ -4,7 +4,7 @@
 以下の情報源からタグを集めました。
 取得日は2026-11-13から2026-11-14です。
 
-取得と解析のスクリプトは`scripts/`にあり、
+取得と解析は`blue-prompt-rfc`コマンドのサブコマンドで行い、
 出力ファイルは`data/`に置いています。
 
 ---
@@ -23,7 +23,7 @@ danbooruにはタグの親子階層(tag tree)が存在しないため、
 親タグから子タグを辿る代わりに、
 `*_hair`や`*_eyes`のようなワイルドカードで語彙を収集しています。
 
-- タグ語彙の収集: `scripts/fetch_danbooru.py` → `data/danbooru_tags.json` (28カテゴリ, 9541タグ名)
+- タグ語彙の収集: `blue-prompt-rfc fetch-danbooru` → `data/danbooru_tags.json` (28カテゴリ, 9541タグ名)
 - 属性値の実在確認: 同上 → `data/danbooru_tags.json`の`attribute_values`
 
 属性値の実在確認では`00-attributes.md`の属性値637件を1件ずつ照会しました。
@@ -46,7 +46,7 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 ### キャラクターの正規リスト
 
 - wikiページ: `list_of_blue_archive_characters` (`?json=true`で取得)
-- 解析: `scripts/parse_danbooru_charlist.py` → `data/ba_char_list.json`
+- 解析: `blue-prompt-rfc parse-danbooru-charlist` → `data/ba_char_list.json`
 - 内容: 301キャラ(表示名182件、日本語名264件)。学校とセクションの付いた正規のフルネーム
 
 日本語名はdanbooruの正規リストを一次ソースとしています。
@@ -61,14 +61,14 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の標準になっています。
 
 - API: `https://civitai.red/api/v1` (環境変数`CIVITAI_API_KEY`が必要)
-- 取得: `scripts/fetch_civitai.py` (5クエリの結果を合わせて373件) → `data/civitai_models.json`
-- 特定モデルの詳細の取得: `scripts/fetch_civitai_details.py` → `data/civitai_details.json`
+- 取得: `blue-prompt-rfc fetch-civitai` (5クエリの結果を合わせて373件) → `data/civitai_models.json`
+- 特定モデルの詳細の取得: `blue-prompt-rfc fetch-civitai-details` → `data/civitai_details.json`
 
 ### 200キャラLoRA
 
 - モデル: 396156 "All characters Blue Archive (200 characters)" (v3, 2024-05-16, 衣装違いを含めて225キャラ)
 - 公式のプロンプト一覧: 付属のガイド記事4893 "Comprehensive Guide for All Characters in Blue Archive 2024.4"
-- 解析: `scripts/parse_200char_guide.py` → `data/ba_200char_prompts.json` (144キャラ, 182衣装のプロンプト)
+- 解析: `blue-prompt-rfc parse-200char-guide` → `data/ba_200char_prompts.json` (144キャラ, 182衣装のプロンプト)
 
 記事のHTMLはJSON文字列として2重にエスケープされて埋め込まれているため、
 2回アンエスケープしてから文書順に解析します。
@@ -88,7 +88,7 @@ URL中のタグをベースのトリガータグとします。
 ### Anima系LoRA
 
 - 対象: 説明文がIdentity/Outfitの二段の標準形式になっている、Anima系のキャラLoRA 20件
-- 解析: `scripts/parse_anima_lora.py` → `data/ba_anima_structured.json` (トリガー, Identity, Outfit, 推奨ウェイト, 日本語名)
+- 解析: `blue-prompt-rfc parse-anima-lora` → `data/ba_anima_structured.json` (トリガー, Identity, Outfit, 推奨ウェイト, 日本語名)
 - 説明文から抜き出したIdentity/Outfitの行: `data/ba_anima_lora_identity.txt`
 
 ---
@@ -99,8 +99,8 @@ URL中のタグをベースのトリガータグとします。
 使用頻度から、実際によく使われる語彙の優先度が分かります。
 
 - ソース: WD14 Taggerの`selected_tags.csv` (generalカテゴリ6947件) → `data/wd14_tags.csv` (9084行)
-- 頻度上位の集計: `scripts/top_by_count.py` → `data/wd14_top_by_count.txt`
-- 外見カテゴリ別の分類: `scripts/categorize_wd14.py` → `data/wd14_categorized.json`
+- 頻度上位の集計: `blue-prompt-rfc top-by-count` → `data/wd14_top_by_count.txt`
+- 外見カテゴリ別の分類: `blue-prompt-rfc categorize-wd14` → `data/wd14_categorized.json`
 
 CSVから計算すると、使用頻度の上位500タグでgeneralタグの使用回数の74.7%を占めます。
 上位は`1girl`, `solo`, `long_hair`, `breasts`などの、

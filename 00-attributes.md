@@ -11,7 +11,7 @@
 - [Anima]: Anima系LoRAのIdentity/Outfit行(`data/ba_anima_lora_identity.txt`)で実測したもの
 - [WD14]: WD14のカテゴリ辞書(`data/wd14_categorized.json`)に存在するもの
 
-各属性の値リストは`scripts/build_appearance_descriptions.py`が機械的に読み込む。
+各属性の値リストは`blue-prompt-rfc`コマンドが機械的に読み込む。
 値は1行に1つずつ、バッククォートで囲んだリスト項目として書く。
 
 ---

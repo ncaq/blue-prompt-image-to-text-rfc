@@ -1,7 +1,7 @@
 # 外見記述の生成結果
 
 `00-attributes.md`の分類体系に`data/appearance_dataset.json`のタグを当てはめた結果です。
-`scripts/build_appearance_descriptions.py`で生成しています。
+`blue-prompt-rfc build-appearance-descriptions`で生成しています。
 
 - キャラ: 126
 - 衣装: 181
@@ -1192,7 +1192,7 @@
 - `bare_ar -> bare_arms (truncated)`: 1件
 - `coat_on_shouldersd -> coat_on_shoulders (stray d)`: 1件
 - `hab -> habit (truncated)`: 1件
-- `hao (1-char fragment, dropped)`: 1件
+- `hao (fragment, dropped)`: 1件
 - `j (1-char fragment, dropped)`: 1件
 - `l_feathered_wings -> feathered_wings (leading char dropped)`: 1件
 - `s_large_breasts -> large_breasts (leading char dropped)`: 1件
