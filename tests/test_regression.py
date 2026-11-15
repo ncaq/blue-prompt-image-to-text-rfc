@@ -17,7 +17,9 @@ ROOT = find_root(Path(__file__).parent)
 JSON_OUTPUTS = [
     "appearance.json",
     "appearance_dataset.json",
+    "ba_200char_prompts.json",
     "ba_anima_structured.json",
+    "ba_char_list.json",
     "ba_char_blocks.json",
     "wd14_categorized.json",
 ]
@@ -32,11 +34,11 @@ TEXT_OUTPUTS = [
 def rebuilt(tmp_path_factory: pytest.TempPathFactory) -> Paths:
     root = tmp_path_factory.mktemp("repo")
     paths = Paths(root)
-    paths.data.mkdir()
     # Copy only the contents: the source may be read-only, as in the Nix sandbox.
     shutil.copyfile(ROOT / ROOT_MARKER, paths.attributes)
-    for f in (ROOT / "data").iterdir():
-        shutil.copyfile(f, paths.data_file(f.name))
+    shutil.copytree(ROOT / "data", paths.data, copy_function=shutil.copyfile)
+    for d in (paths.data, *(p for p in paths.data.rglob("*") if p.is_dir())):
+        d.chmod(0o755)
     rebuild(paths)
     return paths
 

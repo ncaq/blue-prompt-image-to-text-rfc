@@ -8,9 +8,8 @@ character, with each entry formatted:
 
 grouped under school / club section headings (h3, h5, ...).
 
-Input: the wiki page JSON saved from
-    https://danbooru.donmai.us/wiki_pages/list_of_blue_archive_characters.json
-    (not committed)
+Input: data/raw/danbooru_list_of_blue_archive_characters.json
+    (the wiki page JSON, saved by `fetch-danbooru-charlist`)
 Output: data/ba_char_list.json (see `blue_prompt_rfc.models.CharListEntry`),
     deduped by tag keeping the first occurrence.
 """
@@ -23,6 +22,10 @@ from typing import cast
 from blue_prompt_rfc.jsonio import read_json, write_json
 from blue_prompt_rfc.models import CharListEntry
 from blue_prompt_rfc.paths import Paths
+from blue_prompt_rfc.web import get_json
+
+WIKI_URL = "https://danbooru.donmai.us/wiki_pages/list_of_blue_archive_characters.json"
+RAW_NAME = "danbooru_list_of_blue_archive_characters.json"
 
 # h3#feds. General Student Council
 # h5#foreclosure. [[Foreclosure Task Force (blue archive)|]] [tn]...[/tn]
@@ -80,8 +83,15 @@ def dedupe(entries: list[CharListEntry]) -> list[CharListEntry]:
     return list(first.values())
 
 
-def run(paths: Paths, wiki_json: Path) -> None:
-    body = cast(dict[str, str], read_json(wiki_json))["body"]
+def fetch(paths: Paths) -> None:
+    """Save the wiki page JSON as the raw input of `run`."""
+    out_path = paths.raw_file(RAW_NAME)
+    write_json(out_path, get_json(WIKI_URL))
+    print(f"saved {out_path}")
+
+
+def run(paths: Paths, wiki_json: Path | None = None) -> None:
+    body = cast(dict[str, str], read_json(wiki_json or paths.raw_file(RAW_NAME)))["body"]
     entries = parse_wiki(body)
     unique = dedupe(entries)
     out_path = paths.data_file("ba_char_list.json")

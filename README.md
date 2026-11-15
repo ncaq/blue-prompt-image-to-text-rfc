@@ -14,6 +14,7 @@
 - `01-research-sources.md`: 情報源と取得方法
 - `02-blue-archive-sample.md`: ブルアカ生徒の実測タグの例
 - `data/`: 取得したデータと、それを加工したデータ
+- `data/raw/`: ダウンロードしたままの一次資料
 - `src/blue_prompt_rfc/`: 取得と解析を行う`blue-prompt-rfc`コマンドのPythonパッケージ
 - `tests/`: そのテスト
 
@@ -66,15 +67,21 @@ nix-fast-build --option eval-cache false --no-link --skip-cached --no-nom
 blue-prompt-rfc --help
 ```
 
-コミット済みのデータだけから再生成できる処理は、
-以下でまとめて依存順に実行できます。
+処理はネットワークから取得する段階と、
+コミット済みのデータだけから再生成する段階に分かれています。
+
+ネットワークからの取得(`fetch-*`)は以下でまとめて実行できます。
+CivitaiのAPIには環境変数`CIVITAI_API_KEY`が必要です。
+
+```console
+blue-prompt-rfc fetch-all
+```
+
+取得したデータからの再生成は以下でまとめて依存順に実行できます。
 
 ```console
 blue-prompt-rfc rebuild
 ```
-
-ネットワークからの取得(`fetch-civitai`, `fetch-civitai-details`, `fetch-danbooru`)や、
-コミットしていない生データの解析(`parse-200char-guide`, `parse-danbooru-charlist`)は個別に実行します。
 
 開発シェルの外では以下のように実行できます。
 
@@ -86,6 +93,7 @@ nix run . -- rebuild
 
 テストはpytestで書いています。
 コミット済みのデータから再生成した結果がコミット済みの出力と一致するかを確かめる回帰テストも含みます。
+ネットワークからの取得処理は、HTTPの通信部分を差し替えてネットワークを使わずにテストしています。
 
 ```console
 pytest

@@ -40,8 +40,8 @@ section and once in the school/club section), so mentions are merged
 by base tag: the first occurrence sets school/section and the second
 supplements note/japanese.
 
-Input: the saved HTML page of https://civitai.com/articles/4893 (not committed),
-    data/ba_char_list.json
+Input: data/raw/civitai_article_4893.html (the article page, saved by
+    `fetch-guide-article`), data/ba_char_list.json
 Output: data/ba_200char_prompts.json (see `blue_prompt_rfc.models.GuideCharacter`)
 """
 
@@ -55,6 +55,10 @@ from blue_prompt_rfc.jsonio import read_json, write_json
 from blue_prompt_rfc.models import CharListEntry, GuideCharacter
 from blue_prompt_rfc.paths import Paths
 from blue_prompt_rfc.text import CJK_CLASS, KANA_CLASS, base_tag, squash_spaces
+from blue_prompt_rfc.web import get_text
+
+ARTICLE_URL = "https://civitai.com/articles/4893"
+RAW_NAME = "civitai_article_4893.html"
 
 TRIGGER_SUFFIX = "_(blue_archive)"
 WIKI_LINK_RE = re.compile(
@@ -225,8 +229,17 @@ def parse_article(raw: str) -> list[GuideCharacter]:
     return merge_tokens(tokenize(unescape_once(unescape_once(raw))))
 
 
-def run(paths: Paths, article: Path) -> None:
-    chars = parse_article(article.read_text(encoding="utf-8", errors="replace"))
+def fetch(paths: Paths) -> None:
+    """Save the article page as the raw input of `run`."""
+    out_path = paths.raw_file(RAW_NAME)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(get_text(ARTICLE_URL), encoding="utf-8")
+    print(f"saved {out_path}")
+
+
+def run(paths: Paths, article: Path | None = None) -> None:
+    raw = (article or paths.raw_file(RAW_NAME)).read_text(encoding="utf-8", errors="replace")
+    chars = parse_article(raw)
     backfill_names(
         chars, cast(list[CharListEntry], read_json(paths.data_file("ba_char_list.json")))
     )

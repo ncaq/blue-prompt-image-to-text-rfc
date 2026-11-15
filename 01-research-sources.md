@@ -7,6 +7,11 @@
 取得と解析は`blue-prompt-rfc`コマンドのサブコマンドで行い、
 出力ファイルは`data/`に置いています。
 
+APIのJSONではなくページそのものを解析する情報源は、
+ダウンロードしたままの一次資料を`data/raw/`に保存しています。
+danbooruのキャラクター一覧のwikiと200キャラLoRAのガイド記事は2026-11-15に取得し直したもので、
+解析結果が2026-11-13の取得時のものと完全に一致することを確認しています。
+
 ---
 
 ## danbooru
@@ -45,7 +50,8 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 
 ### キャラクターの正規リスト
 
-- wikiページ: `list_of_blue_archive_characters` (`?json=true`で取得)
+- wikiページ: `list_of_blue_archive_characters`
+- 取得: `blue-prompt-rfc fetch-danbooru-charlist` → `data/raw/danbooru_list_of_blue_archive_characters.json` (wikiページのJSON)
 - 解析: `blue-prompt-rfc parse-danbooru-charlist` → `data/ba_char_list.json`
 - 内容: 301キャラ(表示名182件、日本語名264件)。学校とセクションの付いた正規のフルネーム
 
@@ -68,6 +74,7 @@ Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の
 
 - モデル: 396156 "All characters Blue Archive (200 characters)" (v3, 2024-05-16, 衣装違いを含めて225キャラ)
 - 公式のプロンプト一覧: 付属のガイド記事4893 "Comprehensive Guide for All Characters in Blue Archive 2024.4"
+- 取得: `blue-prompt-rfc fetch-guide-article` → `data/raw/civitai_article_4893.html` (記事のページ)
 - 解析: `blue-prompt-rfc parse-200char-guide` → `data/ba_200char_prompts.json` (144キャラ, 182衣装のプロンプト)
 
 記事のHTMLはJSON文字列として2重にエスケープされて埋め込まれているため、

@@ -120,6 +120,8 @@
                 # 他のフォーマッタが整形した後の結果を検査します。
                 priority = 1;
               };
+              # 取得した一次資料はダウンロードしたままの状態で保存します。
+              prettier.excludes = [ "data/raw/*" ];
               zizmor.options = [ "--pedantic" ];
             };
           };

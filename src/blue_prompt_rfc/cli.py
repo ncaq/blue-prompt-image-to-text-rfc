@@ -23,8 +23,21 @@ from blue_prompt_rfc.paths import Paths, RepositoryNotFoundError, find_root
 
 Handler = Callable[[Paths, argparse.Namespace], None]
 
+Step = Callable[[Paths], None]
+
+# Steps that download sources into data/ or data/raw/.
+FETCH_STEPS: tuple[tuple[str, Step], ...] = (
+    ("fetch-danbooru-charlist", parse_danbooru_charlist.fetch),
+    ("fetch-guide-article", parse_200char_guide.fetch),
+    ("fetch-civitai", fetch_civitai.run),
+    ("fetch-civitai-details", fetch_civitai_details.run),
+    ("fetch-danbooru", fetch_danbooru.run),
+)
+
 # Offline steps that only read committed data, in dependency order.
-OFFLINE_STEPS: tuple[tuple[str, Callable[[Paths], None]], ...] = (
+OFFLINE_STEPS: tuple[tuple[str, Step], ...] = (
+    ("parse-danbooru-charlist", parse_danbooru_charlist.run),
+    ("parse-200char-guide", parse_200char_guide.run),
     ("analyze-civitai", analyze_civitai.run),
     ("parse-ba-lora", parse_ba_lora.run),
     ("parse-anima-lora", parse_anima_lora.run),
@@ -35,14 +48,23 @@ OFFLINE_STEPS: tuple[tuple[str, Callable[[Paths], None]], ...] = (
 )
 
 
-def rebuild(paths: Paths) -> None:
-    for name, step in OFFLINE_STEPS:
+def run_steps(paths: Paths, steps: tuple[tuple[str, Step], ...]) -> None:
+    for name, step in steps:
         print(f"== {name}")
         step(paths)
 
 
+def rebuild(paths: Paths) -> None:
+    run_steps(paths, OFFLINE_STEPS)
+
+
 def _first_line(doc: str | None) -> str:
     return (doc or "").strip().split("\n")[0]
+
+
+def _doc(step: Step) -> str | None:
+    """The function docstring, else the docstring of its module."""
+    return step.__doc__ or sys.modules[step.__module__].__doc__
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -64,27 +86,41 @@ def build_parser() -> argparse.ArgumentParser:
         p.set_defaults(handler=handler)
         return p
 
-    for name, step in OFFLINE_STEPS:
-        add(name, lambda paths, _args, step=step: step(paths), sys.modules[step.__module__].__doc__)
+    # Steps whose arguments can be overridden on the command line.
+    with_args: dict[str, tuple[Handler, Callable[[argparse.ArgumentParser], object]]] = {
+        "fetch-civitai-details": (
+            lambda paths, args: fetch_civitai_details.run(paths, args.model_ids),
+            lambda p: p.add_argument(
+                "model_ids",
+                type=int,
+                nargs="*",
+                default=list(fetch_civitai_details.DEFAULT_MODEL_IDS),
+                metavar="MODEL_ID",
+                help="default: %(default)s",
+            ),
+        ),
+        "parse-200char-guide": (
+            lambda paths, args: parse_200char_guide.run(paths, args.article),
+            lambda p: p.add_argument(
+                "article", type=Path, nargs="?", help="article HTML (default: data/raw/)"
+            ),
+        ),
+        "parse-danbooru-charlist": (
+            lambda paths, args: parse_danbooru_charlist.run(paths, args.wiki_json),
+            lambda p: p.add_argument(
+                "wiki_json", type=Path, nargs="?", help="wiki page JSON (default: data/raw/)"
+            ),
+        ),
+    }
+    for name, step in (*FETCH_STEPS, *OFFLINE_STEPS):
+        if name in with_args:
+            handler, add_arguments = with_args[name]
+            add_arguments(add(name, handler, _doc(step)))
+        else:
+            add(name, lambda paths, _args, step=step: step(paths), _doc(step))
 
+    add("fetch-all", lambda paths, _args: run_steps(paths, FETCH_STEPS), "Run every fetch step.")
     add("rebuild", lambda paths, _args: rebuild(paths), "Run every offline step in order.")
-    add("fetch-civitai", lambda paths, _args: fetch_civitai.run(paths), fetch_civitai.__doc__)
-    add("fetch-danbooru", lambda paths, _args: fetch_danbooru.run(paths), fetch_danbooru.__doc__)
-    add(
-        "fetch-civitai-details",
-        lambda paths, args: fetch_civitai_details.run(paths, args.model_ids),
-        fetch_civitai_details.__doc__,
-    ).add_argument("model_ids", type=int, nargs="+", metavar="MODEL_ID")
-    add(
-        "parse-200char-guide",
-        lambda paths, args: parse_200char_guide.run(paths, args.article),
-        parse_200char_guide.__doc__,
-    ).add_argument("article", type=Path, help="saved HTML page of the guide article")
-    add(
-        "parse-danbooru-charlist",
-        lambda paths, args: parse_danbooru_charlist.run(paths, args.wiki_json),
-        parse_danbooru_charlist.__doc__,
-    ).add_argument("wiki_json", type=Path, help="saved JSON of the wiki page")
     return parser
 
 

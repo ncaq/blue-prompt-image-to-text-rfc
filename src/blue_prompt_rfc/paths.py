@@ -34,5 +34,13 @@ class Paths:
     def data(self) -> Path:
         return self.root / "data"
 
+    @property
+    def raw(self) -> Path:
+        """Primary sources saved as downloaded, before any parsing."""
+        return self.data / "raw"
+
     def data_file(self, name: str) -> Path:
         return self.data / name
+
+    def raw_file(self, name: str) -> Path:
+        return self.raw / name
