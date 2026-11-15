@@ -1,7 +1,7 @@
 200	long hair
 133	long sleeves
 94	white shirt
-90	short hair
+93	short hair
 85	blue eyes
 64	black hair
 59	blonde hair
@@ -11,8 +11,8 @@
 48	school uniform
 48	bare shoulders
 48	purple eyes
+47	brown hair
 45	short sleeves
-44	brown hair
 42	hair ribbon
 40	multicolored hair
 40	collared shirt
@@ -22,10 +22,10 @@
 36	pleated skirt
 35	fox tail
 35	white dress
+35	trigger words
 33	blue archive
 33	blue hair
 33	animal ears
-32	trigger words
 29	facial mark
 28	elbow gloves
 27	hair bun
@@ -308,16 +308,16 @@
 4	shoulder armor
 4	white capelet
 4	sleeveless turtleneck
-4	partially fingerless gloves
-4	gradient skirt
-4	blue halo
-4	print shirt
-4	chest harness
 4	teardrop earrings
 4	small breasts
 4	single horn
 4	spiked halo
 4	multiple earrings
+4	partially fingerless gloves
+4	gradient skirt
+4	blue halo
+4	print shirt
+4	chest harness
 4	game freak
 4	multicolored skin
 4	tone skin
@@ -406,8 +406,8 @@
 3	training model
 3	bare arms
 3	blue one
-3	open coat
 3	quarter sleeves
+3	open coat
 3	lycoris uniform
 3	red buruma
 3	lucy heartfilia
@@ -430,12 +430,12 @@
 3	tie bikini bottom
 3	taimanin suit
 3	green shirt
-3	blue thighhighs outfit4
-3	bandaged arm
-3	bikini under clothes
 3	film grain
 3	forehead tattoo
 3	tacet mark
+3	blue thighhighs outfit4
+3	bandaged arm
+3	bikini under clothes
 3	female focus
 3	flat chest
 3	hoshimachi suisei
@@ -473,6 +473,7 @@
 3	regarding the recent situation
 3	white hair tie
 3	chibi chibi
+3	kotegawa chisa
 2	dynamic pose
 2	for pony
 2	high quality
@@ -616,7 +617,6 @@
 2	images from the dataset
 2	asuka langley soryu
 2	school swimsuit
-2	tohsaka rin
 2	prompt below are for anima model
 2	alisa mikhailovna kujou
 2	silver hair
@@ -628,6 +628,7 @@
 2	waist ribbon
 2	white off
 2	ponytail lora
+2	tohsaka rin
 2	pleated dress
 2	zipper pull tab
 2	sports bikini
@@ -682,11 +683,6 @@
 2	red thighhighs
 2	loafers school uniform
 2	chest jewel
-2	yellow halo
-2	nurse cap
-2	black bra
-2	single leg pantyhose
-2	through shirt
 2	negative prompt
 2	video artifacts
 2	chromatic aberration
@@ -712,6 +708,11 @@
 2	multicolored eyes
 2	bright pupils
 2	single anklet
+2	yellow halo
+2	nurse cap
+2	black bra
+2	single leg pantyhose
+2	through shirt
 2	plaid dress
 2	grey skirt
 2	green ribbon
@@ -813,9 +814,9 @@
 2	white frills
 2	black striped dress
 2	pearl necklace
-2	strappy sandals
 2	cat girl
 2	sailor collar recommended weight
+2	strappy sandals
 2	long sleeves recommended weight
 2	cat ear headphones canon outfit
 2	black thighhighs recommended weight
@@ -1043,6 +1044,7 @@
 1	large breasts and18
 1	denim vest
 1	striped long sleeves
+1	click the banner
 1	phic forgetting
 1	test img
 1	qr0w_ what you should expected from this update
@@ -1132,7 +1134,6 @@
 1	tied hair
 1	red harem pants
 1	blue arabian clothes
-1	click the banner
 1	gothic style arts
 1	all versions here
 1	main also
@@ -1310,11 +1311,11 @@
 1	orange crop top
 1	holding handgun
 1	gets you the paralyzer
+1	ough nodes
+1	blue archive characters
 1	main prompt
 1	hair band
 1	parted lips
-1	ough nodes
-1	blue archive characters
 1	you need the extension
 1	play with lora and tag weights
 1	colors you can try are
@@ -1372,16 +1373,16 @@
 1	mad moxxi from borderlands
 1	samsus aran
 1	wow_t3 other costumes
-1	rompt word reference example diagram and backmap area
-1	recommended basic prompt words
-1	recommended starting resolution
-1	x1280 arbitrary sampler
 1	outfit1 aausagi
 1	outfit2 aausagi
 1	multicolored skirt outfit3 aausagi
 1	crescent facial mark
 1	pink sleeves
 1	heart brooch
+1	rompt word reference example diagram and backmap area
+1	recommended basic prompt words
+1	recommended starting resolution
+1	x1280 arbitrary sampler
 1	new improved version for the anna model
 1	his model page
 1	mfcg for doing coven ahri
@@ -1537,9 +1538,6 @@
 1	red uniform
 1	ian people
 1	garrison cap
-1	black hair school uniform 1girl
-1	homurahara academy school uniform
-1	red coat
 1	long hair lora
 1	cropped jacket with sweater yellow cropped jacket
 1	green pencil skirt
@@ -1553,6 +1551,9 @@
 1	black mary janes character
 1	gym uniform gym uniform
 1	grey sneakers
+1	black hair school uniform 1girl
+1	homurahara academy school uniform
+1	red coat
 1	kaiseir chisato nishikigi from lycoris recoil weight
 1	nishikigi chisato
 1	training uniform
@@ -1629,12 +1630,12 @@
 1	gold bracer
 1	totk outfit
 1	yellow gem
-1	the sdxl
-1	illustrious versions
 1	three quarter view
 1	red theme
 1	warm colored
 1	cold colored
+1	the sdxl
+1	illustrious versions
 1	including outfits
 1	a100 40g
 1	the character features have been further enhanced
@@ -1754,6 +1755,7 @@
 1	black neck ribbon
 1	waist skirt hoshimi miyabi
 1	rove eye rendering
+1	view images
 1	contains seventeen outfits from the base game
 1	advent children
 1	and ever crisis
@@ -1774,7 +1776,6 @@
 1	for her feather style outfit from ever crisis
 1	fake rabbit ears
 1	for her bunny bustier outfit from ever crisis
-1	view images
 1	ood when using anime checkpoint
 1	genshin impact cosplay
 1	costume collection
@@ -1872,30 +1873,6 @@
 1	update september 8th
 1	but here
 1	pixiv fanbox
-1	outfit1 aakanata
-1	frilled skirt
-1	black skirt outfit2 aakanata
-1	short sleeves outfit3 bbkanata
-1	blue kimono
-1	kimono skirt
-1	white thighhighs outfit4
-1	blue thighhighs outfit5
-1	white pantyhose outfit5
-1	white pantyhose outfit6 eekanata
-1	blue wings
-1	black collar
-1	arm tattoo
-1	blue flower
-1	blue thighhighs outfit7
-1	fishnets outfit7
-1	single arm warmer
-1	wrist straps
-1	fishnets outfit8
-1	multicolored jacket
-1	blue skirt outfit8
-1	blue skirt outfit9
-1	belt pouch outfit9
-1	pink halo
 1	both overfit and undertrained
 1	fried the text encoder
 1	sidebar section
@@ -2044,6 +2021,30 @@
 1	torso add missing tag
 1	bright pupils add concept naked stole
 1	needs testing and improvement
+1	outfit1 aakanata
+1	frilled skirt
+1	black skirt outfit2 aakanata
+1	short sleeves outfit3 bbkanata
+1	blue kimono
+1	kimono skirt
+1	white thighhighs outfit4
+1	blue thighhighs outfit5
+1	white pantyhose outfit5
+1	white pantyhose outfit6 eekanata
+1	blue wings
+1	black collar
+1	arm tattoo
+1	blue flower
+1	blue thighhighs outfit7
+1	fishnets outfit7
+1	single arm warmer
+1	wrist straps
+1	fishnets outfit8
+1	multicolored jacket
+1	blue skirt outfit8
+1	blue skirt outfit9
+1	belt pouch outfit9
+1	pink halo
 1	ault gardevoir
 1	white skin hair styles
 1	any hair color artists
@@ -2312,6 +2313,8 @@
 1	sleep mask
 1	frilled shorts
 1	chisato nishikigi
+1	join the discord server too
+1	generation settings
 1	jeans pants
 1	probably need more training for the lower half
 1	good luck trying
@@ -2320,8 +2323,6 @@
 1	cowboy shot basic prompt for alternate hairstyle
 1	grabbing own breast
 1	oni chichi
-1	join the discord server too
-1	generation settings
 1	outfit1 aachizuru
 1	white skirt outfit2 aachizuru
 1	blue skirt outfit3 aachizuru
@@ -2331,6 +2332,14 @@
 1	black legwear
 1	anime screencap nino nakano
 1	animes screencap outfit
+1	grape the difference between the
+1	model and the
+1	and this model doesn
+1	for all illustrious and derived model
+1	the costumes
+1	ility and flexibility
+1	not super sailor moon herself
+1	air colors
 1	sour version
 1	from the music software
 1	his passion project alive
@@ -2344,14 +2353,6 @@
 1	single ear cover
 1	red bandana
 1	multicolored shirt
-1	grape the difference between the
-1	model and the
-1	and this model doesn
-1	for all illustrious and derived model
-1	the costumes
-1	ility and flexibility
-1	not super sailor moon herself
-1	air colors
 1	outfit1 aairoha
 1	white haori
 1	white thighhighs outfit2 aairoha
@@ -2483,14 +2484,14 @@
 1	gym shirt
 1	red shorts
 1	white choker recommended weight
-1	please understand
-1	feather hair ornament
 1	fox ears
 1	fox girl
 1	extra ears
 1	visor cap canon outfit
 1	yellow jacket
 1	pantyhose recommended weight
+1	please understand
+1	feather hair ornament
 1	busujima sakurako
 1	utaha shiraishi
 1	school uniform skirt
@@ -2561,6 +2562,7 @@
 1	long white gloves
 1	flared skirt
 1	side hair flower
+1	pink hair canon outfit
 1	character features nw_akari
 1	pink casual outfit pink sweater
 1	dark brown pleated skirt
@@ -2578,7 +2580,6 @@
 1	aqua dress aqua dress
 1	halterneck dress
 1	light aqua waist bow
-1	pink hair canon outfit
 1	nun canon outfit
 1	black dress recommended weight
 1	crop top canon outfit
@@ -2727,18 +2728,18 @@
 1	pink footwear
 1	bow bikini
 1	tie bikini top
-1	trigger words makiww
-1	pink shorts
-1	trigger words chiefww
-1	dark brown hair
-1	asymmetrical hair
-1	grey footwear
 1	arumi nikaidou
 1	with this collection done
 1	bangs trigger words
 1	black cross choker
 1	orange jumpsuit
 1	black shoes
+1	trigger words makiww
+1	pink shorts
+1	trigger words chiefww
+1	dark brown hair
+1	asymmetrical hair
+1	grey footwear
 1	trigger words karinaww
 1	hair down
 1	outfit casual
@@ -2896,12 +2897,6 @@
 1	curved horns
 1	multiple horns
 1	black horns
-1	happy birthday
-1	hajime shino
-1	bits from ensemble stars
-1	hajime shino from ensemble stars
-1	sadly didn
-1	streaks and golden eyes
 1	safetensors res set
 1	bs32 768x768 106images
 1	bs8 1024x1024 106images
@@ -2909,6 +2904,12 @@
 1	triangle hair ornament
 1	short hair with long locks
 1	triangle halo outfit
+1	happy birthday
+1	hajime shino
+1	bits from ensemble stars
+1	hajime shino from ensemble stars
+1	sadly didn
+1	streaks and golden eyes
 1	tour guide
 1	black eyes canon outfit
 1	uki from bullbuster thanks for your support anyway

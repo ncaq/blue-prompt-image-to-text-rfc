@@ -2,15 +2,21 @@
 
 外見記述の属性値を実測に基づかせるため、
 以下の情報源からタグを集めました。
-取得日は2026-11-13から2026-11-14です。
+最初の取得は2026-11-13から2026-11-14に行い、
+2026-11-15に全ての情報源を`blue-prompt-rfc fetch-all`で取得し直しました。
 
 取得と解析は`blue-prompt-rfc`コマンドのサブコマンドで行い、
 出力ファイルは`data/`に置いています。
 
 APIのJSONではなくページそのものを解析する情報源は、
 ダウンロードしたままの一次資料を`data/raw/`に保存しています。
-danbooruのキャラクター一覧のwikiと200キャラLoRAのガイド記事は2026-11-15に取得し直したもので、
-解析結果が2026-11-13の取得時のものと完全に一致することを確認しています。
+danbooruのキャラクター一覧のwikiと200キャラLoRAのガイド記事は、
+取得し直しても解析結果が最初の取得時のものと完全に一致しました。
+
+取得し直しによる変化は、
+CivitaiのLoRA一覧(後述のバグ修正による増加)と、
+それを集計した`data/ba_tokens.txt`のわずかな件数の変化だけです。
+`00-attributes.md`に載せている実測頻度は最初の取得時の集計です。
 
 ---
 
@@ -28,19 +34,19 @@ danbooruにはタグの親子階層(tag tree)が存在しないため、
 親タグから子タグを辿る代わりに、
 `*_hair`や`*_eyes`のようなワイルドカードで語彙を収集しています。
 
-- タグ語彙の収集: `blue-prompt-rfc fetch-danbooru` → `data/danbooru_tags.json` (28カテゴリ, 9541タグ名)
+- タグ語彙の収集: `blue-prompt-rfc fetch-danbooru` → `data/danbooru_tags.json` (28カテゴリ, 9543タグ名)
 - 属性値の実在確認: 同上 → `data/danbooru_tags.json`の`attribute_values`
 
-属性値の実在確認では`00-attributes.md`の属性値637件を1件ずつ照会しました。
-612件は実在し、25件はdanbooruに登録されていませんでした。
+属性値の実在確認では`00-attributes.md`の属性値を1件ずつ照会しています。
+最初の取得時は、抽出時にハイフンより前が欠けていたタグ名(`tone_skin`など)を修正する前で、
+抽出処理がハイフンを含む値やグループ見出しの直後の値を取りこぼしていました。
+修正後に取得し直した結果では、
+ハイフンの欠けを直した`two-tone_skin`や`fur-trimmed_jacket`なども実在が確認できています。
 
-この照会は、抽出時にハイフンより前が欠けていたタグ名(`tone_skin`を`two-tone_skin`にするなど)を修正する前のものです。
-また当時の抽出処理はハイフンを含む値やグループ見出しの直後の値を取りこぼしていたので、
-現在のスクリプトで再実行すると照会対象が増えます。
-
-未登録の25件は全てLoRAコーパスの実測[BA]に由来する、
-キャラ固有の複合タグです(`red_hair_ribbons`など)。
-これらは未登録のまま保留しています。
+danbooruに登録されていない値は、
+`red_hair_ribbons`や`white_turtleneck_sweater`のように色や柄を組み合わせた複合タグが中心です。
+LoRAの実測に現れた名前なので、
+未登録のまま保留しています。
 
 実在していても投稿数が0のタグもあります。
 `light_brown_hair`のように非推奨(deprecated)になっているものや、
@@ -67,8 +73,21 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の標準になっています。
 
 - API: `https://civitai.red/api/v1` (環境変数`CIVITAI_API_KEY`が必要)
-- 取得: `blue-prompt-rfc fetch-civitai` (5クエリの結果を合わせて373件) → `data/civitai_models.json`
+- 取得: `blue-prompt-rfc fetch-civitai` (5クエリの結果を合わせて555件) → `data/civitai_models.json`
 - 特定モデルの詳細の取得: `blue-prompt-rfc fetch-civitai-details` → `data/civitai_details.json`
+- モデルに付けられたタグの集計: `blue-prompt-rfc analyze-civitai` → `data/ba_tags.txt`
+
+モデル一覧のAPIは`page`パラメータを無視して常に先頭を返すため、
+`metadata.nextCursor`によるカーソルでページを送る必要があります。
+最初の取得ではキーワード検索以外のクエリをページ番号で取得していたため、
+評価順とダウンロード数順のクエリは同じ50件を繰り返し取っていて、
+重複を除くと全体で373件しかありませんでした。
+
+また最初の取得ではモデルのタグを誤ったフィールドから読んでいたため、
+タグが全て空になっていました。
+修正後の取得でタグの集計`data/ba_tags.txt`を作れるようになりましたが、
+`character`や`anime`のような汎用的なタグが大半で、
+外見の属性値としては使えません。
 
 ### 200キャラLoRA
 
