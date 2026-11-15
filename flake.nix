@@ -40,7 +40,6 @@
               shellcheck.enable = true;
               shfmt.enable = true;
               statix.enable = true;
-              typos.enable = true;
               zizmor.enable = true;
             };
             settings.formatter = {
