@@ -25,6 +25,7 @@ JSON_OUTPUTS = [
 ]
 TEXT_OUTPUTS = [
     "appearance_descriptions.md",
+    "ba_tags.txt",
     "ba_tokens.txt",
     "wd14_top_by_count.txt",
 ]

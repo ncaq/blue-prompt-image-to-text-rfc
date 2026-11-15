@@ -14,8 +14,13 @@ from blue_prompt_rfc.models import CivitaiDetail
 from blue_prompt_rfc.paths import Paths
 
 SLEEP = 1.2
-# "All characters Blue Archive (200 characters)", the source of data/ba_char_blocks.json
-DEFAULT_MODEL_IDS = (396156,)
+DEFAULT_MODEL_IDS = (
+    396156,  # All characters Blue Archive (200 characters), the source of ba_char_blocks.json
+    57382,  # Hatsune Miku (Blue Archive)
+    2318415,  # Kei
+    2790332,  # Sorasaki Hina, an Anima family LoRA
+    2371881,  # Kei (new body)
+)
 
 
 def run(paths: Paths, model_ids: Sequence[int] = DEFAULT_MODEL_IDS) -> None:

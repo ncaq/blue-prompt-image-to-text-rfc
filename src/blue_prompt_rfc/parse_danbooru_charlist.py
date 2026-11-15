@@ -22,7 +22,7 @@ from typing import cast
 from blue_prompt_rfc.jsonio import read_json, write_json
 from blue_prompt_rfc.models import CharListEntry
 from blue_prompt_rfc.paths import Paths
-from blue_prompt_rfc.web import get_json
+from blue_prompt_rfc.web import get_text
 
 WIKI_URL = "https://danbooru.donmai.us/wiki_pages/list_of_blue_archive_characters.json"
 RAW_NAME = "danbooru_list_of_blue_archive_characters.json"
@@ -86,7 +86,9 @@ def dedupe(entries: list[CharListEntry]) -> list[CharListEntry]:
 def fetch(paths: Paths) -> None:
     """Save the wiki page JSON as the raw input of `run`."""
     out_path = paths.raw_file(RAW_NAME)
-    write_json(out_path, get_json(WIKI_URL))
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    # Keep the response as downloaded, without reformatting the JSON.
+    out_path.write_text(get_text(WIKI_URL), encoding="utf-8")
     print(f"saved {out_path}")
 
 

@@ -62,40 +62,44 @@ def test_slim() -> None:
     }
 
 
-def test_fetch_models_query_follows_cursor(fake_http: FakeHttp) -> None:
-    fake_http.route_sequence(
-        CIVITAI_MODELS,
-        [
-            {"items": [raw_model(1)], "metadata": {"nextCursor": "c1"}},
-            {"items": [raw_model(2)], "metadata": {}},
-        ],
-    )
-    models = civitai.fetch_models({"query": "blue archive"})
-    assert [m["id"] for m in models] == [1, 2]
+def page(*ids: int, cursor: str | None = None) -> dict[str, object]:
+    return {
+        "items": [raw_model(i) for i in ids],
+        "metadata": {"nextCursor": cursor} if cursor else {},
+    }
+
+
+@pytest.mark.parametrize("params", [{"query": "blue archive"}, {"sort": "Highest Rated"}])
+def test_fetch_models_follows_cursor(fake_http: FakeHttp, params: dict[str, str]) -> None:
+    fake_http.route_sequence(CIVITAI_MODELS, [page(1, cursor="c1"), page(2)])
+    assert [m["id"] for m in civitai.fetch_models(params)] == [1, 2]
     queries = fake_http.queries()
     assert "cursor" not in queries[0]
     assert queries[1]["cursor"] == ["c1"]
+    # The API ignores page numbers, so they must not be relied on.
     assert all("page" not in q for q in queries)
 
 
-def test_fetch_models_pages_until_empty_or_limit(fake_http: FakeHttp) -> None:
+def test_fetch_models_dedupes_and_limits(fake_http: FakeHttp) -> None:
     fake_http.route_sequence(
-        CIVITAI_MODELS,
-        [{"items": [raw_model(1), raw_model(2)]}, {"items": [raw_model(3)]}, {"items": []}],
+        CIVITAI_MODELS, [page(1, 2, cursor="c1"), page(2, 3, cursor="c2"), page(4, 5)]
     )
-    assert [m["id"] for m in civitai.fetch_models({"sort": "Most Downloaded"}, max_items=10)] == [
-        1,
-        2,
-        3,
-    ]
-    assert [q["page"] for q in fake_http.queries()] == [["1"], ["2"], ["3"]]
+    models = civitai.fetch_models({"sort": "Most Downloaded"}, max_items=3)
+    assert [m["id"] for m in models] == [1, 2, 3]
+    assert len(fake_http.requests) == 2
+
+
+def test_fetch_models_stops_on_empty_page(fake_http: FakeHttp) -> None:
+    fake_http.route_sequence(CIVITAI_MODELS, [page(1, cursor="c1"), page(cursor="c2")])
+    assert [m["id"] for m in civitai.fetch_models({"sort": "Newest"})] == [1]
+    assert len(fake_http.requests) == 2
 
 
 def test_fetch_models_stops_on_http_error(fake_http: FakeHttp) -> None:
     error = urllib.error.HTTPError(
         CIVITAI_MODELS, 401, "unauthorized", email.message.Message(), None
     )
-    fake_http.route_sequence(CIVITAI_MODELS, [{"items": [raw_model(1)]}, error])
+    fake_http.route_sequence(CIVITAI_MODELS, [page(1, cursor="c1"), error])
     assert [m["id"] for m in civitai.fetch_models({"sort": "Highest Rated"})] == [1]
 
 

@@ -41,16 +41,18 @@ def slim(m: dict[str, Any]) -> CivitaiModel:
 
 
 def fetch_models(params: dict[str, str], max_items: int = 200) -> list[CivitaiModel]:
-    """Fetch LoRA models. A text query paginates by cursor, otherwise by page number."""
-    items: list[dict[str, Any]] = []
-    use_query = bool(params.get("query"))
-    page = 1
+    """Fetch LoRA models, following `metadata.nextCursor`.
+
+    The models endpoint ignores the `page` parameter and always returns the first page
+    without a cursor, so cursor pagination is the only way to go further.
+    Models repeated across pages are kept once.
+    """
+    items: dict[int, dict[str, Any]] = {}
     cursor: str | None = None
+    page = 1
     while len(items) < max_items:
         q: dict[str, str | int] = {"type": "LoRA", **params, "limit": PAGE_LIMIT}
-        if not use_query:
-            q["page"] = page
-        elif cursor is not None:
+        if cursor is not None:
             q["cursor"] = cursor
         try:
             data = get_json(f"{BASE}/models", params=q, headers=_headers())
@@ -58,18 +60,16 @@ def fetch_models(params: dict[str, str], max_items: int = 200) -> list[CivitaiMo
             print(f"  HTTP {e.code}: {e.read()[:200]!r}")
             break
         batch: list[dict[str, Any]] = data.get("items", [])
-        items.extend(batch)
+        for m in batch:
+            items.setdefault(m["id"], m)
         print(f"  page {page}: {len(batch)} items (fetched {len(items)})")
-        if not batch:
+        metadata: dict[str, Any] = data.get("metadata") or {}
+        cursor = metadata.get("nextCursor")
+        if not batch or not cursor:
             break
         page += 1
-        if use_query:
-            metadata: dict[str, Any] = data.get("metadata") or {}
-            cursor = metadata.get("nextCursor")
-            if not cursor:
-                break
         time.sleep(SLEEP)
-    return [slim(m) for m in items[:max_items]]
+    return [slim(m) for m in list(items.values())[:max_items]]
 
 
 def fetch_detail(model_id: int) -> CivitaiDetail:
