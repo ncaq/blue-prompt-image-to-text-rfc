@@ -3,19 +3,12 @@
     "base": "airi",
     "character": "Kurimura Airi",
     "japanese": "栗村 アイリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "airi_(blue_archive)"
-        ],
-        "identity": [
-          "halo",
-          "green_halo"
-        ],
+        "trigger": ["airi_(blue_archive)"],
+        "identity": ["halo", "green_halo"],
         "outfit": [
           "white_shirt",
           "long_sleeves",
@@ -33,16 +26,11 @@
     "base": "akane",
     "character": "Murokasa Akane",
     "japanese": "室笠 アカネ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "bunny",
-        "trigger": [
-          "akane_(blue_archive)",
-          "akane_(bunny)_(blue_archive)"
-        ],
+        "trigger": ["akane_(blue_archive)", "akane_(bunny)_(blue_archive)"],
         "identity": [
           "glasses",
           "large_breasts",
@@ -68,45 +56,21 @@
     "base": "akari",
     "character": "Wanibuchi Akari",
     "japanese": "鰐渕 アカリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "akari_(blue_archive)"
-        ],
-        "identity": [
-          "pink_pupils",
-          "large_breasts",
-          "halo",
-          "blue_halo"
-        ],
-        "outfit": [
-          "long_sleeves",
-          "black_gloves"
-        ],
+        "trigger": ["akari_(blue_archive)"],
+        "identity": ["pink_pupils", "large_breasts", "halo", "blue_halo"],
+        "outfit": ["long_sleeves", "black_gloves"],
         "tags_kept": 6,
         "notes": []
       },
       {
         "costume": "new_year",
-        "trigger": [
-          "akari_(blue_archive)",
-          "akari_(new_year)_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "collarbone"
-        ],
-        "outfit": [
-          "black_kimono",
-          "obi",
-          "long_sleeves",
-          "wide_sleeves",
-          "black_gloves"
-        ],
+        "trigger": ["akari_(blue_archive)", "akari_(new_year)_(blue_archive)"],
+        "identity": ["large_breasts", "collarbone"],
+        "outfit": ["black_kimono", "obi", "long_sleeves", "wide_sleeves", "black_gloves"],
         "tags_kept": 7,
         "notes": []
       }
@@ -116,19 +80,12 @@
     "base": "ako",
     "character": "Amau Ako",
     "japanese": "天雨 アコ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "ako_(blue_archive)"
-        ],
-        "identity": [
-          "black_hairband",
-          "large_breasts"
-        ],
+        "trigger": ["ako_(blue_archive)"],
+        "identity": ["black_hairband", "large_breasts"],
         "outfit": [
           "white_shirt",
           "blue_jacket",
@@ -143,15 +100,8 @@
       },
       {
         "costume": "dress",
-        "trigger": [
-          "ako_(blue_archive)",
-          "ako_(dress)_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "cleavage",
-          "bare_shoulders"
-        ],
+        "trigger": ["ako_(blue_archive)", "ako_(dress)_(blue_archive)"],
+        "identity": ["large_breasts", "cleavage", "bare_shoulders"],
         "outfit": [
           "blue_dress",
           "sleeveless_dress",
@@ -168,21 +118,12 @@
     "base": "aoi",
     "character": "Oki Aoi",
     "japanese": "扇喜 アオイ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "aoi_(blue_archive)"
-        ],
-        "identity": [
-          "mole_under_eye",
-          "medium_breasts",
-          "large_breasts",
-          "pointy_ears"
-        ],
+        "trigger": ["aoi_(blue_archive)"],
+        "identity": ["mole_under_eye", "medium_breasts", "large_breasts", "pointy_ears"],
         "outfit": [
           "white_jacket",
           "cropped_jacket",
@@ -199,16 +140,11 @@
     "base": "aris",
     "character": "Tendou Arisu",
     "japanese": "天童 アリス",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "aris_(blue_archive)"
-        ],
+        "trigger": ["aris_(blue_archive)"],
         "identity": [
           "black_hair",
           "long_hair",
@@ -235,10 +171,7 @@
       },
       {
         "costume": "maid",
-        "trigger": [
-          "aris_(blue_archive)",
-          "aris_(maid)_(blue_archive)"
-        ],
+        "trigger": ["aris_(blue_archive)", "aris_(maid)_(blue_archive)"],
         "identity": [
           "black_hair",
           "long_hair",
@@ -266,16 +199,11 @@
     "base": "arona",
     "character": "Arona",
     "japanese": "アロナ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "arona_(blue_archive)"
-        ],
+        "trigger": ["arona_(blue_archive)"],
         "identity": [
           "blue_hair",
           "pink_hair",
@@ -306,16 +234,11 @@
     "base": "aru",
     "character": "Rikuhachima Aru",
     "japanese": "陸八魔 アル",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "aru_(blue_archive)"
-        ],
+        "trigger": ["aru_(blue_archive)"],
         "identity": [
           "pink_hair",
           "long_hair",
@@ -337,16 +260,11 @@
           "white_gloves"
         ],
         "tags_kept": 16,
-        "notes": [
-          "coat_on_shouldersd -> coat_on_shoulders (stray d)"
-        ]
+        "notes": ["coat_on_shouldersd -> coat_on_shoulders (stray d)"]
       },
       {
         "costume": "dress",
-        "trigger": [
-          "aru_(blue_archive)",
-          "aru_(dress)_(blue_archive)"
-        ],
+        "trigger": ["aru_(blue_archive)", "aru_(dress)_(blue_archive)"],
         "identity": [
           "pink_hair",
           "long_hair",
@@ -371,10 +289,7 @@
       },
       {
         "costume": "new_year",
-        "trigger": [
-          "aru_(blue_archive)",
-          "aru_(new_year)_(blue_archive)"
-        ],
+        "trigger": ["aru_(blue_archive)", "aru_(new_year)_(blue_archive)"],
         "identity": [
           "pink_hair",
           "long_hair",
@@ -403,36 +318,19 @@
     "base": "asuna",
     "character": "Ichinose Asuna",
     "japanese": "一之瀬 アスナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "asuna_(blue_archive)"
-        ],
-        "identity": [
-          "hair_over_one_eye",
-          "hair_ribbon",
-          "grin",
-          "large_breasts",
-          "cleavage"
-        ],
-        "outfit": [
-          "white_shirt",
-          "blue_ribbon",
-          "white_gloves"
-        ],
+        "trigger": ["asuna_(blue_archive)"],
+        "identity": ["hair_over_one_eye", "hair_ribbon", "grin", "large_breasts", "cleavage"],
+        "outfit": ["white_shirt", "blue_ribbon", "white_gloves"],
         "tags_kept": 8,
         "notes": []
       },
       {
         "costume": "bunny",
-        "trigger": [
-          "asuna_(blue_archive)",
-          "asuna_(bunny)_(blue_archive)"
-        ],
+        "trigger": ["asuna_(blue_archive)", "asuna_(bunny)_(blue_archive)"],
         "identity": [
           "hair_over_one_eye",
           "large_breasts",
@@ -458,28 +356,13 @@
     "base": "atsuko",
     "character": "Hakari Atsuko",
     "japanese": "秤 アツコ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "atsuko_(blue_archive)"
-        ],
-        "identity": [
-          "twin_braids",
-          "hair_bow",
-          "hood_up",
-          "halo"
-        ],
-        "outfit": [
-          "white_jacket",
-          "hooded_jacket",
-          "white_dress",
-          "long_sleeves",
-          "black_gloves"
-        ],
+        "trigger": ["atsuko_(blue_archive)"],
+        "identity": ["twin_braids", "hair_bow", "hood_up", "halo"],
+        "outfit": ["white_jacket", "hooded_jacket", "white_dress", "long_sleeves", "black_gloves"],
         "tags_kept": 9,
         "notes": []
       }
@@ -489,21 +372,12 @@
     "base": "ayane",
     "character": "Okusora Ayane",
     "japanese": "奥空  アヤネ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "yane_(blue_archive)"
-        ],
-        "identity": [
-          "hair_flower",
-          "glasses",
-          "red-framed_eyewear",
-          "pointy_ears"
-        ],
+        "trigger": ["yane_(blue_archive)"],
+        "identity": ["hair_flower", "glasses", "red-framed_eyewear", "pointy_ears"],
         "outfit": [
           "collared_shirt",
           "white_shirt",
@@ -520,15 +394,11 @@
     "base": "ayumu",
     "character": "Iwabitsu Ayumu",
     "japanese": "岩櫃 アユム",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "ayumu_(blue_archive)"
-        ],
+        "trigger": ["ayumu_(blue_archive)"],
         "identity": [
           "forehead_jewel",
           "large_breasts",
@@ -552,20 +422,12 @@
     "base": "azusa",
     "character": "Shirasu Azusa",
     "japanese": "白洲 アズサ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "azusa_(blue_archive)"
-        ],
-        "identity": [
-          "angel_wings",
-          "white_wings",
-          "feathered_wings"
-        ],
+        "trigger": ["azusa_(blue_archive)"],
+        "identity": ["angel_wings", "white_wings", "feathered_wings"],
         "outfit": [
           "white_jacket",
           "open_jacket",
@@ -574,16 +436,11 @@
           "long_sleeves"
         ],
         "tags_kept": 8,
-        "notes": [
-          "l_feathered_wings -> feathered_wings (leading char dropped)"
-        ]
+        "notes": ["l_feathered_wings -> feathered_wings (leading char dropped)"]
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "azusa_(blue_archive)",
-          "azusa_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["azusa_(blue_archive)", "azusa_(swimsuit)_(blue_archive)"],
         "identity": [
           "hair_flower",
           "purple_flower",
@@ -594,10 +451,7 @@
           "feathered_wings",
           "angel_wings"
         ],
-        "outfit": [
-          "frilled_bikini",
-          "bead_necklace"
-        ],
+        "outfit": ["frilled_bikini", "bead_necklace"],
         "tags_kept": 10,
         "notes": []
       }
@@ -607,15 +461,11 @@
     "base": "cherino",
     "character": "Renkawa Cherino",
     "japanese": "連河 チェリノ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "cherino_(blue_archive)"
-        ],
+        "trigger": ["cherino_(blue_archive)"],
         "identity": [
           "two_side_up",
           "hair_ribbon",
@@ -624,25 +474,14 @@
           "fake_mustache",
           "halo"
         ],
-        "outfit": [
-          "long_sleeves",
-          "white_gloves",
-          "randoseru"
-        ],
+        "outfit": ["long_sleeves", "white_gloves", "randoseru"],
         "tags_kept": 9,
         "notes": []
       },
       {
         "costume": "hot_spring",
-        "trigger": [
-          "cherino_(blue_archive)",
-          "cherino_(hot_spring)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_bow",
-          "fake_mustache",
-          "collarbone"
-        ],
+        "trigger": ["cherino_(blue_archive)", "cherino_(hot_spring)_(blue_archive)"],
+        "identity": ["hair_bow", "fake_mustache", "collarbone"],
         "outfit": [
           "white_one-piece_swimsuit",
           "school_swimsuit",
@@ -659,28 +498,13 @@
     "base": "chihiro",
     "character": "Kagami Chihiro",
     "japanese": "各務 チヒロ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "chihiro_(blue_archive)"
-        ],
-        "identity": [
-          "glasses",
-          "blue-framed_eyewear",
-          "large_breasts",
-          "halo"
-        ],
-        "outfit": [
-          "white_shirt",
-          "open_jacket",
-          "collared_shirt",
-          "long_sleeves",
-          "blue_necktie"
-        ],
+        "trigger": ["chihiro_(blue_archive)"],
+        "identity": ["glasses", "blue-framed_eyewear", "large_breasts", "halo"],
+        "outfit": ["white_shirt", "open_jacket", "collared_shirt", "long_sleeves", "blue_necktie"],
         "tags_kept": 9,
         "notes": []
       }
@@ -690,36 +514,19 @@
     "base": "chinatsu",
     "character": "Hinomiya Chinatsu",
     "japanese": "火宮 チナツ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "chinatsu_(blue_archive)"
-        ],
-        "identity": [
-          "glasses",
-          "large_breasts",
-          "cleavage",
-          "pointy_ears"
-        ],
-        "outfit": [
-          "white_shirt",
-          "collared_shirt",
-          "long_sleeves",
-          "red_pantyhose"
-        ],
+        "trigger": ["chinatsu_(blue_archive)"],
+        "identity": ["glasses", "large_breasts", "cleavage", "pointy_ears"],
+        "outfit": ["white_shirt", "collared_shirt", "long_sleeves", "red_pantyhose"],
         "tags_kept": 8,
         "notes": []
       },
       {
         "costume": "hot_spring",
-        "trigger": [
-          "chinatsu_(blue_archive)",
-          "chinatsu_(hot_spring)_(blue_archive)"
-        ],
+        "trigger": ["chinatsu_(blue_archive)", "chinatsu_(hot_spring)_(blue_archive)"],
         "identity": [
           "black_hairband",
           "glasses",
@@ -728,9 +535,7 @@
           "collarbone",
           "pointy_ears"
         ],
-        "outfit": [
-          "white_kimono"
-        ],
+        "outfit": ["white_kimono"],
         "tags_kept": 7,
         "notes": []
       }
@@ -740,21 +545,12 @@
     "base": "chise",
     "character": "Waraku Chise",
     "japanese": "和楽 チセ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "chise_(blue_archive)"
-        ],
-        "identity": [
-          "hair_flower",
-          "white_flower",
-          "small_breasts",
-          "navel"
-        ],
+        "trigger": ["chise_(blue_archive)"],
+        "identity": ["hair_flower", "white_flower", "small_breasts", "navel"],
         "outfit": [
           "striped_bikini",
           "white_sailor_collar",
@@ -767,15 +563,8 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "chise_(blue_archive)",
-          "chise_(swimsuit)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_flower",
-          "small_breasts",
-          "navel"
-        ],
+        "trigger": ["chise_(blue_archive)", "chise_(swimsuit)_(blue_archive)"],
+        "identity": ["hair_flower", "small_breasts", "navel"],
         "outfit": [
           "striped_bikini",
           "white_sailor_collar",
@@ -791,16 +580,11 @@
     "base": "eimi",
     "character": "Izumimoto Eimi",
     "japanese": "和泉元  エイミ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "eimi_(blue_archive)"
-        ],
+        "trigger": ["eimi_(blue_archive)"],
         "identity": [
           "pink_hair",
           "long_hair",
@@ -834,10 +618,7 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "eimi_(blue_archive)",
-          "eimi_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["eimi_(blue_archive)", "eimi_(swimsuit)_(blue_archive)"],
         "identity": [
           "pink_hair",
           "long_hair",
@@ -860,9 +641,7 @@
           "white_scarf"
         ],
         "tags_kept": 17,
-        "notes": [
-          "side-tie_bikini_bottomni -> side-tie_bikini_bottom (stray ni)"
-        ]
+        "notes": ["side-tie_bikini_bottomni -> side-tie_bikini_bottom (stray ni)"]
       }
     ]
   },
@@ -870,19 +649,12 @@
     "base": "erika",
     "character": "Hatami Erika",
     "japanese": "旗見 エリカ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "erika_(blue_archive)"
-        ],
-        "identity": [
-          "small_breasts",
-          "collarbone"
-        ],
+        "trigger": ["erika_(blue_archive)"],
+        "identity": ["small_breasts", "collarbone"],
         "outfit": [
           "black_shirt",
           "collared_shirt",
@@ -900,19 +672,12 @@
     "base": "fubuki",
     "character": "Nemugaki Fubuki",
     "japanese": "合歓垣 フブキ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "fubuki_(blue_archive)"
-        ],
-        "identity": [
-          "hair_bow",
-          "halo"
-        ],
+        "trigger": ["fubuki_(blue_archive)"],
+        "identity": ["hair_bow", "halo"],
         "outfit": [
           "white_jacket",
           "white_shirt",
@@ -932,46 +697,21 @@
     "base": "fuuka",
     "character": "Aikiyo Fuuka",
     "japanese": "愛清 フウカ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "new_year",
-        "trigger": [
-          "fuuka_(blue_archive)",
-          "fuuka_(new_year)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_flower",
-          "halo"
-        ],
-        "outfit": [
-          "white_apron",
-          "long_sleeves",
-          "wide_sleeves",
-          "head_scarf"
-        ],
+        "trigger": ["fuuka_(blue_archive)", "fuuka_(new_year)_(blue_archive)"],
+        "identity": ["hair_flower", "halo"],
+        "outfit": ["white_apron", "long_sleeves", "wide_sleeves", "head_scarf"],
         "tags_kept": 6,
         "notes": []
       },
       {
         "costume": "new_year",
-        "trigger": [
-          "fuuka_(blue_archive)",
-          "fuuka_(new_year)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_flower",
-          "pink_flower"
-        ],
-        "outfit": [
-          "obi",
-          "pink_kimono",
-          "white_kimono",
-          "wide_sleeves",
-          "long_sleeves"
-        ],
+        "trigger": ["fuuka_(blue_archive)", "fuuka_(new_year)_(blue_archive)"],
+        "identity": ["hair_flower", "pink_flower"],
+        "outfit": ["obi", "pink_kimono", "white_kimono", "wide_sleeves", "long_sleeves"],
         "tags_kept": 7,
         "notes": []
       }
@@ -981,18 +721,12 @@
     "base": "general_student_council_president",
     "character": "General Student Council President",
     "japanese": "連邦生徒会長",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "general_student_council_president_(blue_archive)"
-        ],
-        "identity": [
-          "hair_over_one_eye"
-        ],
+        "trigger": ["general_student_council_president_(blue_archive)"],
+        "identity": ["hair_over_one_eye"],
         "outfit": [
           "white_jacket",
           "white_dress",
@@ -1010,26 +744,13 @@
     "base": "hanae",
     "character": "Asagao Hanae",
     "japanese": "朝顔 ハナエ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hanae_(blue_archive)"
-        ],
-        "identity": [
-          "hairclip",
-          "nurse_cap",
-          "large_breasts",
-          "skin_fang"
-        ],
-        "outfit": [
-          "pink_jacket",
-          "long_sleeves",
-          "white_thighhighs"
-        ],
+        "trigger": ["hanae_(blue_archive)"],
+        "identity": ["hairclip", "nurse_cap", "large_breasts", "skin_fang"],
+        "outfit": ["pink_jacket", "long_sleeves", "white_thighhighs"],
         "tags_kept": 7,
         "notes": []
       }
@@ -1039,16 +760,11 @@
     "base": "hanako",
     "character": "Urawa Hanako",
     "japanese": "浦和 ハナコ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hanako_(blue_archive)"
-        ],
+        "trigger": ["hanako_(blue_archive)"],
         "identity": [
           "pink_hair",
           "long_hair",
@@ -1080,10 +796,7 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "hanako_(blue_archive)",
-          "hanako_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["hanako_(blue_archive)", "hanako_(swimsuit)_(blue_archive)"],
         "identity": [
           "pink_hair",
           "long_hair",
@@ -1097,13 +810,7 @@
           "cleavage",
           "collarbone"
         ],
-        "outfit": [
-          "white_shirt",
-          "collared_shirt",
-          "serafuku",
-          "long_sleeves",
-          "holding_hose"
-        ],
+        "outfit": ["white_shirt", "collared_shirt", "serafuku", "long_sleeves", "holding_hose"],
         "tags_kept": 16,
         "notes": []
       }
@@ -1113,27 +820,13 @@
     "base": "hare",
     "character": "Omagari Hare",
     "japanese": "小鈎 ハレ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "camp",
-        "trigger": [
-          "hare_(blue_archive)",
-          "hare_(camp)_(blue_archive)"
-        ],
-        "identity": [
-          "white_hat",
-          "hood_down",
-          "halo"
-        ],
-        "outfit": [
-          "green_jacket",
-          "open_jacket",
-          "long_sleeves",
-          "black_scarf"
-        ],
+        "trigger": ["hare_(blue_archive)", "hare_(camp)_(blue_archive)"],
+        "identity": ["white_hat", "hood_down", "halo"],
+        "outfit": ["green_jacket", "open_jacket", "long_sleeves", "black_scarf"],
         "tags_kept": 7,
         "notes": []
       }
@@ -1143,39 +836,20 @@
     "base": "haruka",
     "character": "Igusa Haruka",
     "japanese": "伊草 ハルカ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "haruka_(blue_archive)"
-        ],
-        "identity": [
-          "hairclip",
-          "garrison_cap",
-          "small_breasts"
-        ],
-        "outfit": [
-          "long_sleeves",
-          "juliet_sleeves",
-          "black_skirt",
-          "pleated_skirt"
-        ],
+        "trigger": ["haruka_(blue_archive)"],
+        "identity": ["hairclip", "garrison_cap", "small_breasts"],
+        "outfit": ["long_sleeves", "juliet_sleeves", "black_skirt", "pleated_skirt"],
         "tags_kept": 7,
         "notes": []
       },
       {
         "costume": "new_year",
-        "trigger": [
-          "haruka_(blue_archive)",
-          "haruka_(new_year)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_flower",
-          "purple_hairband"
-        ],
+        "trigger": ["haruka_(blue_archive)", "haruka_(new_year)_(blue_archive)"],
+        "identity": ["hair_flower", "purple_hairband"],
         "outfit": [
           "purple_kimono",
           "obi",
@@ -1189,13 +863,8 @@
       },
       {
         "costume": "suit",
-        "trigger": [
-          "haruka_(blue_archive)",
-          "haruka_(suit)_(blue_archive)"
-        ],
-        "identity": [
-          "hairclip"
-        ],
+        "trigger": ["haruka_(blue_archive)", "haruka_(suit)_(blue_archive)"],
+        "identity": ["hairclip"],
         "outfit": [
           "white_shirt",
           "black_vest",
@@ -1213,21 +882,12 @@
     "base": "haruna",
     "character": "Kurodate Haruna",
     "japanese": "黒舘 ハルナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "haruna_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "single_wing",
-          "demon_wings",
-          "black_wings"
-        ],
+        "trigger": ["haruna_(blue_archive)"],
+        "identity": ["large_breasts", "single_wing", "demon_wings", "black_wings"],
         "outfit": [
           "white_shirt",
           "collared_shirt",
@@ -1241,15 +901,8 @@
       },
       {
         "costume": "new_year",
-        "trigger": [
-          "haruna_(blue_archive)",
-          "haruna_(new_year)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_flower",
-          "blue_flower",
-          "single_wing"
-        ],
+        "trigger": ["haruna_(blue_archive)", "haruna_(new_year)_(blue_archive)"],
+        "identity": ["hair_flower", "blue_flower", "single_wing"],
         "outfit": [
           "obi",
           "fur-trimmed_kimono",
@@ -1263,10 +916,7 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "haruna_(blue_archive)",
-          "haruna_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["haruna_(blue_archive)", "haruna_(swimsuit)_(blue_archive)"],
         "identity": [
           "large_breasts",
           "medium_breasts",
@@ -1276,25 +926,14 @@
           "single_wing",
           "demon_wings"
         ],
-        "outfit": [
-          "white_one-piece_swimsuit",
-          "casual_one-piece_swimsuit"
-        ],
+        "outfit": ["white_one-piece_swimsuit", "casual_one-piece_swimsuit"],
         "tags_kept": 9,
         "notes": []
       },
       {
         "costume": "track",
-        "trigger": [
-          "haruna_(blue_archive)",
-          "haruna_(track)_(blue_archive)"
-        ],
-        "identity": [
-          "eyewear_on_head",
-          "large_breasts",
-          "single_wing",
-          "black_wings"
-        ],
+        "trigger": ["haruna_(blue_archive)", "haruna_(track)_(blue_archive)"],
+        "identity": ["eyewear_on_head", "large_breasts", "single_wing", "black_wings"],
         "outfit": [
           "gym_uniform",
           "white_shirt",
@@ -1312,15 +951,11 @@
     "base": "hasumi",
     "character": "Hanekawa Hasumi",
     "japanese": "羽川 ハスミ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hasumi_(blue_archive)"
-        ],
+        "trigger": ["hasumi_(blue_archive)"],
         "identity": [
           "mole_under_eye",
           "large_breasts",
@@ -1330,20 +965,13 @@
           "black_wings",
           "feathered_wings"
         ],
-        "outfit": [
-          "long_sleeves",
-          "black_choker",
-          "black_gloves"
-        ],
+        "outfit": ["long_sleeves", "black_choker", "black_gloves"],
         "tags_kept": 10,
         "notes": []
       },
       {
         "costume": "track",
-        "trigger": [
-          "hasumi_(blue_archive)",
-          "hasumi_(track)_(blue_archive)"
-        ],
+        "trigger": ["hasumi_(blue_archive)", "hasumi_(track)_(blue_archive)"],
         "identity": [
           "mole_under_eye",
           "huge_breasts",
@@ -1351,13 +979,7 @@
           "black_wings",
           "feathered_wings"
         ],
-        "outfit": [
-          "white_shirt",
-          "gym_uniform",
-          "track_jacket",
-          "gym_shirt",
-          "black_choker"
-        ],
+        "outfit": ["white_shirt", "gym_uniform", "track_jacket", "gym_shirt", "black_choker"],
         "tags_kept": 10,
         "notes": []
       }
@@ -1367,24 +989,13 @@
     "base": "hibiki",
     "character": "Nekozuka Hibiki",
     "japanese": "猫塚 ヒビキ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hibiki_(blue_archive)"
-        ],
-        "identity": [
-          "goggles_on_head",
-          "dog_girl"
-        ],
-        "outfit": [
-          "fishnet_pantyhose",
-          "boots",
-          "high_heels"
-        ],
+        "trigger": ["hibiki_(blue_archive)"],
+        "identity": ["goggles_on_head", "dog_girl"],
+        "outfit": ["fishnet_pantyhose", "boots", "high_heels"],
         "tags_kept": 5,
         "notes": []
       },
@@ -1403,11 +1014,7 @@
           "dog_ears",
           "dog_girl"
         ],
-        "outfit": [
-          "crop_top",
-          "white_skirt",
-          "holding_pom_poms"
-        ],
+        "outfit": ["crop_top", "white_skirt", "holding_pom_poms"],
         "tags_kept": 9,
         "notes": []
       }
@@ -1417,34 +1024,19 @@
     "base": "hifumi",
     "character": "Ajitani Hifumi",
     "japanese": "阿慈谷 ヒフミ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hifumi_(blue_archive)"
-        ],
-        "identity": [
-          "yellow_halo",
-          "halo"
-        ],
-        "outfit": [
-          "white_cardigan",
-          "long_sleeves",
-          "pleated_skirt",
-          "black_pantyhose"
-        ],
+        "trigger": ["hifumi_(blue_archive)"],
+        "identity": ["yellow_halo", "halo"],
+        "outfit": ["white_cardigan", "long_sleeves", "pleated_skirt", "black_pantyhose"],
         "tags_kept": 6,
         "notes": []
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "hifumi_(blue_archive)",
-          "hifumi_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["hifumi_(blue_archive)", "hifumi_(swimsuit)_(blue_archive)"],
         "identity": [
           "sunglasses",
           "eyewear_on_head",
@@ -1454,11 +1046,7 @@
           "collarbone",
           "bare_shoulders"
         ],
-        "outfit": [
-          "frilled_bikini",
-          "white_bikini",
-          "side-tie_bikini_bottom"
-        ],
+        "outfit": ["frilled_bikini", "white_bikini", "side-tie_bikini_bottom"],
         "tags_kept": 10,
         "notes": []
       }
@@ -1468,15 +1056,11 @@
     "base": "hikari",
     "character": "Tachibana Hikari",
     "japanese": "橘 ヒカリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hikari_(blue_archive)"
-        ],
+        "trigger": ["hikari_(blue_archive)"],
         "identity": [
           "green_hair",
           "long_hair",
@@ -1487,11 +1071,7 @@
           "demon_tail",
           "green_halo"
         ],
-        "outfit": [
-          "long_sleeves",
-          "white_pantyhose",
-          "white_gloves"
-        ],
+        "outfit": ["long_sleeves", "white_pantyhose", "white_gloves"],
         "tags_kept": 11,
         "notes": []
       }
@@ -1501,15 +1081,11 @@
     "base": "himari",
     "character": "Akeboshi Himari",
     "japanese": "明星 ヒマリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "himari_(blue_archive)"
-        ],
+        "trigger": ["himari_(blue_archive)"],
         "identity": [
           "hair_flower",
           "black_hairband",
@@ -1518,10 +1094,7 @@
           "striped_hairband",
           "halo"
         ],
-        "outfit": [
-          "long_sleeves",
-          "black_gloves"
-        ],
+        "outfit": ["long_sleeves", "black_gloves"],
         "tags_kept": 8,
         "notes": []
       }
@@ -1531,16 +1104,11 @@
     "base": "hina",
     "character": "Sorasaki Hina",
     "japanese": "空崎 ヒナ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hina_(blue_archive)"
-        ],
+        "trigger": ["hina_(blue_archive)"],
         "identity": [
           "white_hair",
           "long_hair",
@@ -1568,10 +1136,7 @@
       },
       {
         "costume": "dress",
-        "trigger": [
-          "hina_(blue_archive)",
-          "hina_(dress)_(blue_archive)"
-        ],
+        "trigger": ["hina_(blue_archive)", "hina_(dress)_(blue_archive)"],
         "identity": [
           "white_hair",
           "long_hair",
@@ -1597,10 +1162,7 @@
       },
       {
         "costume": "pajamas",
-        "trigger": [
-          "hina_(blue_archive)",
-          "hina_(pajamas)_(blue_archive)"
-        ],
+        "trigger": ["hina_(blue_archive)", "hina_(pajamas)_(blue_archive)"],
         "identity": [
           "white_hair",
           "sidelocks",
@@ -1612,12 +1174,7 @@
           "demon_wings",
           "demon_girl"
         ],
-        "outfit": [
-          "pink_pajamas",
-          "yellow_cardigan",
-          "long_sleeves",
-          "polka_dot_pajamas"
-        ],
+        "outfit": ["pink_pajamas", "yellow_cardigan", "long_sleeves", "polka_dot_pajamas"],
         "tags_kept": 13,
         "notes": []
       }
@@ -1627,20 +1184,12 @@
     "base": "hinata",
     "character": "Wakaba Hinata",
     "japanese": "若葉 ヒナタ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hinata_(blue_archive)"
-        ],
-        "identity": [
-          "hair_over_one_eye",
-          "large_breasts",
-          "nun"
-        ],
+        "trigger": ["hinata_(blue_archive)"],
+        "identity": ["hair_over_one_eye", "large_breasts", "nun"],
         "outfit": [
           "habit",
           "cleavage_cutout",
@@ -1653,10 +1202,7 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "hinata_(blue_archive)",
-          "hinata_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["hinata_(blue_archive)", "hinata_(swimsuit)_(blue_archive)"],
         "identity": [
           "hair_over_one_eye",
           "sun_hat",
@@ -1666,11 +1212,7 @@
           "collarbone",
           "bare_shoulders"
         ],
-        "outfit": [
-          "white_one-piece_swimsuit",
-          "casual_one-piece_swimsuit",
-          "black_choker"
-        ],
+        "outfit": ["white_one-piece_swimsuit", "casual_one-piece_swimsuit", "black_choker"],
         "tags_kept": 10,
         "notes": []
       }
@@ -1680,15 +1222,11 @@
     "base": "hiyori",
     "character": "Tsuchinaga Hiyori",
     "japanese": "槌永 ヒヨリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hiyori_(blue_archive)"
-        ],
+        "trigger": ["hiyori_(blue_archive)"],
         "identity": [
           "hair_over_one_eye",
           "hairclip",
@@ -1699,10 +1237,7 @@
           "navel",
           "halo"
         ],
-        "outfit": [
-          "long_sleeves",
-          "white_skirt"
-        ],
+        "outfit": ["long_sleeves", "white_skirt"],
         "tags_kept": 10,
         "notes": []
       }
@@ -1712,18 +1247,12 @@
     "base": "hoshino",
     "character": "Takanashi Hoshino",
     "japanese": "小鳥遊 ホシノ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "hoshino_(blue_archive)"
-        ],
-        "identity": [
-          "heterochromia"
-        ],
+        "trigger": ["hoshino_(blue_archive)"],
+        "identity": ["heterochromia"],
         "outfit": [
           "white_shirt",
           "collared_shirt",
@@ -1738,23 +1267,9 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "hoshino_(blue_archive)",
-          "hoshino_(swimsuit)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_bobbles",
-          "heterochromia",
-          "eyewear_on_head",
-          "sunglasses",
-          "navel"
-        ],
-        "outfit": [
-          "white_bikini",
-          "frilled_bikini",
-          "blue_jacket",
-          "open_jacket"
-        ],
+        "trigger": ["hoshino_(blue_archive)", "hoshino_(swimsuit)_(blue_archive)"],
+        "identity": ["hair_bobbles", "heterochromia", "eyewear_on_head", "sunglasses", "navel"],
+        "outfit": ["white_bikini", "frilled_bikini", "blue_jacket", "open_jacket"],
         "tags_kept": 9,
         "notes": []
       }
@@ -1764,16 +1279,11 @@
     "base": "ibuki",
     "character": "Tanga Ibuki",
     "japanese": "丹花 イブキ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "ibuki_(blue_archive)"
-        ],
+        "trigger": ["ibuki_(blue_archive)"],
         "identity": [
           "blonde_hair",
           "long_hair",
@@ -1807,22 +1317,12 @@
     "base": "ichika",
     "character": "Nakamasa Ichika",
     "japanese": "仲正 イチカ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "ichika_(blue_archive)"
-        ],
-        "identity": [
-          "hairclip",
-          "thighs",
-          "navel",
-          "low_wings",
-          "red_halo"
-        ],
+        "trigger": ["ichika_(blue_archive)"],
+        "identity": ["hairclip", "thighs", "navel", "low_wings", "red_halo"],
         "outfit": [
           "black_serafuku",
           "black_shirt",
@@ -1842,21 +1342,12 @@
     "base": "iori",
     "character": "Shiromi Iori",
     "japanese": "銀鏡 イオリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "iori_(blue_archive)"
-        ],
-        "identity": [
-          "hair_over_one_eye",
-          "hair_ribbon",
-          "small_breasts",
-          "pointy_ears"
-        ],
+        "trigger": ["iori_(blue_archive)"],
+        "identity": ["hair_over_one_eye", "hair_ribbon", "small_breasts", "pointy_ears"],
         "outfit": [
           "white_shirt",
           "collared_shirt",
@@ -1870,17 +1361,8 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "iori_(blue_archive)",
-          "iori_(swimsuit)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_over_one_eye",
-          "sunglasses",
-          "eyewear_on_head",
-          "navel",
-          "pointy_ears"
-        ],
+        "trigger": ["iori_(blue_archive)", "iori_(swimsuit)_(blue_archive)"],
+        "identity": ["hair_over_one_eye", "sunglasses", "eyewear_on_head", "navel", "pointy_ears"],
         "outfit": [
           "black_bikini",
           "multi-strapped_bikini_bottom",
@@ -1898,20 +1380,12 @@
     "base": "iroha",
     "character": "Natsume Iroha",
     "japanese": "棗 イロハ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "iroha_(blue_archive)"
-        ],
-        "identity": [
-          "peaked_cap",
-          "black_hat",
-          "blue_halo"
-        ],
+        "trigger": ["iroha_(blue_archive)"],
+        "identity": ["peaked_cap", "black_hat", "blue_halo"],
         "outfit": [
           "black_shirt",
           "collared_shirt",
@@ -1930,15 +1404,11 @@
     "base": "izumi",
     "character": "Shishidō Izumi",
     "japanese": "獅子堂 イズミ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "izumi_(blue_archive)"
-        ],
+        "trigger": ["izumi_(blue_archive)"],
         "identity": [
           "grey_hair",
           "light_brown_hair",
@@ -1951,32 +1421,15 @@
           "horns",
           "halo"
         ],
-        "outfit": [
-          "holding_food"
-        ],
+        "outfit": ["holding_food"],
         "tags_kept": 11,
         "notes": []
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "izumi_(blue_archive)",
-          "izumi_(swimsuit)_(blue_archive)"
-        ],
-        "identity": [
-          "hairclip",
-          "straw_hat",
-          "large_breasts",
-          "cleavage",
-          "navel",
-          "stomach"
-        ],
-        "outfit": [
-          "red_bikini",
-          "string_bikini",
-          "side-tie_bikini_bottom",
-          "wrist_scrunchie"
-        ],
+        "trigger": ["izumi_(blue_archive)", "izumi_(swimsuit)_(blue_archive)"],
+        "identity": ["hairclip", "straw_hat", "large_breasts", "cleavage", "navel", "stomach"],
+        "outfit": ["red_bikini", "string_bikini", "side-tie_bikini_bottom", "wrist_scrunchie"],
         "tags_kept": 10,
         "notes": []
       }
@@ -1986,16 +1439,11 @@
     "base": "izuna",
     "character": "Kuda Izuna",
     "japanese": "久田 イズナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "swimsuit",
-        "trigger": [
-          "izuna_(blue_archive)",
-          "izuna_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["izuna_(blue_archive)", "izuna_(swimsuit)_(blue_archive)"],
         "identity": [
           "visor_cap",
           "medium_breasts",
@@ -2004,12 +1452,7 @@
           "animal_ear_fluff",
           "fox_girl"
         ],
-        "outfit": [
-          "striped_bikini",
-          "striped_clothes",
-          "denim_shorts",
-          "red_scarf"
-        ],
+        "outfit": ["striped_bikini", "striped_clothes", "denim_shorts", "red_scarf"],
         "tags_kept": 10,
         "notes": []
       }
@@ -2019,26 +1462,13 @@
     "base": "junko",
     "character": "Akashi Junko",
     "japanese": "赤司 ジュンコ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "junko_(blue_archive)"
-        ],
-        "identity": [
-          "sidelocks",
-          "hair_ribbon",
-          "demon_wings",
-          "low_wings",
-          "halo"
-        ],
-        "outfit": [
-          "short_sleeves",
-          "red_necktie"
-        ],
+        "trigger": ["junko_(blue_archive)"],
+        "identity": ["sidelocks", "hair_ribbon", "demon_wings", "low_wings", "halo"],
+        "outfit": ["short_sleeves", "red_necktie"],
         "tags_kept": 7,
         "notes": []
       }
@@ -2048,26 +1478,13 @@
     "base": "juri",
     "character": "Ushimaki Juri",
     "japanese": "牛牧 ジュリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "juri_(blue_archive)"
-        ],
-        "identity": [
-          "mole_under_eye",
-          "large_breasts",
-          "halo",
-          "demon_girl"
-        ],
-        "outfit": [
-          "white_apron",
-          "long_sleeves",
-          "head_scarf"
-        ],
+        "trigger": ["juri_(blue_archive)"],
+        "identity": ["mole_under_eye", "large_breasts", "halo", "demon_girl"],
+        "outfit": ["white_apron", "long_sleeves", "head_scarf"],
         "tags_kept": 7,
         "notes": []
       }
@@ -2077,27 +1494,13 @@
     "base": "kaede",
     "character": "Isami Kaede",
     "japanese": "勇美 カエデ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kaede_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "oppai_loli",
-          "halo",
-          "skin_fang"
-        ],
-        "outfit": [
-          "red_sailor_collar",
-          "detached_sleeves",
-          "wide_sleeves",
-          "white_thighhighs"
-        ],
+        "trigger": ["kaede_(blue_archive)"],
+        "identity": ["large_breasts", "oppai_loli", "halo", "skin_fang"],
+        "outfit": ["red_sailor_collar", "detached_sleeves", "wide_sleeves", "white_thighhighs"],
         "tags_kept": 8,
         "notes": []
       }
@@ -2107,15 +1510,11 @@
     "base": "kaho",
     "character": "Kuwakami Kaho",
     "japanese": "桑上 カホ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kaho_(blue_archive)"
-        ],
+        "trigger": ["kaho_(blue_archive)"],
         "identity": [
           "hair_over_one_eye",
           "mole_under_mouth",
@@ -2125,12 +1524,7 @@
           "bare_shoulders",
           "halo"
         ],
-        "outfit": [
-          "sideless_kimono",
-          "white_kimono",
-          "detached_sleeves",
-          "wide_sleeves"
-        ],
+        "outfit": ["sideless_kimono", "white_kimono", "detached_sleeves", "wide_sleeves"],
         "tags_kept": 11,
         "notes": []
       }
@@ -2140,15 +1534,11 @@
     "base": "kanna",
     "character": "Ogata Kanna",
     "japanese": "尾刃 カンナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kanna_(blue_archive)"
-        ],
+        "trigger": ["kanna_(blue_archive)"],
         "identity": [
           "hair_over_one_eye",
           "large_breasts",
@@ -2173,19 +1563,12 @@
     "base": "karin",
     "character": "Kakudate Karin",
     "japanese": "角楯 カリン",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "karin_(blue_archive)"
-        ],
-        "identity": [
-          "maid_headdress",
-          "large_breasts"
-        ],
+        "trigger": ["karin_(blue_archive)"],
+        "identity": ["maid_headdress", "large_breasts"],
         "outfit": [
           "maid_apron",
           "white_apron",
@@ -2205,19 +1588,12 @@
     "base": "kasumi",
     "character": "Kinugawa Kasumi",
     "japanese": "鬼怒川 カスミ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kasumi_(blue_archive)"
-        ],
-        "identity": [
-          "hair_intakes",
-          "red_halo"
-        ],
+        "trigger": ["kasumi_(blue_archive)"],
+        "identity": ["hair_intakes", "red_halo"],
         "outfit": [
           "lab_coat",
           "white_coat",
@@ -2235,18 +1611,12 @@
     "base": "kaya",
     "character": "Shiranui Kaya",
     "japanese": "不知火 カヤ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kaya_(blue_archive)"
-        ],
-        "identity": [
-          "sidelocks"
-        ],
+        "trigger": ["kaya_(blue_archive)"],
+        "identity": ["sidelocks"],
         "outfit": [
           "white_shirt",
           "collared_shirt",
@@ -2265,21 +1635,12 @@
     "base": "kayoko",
     "character": "Onikata Kayoko",
     "japanese": "鬼方 カヨコ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kayoko_(blue_archive)"
-        ],
-        "identity": [
-          "hood_down",
-          "small_breasts",
-          "single_wing",
-          "demon_wings"
-        ],
+        "trigger": ["kayoko_(blue_archive)"],
+        "identity": ["hood_down", "small_breasts", "single_wing", "demon_wings"],
         "outfit": [
           "black_hoodie",
           "long_sleeves",
@@ -2293,35 +1654,16 @@
       },
       {
         "costume": "dress",
-        "trigger": [
-          "kayoko_(blue_archive)",
-          "kayoko_(dress)_(blue_archive)"
-        ],
-        "identity": [
-          "small_breasts",
-          "collarbone",
-          "single_wing"
-        ],
-        "outfit": [
-          "black_dress",
-          "grey_jacket",
-          "long_sleeves",
-          "black_choker",
-          "ear_piercing"
-        ],
+        "trigger": ["kayoko_(blue_archive)", "kayoko_(dress)_(blue_archive)"],
+        "identity": ["small_breasts", "collarbone", "single_wing"],
+        "outfit": ["black_dress", "grey_jacket", "long_sleeves", "black_choker", "ear_piercing"],
         "tags_kept": 8,
         "notes": []
       },
       {
         "costume": "new_year",
-        "trigger": [
-          "kayoko_(blue_archive)",
-          "kayoko_(new_year)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_flower",
-          "hairclip"
-        ],
+        "trigger": ["kayoko_(blue_archive)", "kayoko_(new_year)_(blue_archive)"],
+        "identity": ["hair_flower", "hairclip"],
         "outfit": [
           "black_kimono",
           "obi",
@@ -2339,16 +1681,11 @@
     "base": "kazusa",
     "character": "Kyoyama Kazusa",
     "japanese": "杏山 カズサ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kazusa_(blue_archive)"
-        ],
+        "trigger": ["kazusa_(blue_archive)"],
         "identity": [
           "black_hair",
           "pink_hair",
@@ -2382,19 +1719,12 @@
     "base": "kikyou",
     "character": "Kiryuu Kikyou",
     "japanese": "桐生 キキョウ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kikyou_(blue_archive)"
-        ],
-        "identity": [
-          "two_tails",
-          "blue_halo"
-        ],
+        "trigger": ["kikyou_(blue_archive)"],
+        "identity": ["two_tails", "blue_halo"],
         "outfit": [
           "serafuku",
           "black_sailor_collar",
@@ -2413,20 +1743,12 @@
     "base": "kirara",
     "character": "Yozakura Kirara",
     "japanese": "夜桜 キララ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kirara_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "cleavage",
-          "fang"
-        ],
+        "trigger": ["kirara_(blue_archive)"],
+        "identity": ["large_breasts", "cleavage", "fang"],
         "outfit": [
           "white_shirt",
           "black_skirt",
@@ -2444,15 +1766,11 @@
     "base": "kirino",
     "character": "Nakatsukasa Kirino",
     "japanese": "中務 キリノ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kirino_(blue_archive)"
-        ],
+        "trigger": ["kirino_(blue_archive)"],
         "identity": [
           "twin_braids",
           "hairclip",
@@ -2461,12 +1779,7 @@
           "blue_halo",
           "policewoman"
         ],
-        "outfit": [
-          "white_jacket",
-          "grey_dress",
-          "white_gloves",
-          "handcuffs"
-        ],
+        "outfit": ["white_jacket", "grey_dress", "white_gloves", "handcuffs"],
         "tags_kept": 10,
         "notes": []
       }
@@ -2476,19 +1789,12 @@
     "base": "kisaki",
     "character": "Ryuuge Kisaki",
     "japanese": "竜華 キサキ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kisaki_(blue_archive)"
-        ],
-        "identity": [
-          "small_breasts",
-          "bare_shoulders"
-        ],
+        "trigger": ["kisaki_(blue_archive)"],
+        "identity": ["small_breasts", "bare_shoulders"],
         "outfit": [
           "black_dress",
           "china_dress",
@@ -2507,15 +1813,11 @@
     "base": "koharu",
     "character": "Shimoe Koharu",
     "japanese": "下江 コハル",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "koharu_(blue_archive)"
-        ],
+        "trigger": ["koharu_(blue_archive)"],
         "identity": [
           "beret",
           "black_hat",
@@ -2524,21 +1826,13 @@
           "feathered_wings",
           "low_wings"
         ],
-        "outfit": [
-          "black_shirt",
-          "white_sailor_collar",
-          "long_sleeves",
-          "pleated_skirt"
-        ],
+        "outfit": ["black_shirt", "white_sailor_collar", "long_sleeves", "pleated_skirt"],
         "tags_kept": 10,
         "notes": []
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "koharu_(blue_archive)",
-          "koharu_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["koharu_(blue_archive)", "koharu_(swimsuit)_(blue_archive)"],
         "identity": [
           "hair_bow",
           "small_breasts",
@@ -2548,12 +1842,7 @@
           "low_wings",
           "feathered_wings"
         ],
-        "outfit": [
-          "black_bikini",
-          "print_bikini",
-          "floral_print",
-          "black_bow"
-        ],
+        "outfit": ["black_bikini", "print_bikini", "floral_print", "black_bow"],
         "tags_kept": 11,
         "notes": []
       }
@@ -2563,20 +1852,12 @@
     "base": "kokona",
     "character": "Sunohara Kokona",
     "japanese": "春原 ココナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "kokona_(blue_archive)"
-        ],
-        "identity": [
-          "small_breasts",
-          "blue_halo",
-          "halo"
-        ],
+        "trigger": ["kokona_(blue_archive)"],
+        "identity": ["small_breasts", "blue_halo", "halo"],
         "outfit": [
           "black_dress",
           "black_jacket",
@@ -2594,29 +1875,13 @@
     "base": "kotama",
     "character": "Otose Kotama",
     "japanese": "音瀬  コタマ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "camp",
-        "trigger": [
-          "kotama_(blue_archive)",
-          "kotama_(camp)_(blue_archive)"
-        ],
-        "identity": [
-          "hairclip",
-          "glasses",
-          "black-framed_eyewear",
-          "halo",
-          "purple_halo"
-        ],
-        "outfit": [
-          "open_jacket",
-          "yellow_jacket",
-          "long_sleeves",
-          "black_pantyhose"
-        ],
+        "trigger": ["kotama_(blue_archive)", "kotama_(camp)_(blue_archive)"],
+        "identity": ["hairclip", "glasses", "black-framed_eyewear", "halo", "purple_halo"],
+        "outfit": ["open_jacket", "yellow_jacket", "long_sleeves", "black_pantyhose"],
         "tags_kept": 9,
         "notes": []
       }
@@ -2626,9 +1891,7 @@
     "base": "kotori",
     "character": "Toyomi Kotori",
     "japanese": "豊見 コトリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "cheer_squad",
@@ -2637,18 +1900,8 @@
           "kotori_(cheer_squad)_(blue_archive)",
           "millennium_cheerleader_outfit_(blue_archive)"
         ],
-        "identity": [
-          "large_breasts",
-          "cleavage",
-          "navel",
-          "yellow_halo"
-        ],
-        "outfit": [
-          "white_skirt",
-          "pleated_skirt",
-          "white_gloves",
-          "holding_pom_poms"
-        ],
+        "identity": ["large_breasts", "cleavage", "navel", "yellow_halo"],
+        "outfit": ["white_skirt", "pleated_skirt", "white_gloves", "holding_pom_poms"],
         "tags_kept": 8,
         "notes": []
       }
@@ -2658,20 +1911,12 @@
     "base": "koyuki",
     "character": "Kurosaki Koyuki",
     "japanese": "黒崎 コユキ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "koyuki_(blue_archive)"
-        ],
-        "identity": [
-          "blush_stickers",
-          "halo",
-          "skin_fang"
-        ],
+        "trigger": ["koyuki_(blue_archive)"],
+        "identity": ["blush_stickers", "halo", "skin_fang"],
         "outfit": [
           "white_jacket",
           "white_shirt",
@@ -2689,27 +1934,13 @@
     "base": "maki",
     "character": "Konuri Maki",
     "japanese": "小塗 マキ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "camp",
-        "trigger": [
-          "maki_(blue_archive)",
-          "maki_(camp)_(blue_archive)"
-        ],
-        "identity": [
-          "twin_braids",
-          "beanie",
-          "red_halo"
-        ],
-        "outfit": [
-          "white_shirt",
-          "collared_shirt",
-          "open_jacket",
-          "long_sleeves"
-        ],
+        "trigger": ["maki_(blue_archive)", "maki_(camp)_(blue_archive)"],
+        "identity": ["twin_braids", "beanie", "red_halo"],
+        "outfit": ["white_shirt", "collared_shirt", "open_jacket", "long_sleeves"],
         "tags_kept": 7,
         "notes": []
       }
@@ -2719,16 +1950,11 @@
     "base": "makoto",
     "character": "Hanuma Makoto",
     "japanese": "羽沼 マコト",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "dress",
-        "trigger": [
-          "makoto_(blue_archive)",
-          "makoto_(dress)_(blue_archive)"
-        ],
+        "trigger": ["makoto_(blue_archive)", "makoto_(dress)_(blue_archive)"],
         "identity": [
           "hair_over_one_eye",
           "peaked_cap",
@@ -2737,11 +1963,7 @@
           "halo",
           "red_halo"
         ],
-        "outfit": [
-          "black_dress",
-          "elbow_gloves",
-          "black_gloves"
-        ],
+        "outfit": ["black_dress", "elbow_gloves", "black_gloves"],
         "tags_kept": 9,
         "notes": []
       }
@@ -2751,16 +1973,11 @@
     "base": "mari",
     "character": "Iochi Mari",
     "japanese": "伊落 マリー",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "mari_(blue_archive)"
-        ],
+        "trigger": ["mari_(blue_archive)"],
         "identity": [
           "orange_hair",
           "long_hair",
@@ -2785,16 +2002,11 @@
           "shorts"
         ],
         "tags_kept": 19,
-        "notes": [
-          "hab -> habit (truncated)"
-        ]
+        "notes": ["hab -> habit (truncated)"]
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "mari_(blue_archive)",
-          "mari_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["mari_(blue_archive)", "mari_(swimsuit)_(blue_archive)"],
         "identity": [
           "orange_hair",
           "long_hair",
@@ -2820,10 +2032,7 @@
       },
       {
         "costume": "track",
-        "trigger": [
-          "mari_(blue_archive)",
-          "mari_(track)_(blue_archive)"
-        ],
+        "trigger": ["mari_(blue_archive)", "mari_(track)_(blue_archive)"],
         "identity": [
           "orange_hair",
           "long_hair",
@@ -2837,12 +2046,7 @@
           "cat_girl",
           "nun"
         ],
-        "outfit": [
-          "track_jacket",
-          "gym_uniform",
-          "white_shirt",
-          "long_sleeves"
-        ],
+        "outfit": ["track_jacket", "gym_uniform", "white_shirt", "long_sleeves"],
         "tags_kept": 15,
         "notes": []
       }
@@ -2852,21 +2056,12 @@
     "base": "marina",
     "character": "Ikekura Marina",
     "japanese": "池倉 マリナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "marina_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "cleavage",
-          "navel",
-          "halo"
-        ],
+        "trigger": ["marina_(blue_archive)"],
+        "identity": ["large_breasts", "cleavage", "navel", "halo"],
         "outfit": [
           "military_uniform",
           "white_jacket",
@@ -2883,44 +2078,20 @@
     "base": "mashiro",
     "character": "Shizuyama Mashiro",
     "japanese": "静山 マシロ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "mashiro_(blue_archive)"
-        ],
-        "identity": [
-          "black_wings",
-          "feathered_wings",
-          "low_wings",
-          "red_halo",
-          "winged_halo"
-        ],
-        "outfit": [
-          "black_serafuku",
-          "long_sleeves",
-          "black_skirt",
-          "black_choker"
-        ],
+        "trigger": ["mashiro_(blue_archive)"],
+        "identity": ["black_wings", "feathered_wings", "low_wings", "red_halo", "winged_halo"],
+        "outfit": ["black_serafuku", "long_sleeves", "black_skirt", "black_choker"],
         "tags_kept": 9,
         "notes": []
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "mashiro_(blue_archive)",
-          "mashiro_(swimsuit)_(blue_archive)"
-        ],
-        "identity": [
-          "white_hairband",
-          "navel",
-          "collarbone",
-          "bare_shoulders",
-          "black_wings"
-        ],
+        "trigger": ["mashiro_(blue_archive)", "mashiro_(swimsuit)_(blue_archive)"],
+        "identity": ["white_hairband", "navel", "collarbone", "bare_shoulders", "black_wings"],
         "outfit": [
           "black_bikini",
           "frilled_bikini",
@@ -2938,15 +2109,11 @@
     "base": "megu",
     "character": "Shimokura Megu",
     "japanese": "下倉 メグ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "megu_(blue_archive)"
-        ],
+        "trigger": ["megu_(blue_archive)"],
         "identity": [
           "goggles_on_head",
           "large_breasts",
@@ -2955,11 +2122,7 @@
           "bare_shoulders",
           "halo"
         ],
-        "outfit": [
-          "white_shirt",
-          "pleated_skirt",
-          "black_skirt"
-        ],
+        "outfit": ["white_shirt", "pleated_skirt", "black_skirt"],
         "tags_kept": 9,
         "notes": []
       }
@@ -2969,21 +2132,12 @@
     "base": "meru",
     "character": "Himeki Meru",
     "japanese": "姫木 メル",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "meru_(blue_archive)"
-        ],
-        "identity": [
-          "hairclip",
-          "glasses",
-          "black-framed_eyewear",
-          "halo"
-        ],
+        "trigger": ["meru_(blue_archive)"],
+        "identity": ["hairclip", "glasses", "black-framed_eyewear", "halo"],
         "outfit": [
           "fur-trimmed_coat",
           "white_coat",
@@ -3001,20 +2155,12 @@
     "base": "michiru",
     "character": "Chidori Michiru",
     "japanese": "千鳥 ミチル",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "michiru_(blue_archive)"
-        ],
-        "identity": [
-          "halo",
-          "ninja",
-          "raccoon_girl"
-        ],
+        "trigger": ["michiru_(blue_archive)"],
+        "identity": ["halo", "ninja", "raccoon_girl"],
         "outfit": [
           "white_shirt",
           "pleated_skirt",
@@ -3032,16 +2178,11 @@
     "base": "midori",
     "character": "Saiba Midori",
     "japanese": "才羽 ミドリ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "midori_(blue_archive)"
-        ],
+        "trigger": ["midori_(blue_archive)"],
         "identity": [
           "blonde_hair",
           "hair_bow",
@@ -3072,22 +2213,12 @@
     "base": "mika",
     "character": "Misono Mika",
     "japanese": "聖園 ミカ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "mika_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "white_wings",
-          "feathered_wings",
-          "low_wings",
-          "halo"
-        ],
+        "trigger": ["mika_(blue_archive)"],
+        "identity": ["large_breasts", "white_wings", "feathered_wings", "low_wings", "halo"],
         "outfit": [
           "white_dress",
           "double-breasted",
@@ -3107,16 +2238,11 @@
     "base": "mimori",
     "character": "Mizuha Mimori",
     "japanese": "水羽 ミモリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "swimsuit",
-        "trigger": [
-          "mimori_(blue_archive)",
-          "mimori_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["mimori_(blue_archive)", "mimori_(swimsuit)_(blue_archive)"],
         "identity": [
           "sidelocks",
           "large_breasts",
@@ -3126,9 +2252,7 @@
           "bare_shoulders",
           "stomach"
         ],
-        "outfit": [
-          "white_bikini"
-        ],
+        "outfit": ["white_bikini"],
         "tags_kept": 8,
         "notes": []
       }
@@ -3138,22 +2262,12 @@
     "base": "mina",
     "character": "Konoe Mina",
     "japanese": "近衛 ミナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "mina_(blue_archive)"
-        ],
-        "identity": [
-          "hair_over_one_eye",
-          "eyewear_on_head",
-          "sunglasses",
-          "large_breasts",
-          "halo"
-        ],
+        "trigger": ["mina_(blue_archive)"],
+        "identity": ["hair_over_one_eye", "eyewear_on_head", "sunglasses", "large_breasts", "halo"],
         "outfit": [
           "white_shirt",
           "collared_shirt",
@@ -3172,15 +2286,11 @@
     "base": "mine",
     "character": "Aomori Mine",
     "japanese": "蒼森 ミネ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "mine_(blue_archive)"
-        ],
+        "trigger": ["mine_(blue_archive)"],
         "identity": [
           "twin_braids",
           "hair_ribbon",
@@ -3190,13 +2300,7 @@
           "feathered_wings",
           "halo"
         ],
-        "outfit": [
-          "white_dress",
-          "juliet_sleeves",
-          "pink_bowtie",
-          "pink_ribbon",
-          "white_gloves"
-        ],
+        "outfit": ["white_dress", "juliet_sleeves", "pink_bowtie", "pink_ribbon", "white_gloves"],
         "tags_kept": 12,
         "notes": []
       }
@@ -3206,20 +2310,12 @@
     "base": "minori",
     "character": "Yasumori Minori",
     "japanese": "安守 ミノリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "minori_(blue_archive)"
-        ],
-        "identity": [
-          "hard_hat",
-          "helmet",
-          "halo"
-        ],
+        "trigger": ["minori_(blue_archive)"],
+        "identity": ["hard_hat", "helmet", "halo"],
         "outfit": [
           "open_jacket",
           "long_sleeves",
@@ -3237,29 +2333,13 @@
     "base": "misaki",
     "character": "Imashino Misaki",
     "japanese": "戒野 ミサキ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "misaki_(blue_archive)"
-        ],
-        "identity": [
-          "hood_down",
-          "mask_pull",
-          "black_mask",
-          "bandaged_neck",
-          "halo"
-        ],
-        "outfit": [
-          "black_hoodie",
-          "white_jacket",
-          "long_sleeves",
-          "black_pants",
-          "ear_piercing"
-        ],
+        "trigger": ["misaki_(blue_archive)"],
+        "identity": ["hood_down", "mask_pull", "black_mask", "bandaged_neck", "halo"],
+        "outfit": ["black_hoodie", "white_jacket", "long_sleeves", "black_pants", "ear_piercing"],
         "tags_kept": 10,
         "notes": []
       }
@@ -3269,16 +2349,11 @@
     "base": "miyako",
     "character": "Tsukiyuki Miyako",
     "japanese": "月雪 ミヤコ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "miyako_(blue_archive)"
-        ],
+        "trigger": ["miyako_(blue_archive)"],
         "identity": [
           "grey_hair",
           "white_hair",
@@ -3308,10 +2383,7 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "miyako_(blue_archive)",
-          "miyako_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["miyako_(blue_archive)", "miyako_(swimsuit)_(blue_archive)"],
         "identity": [
           "grey_hair",
           "white_hair",
@@ -3336,9 +2408,7 @@
           "frills"
         ],
         "tags_kept": 19,
-        "notes": [
-          "bare_ar -> bare_arms (truncated)"
-        ]
+        "notes": ["bare_ar -> bare_arms (truncated)"]
       }
     ]
   },
@@ -3346,16 +2416,11 @@
     "base": "miyu",
     "character": "Kasumizawa Miyu",
     "japanese": "霞沢 ミユ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "miyu_(blue_archive)"
-        ],
+        "trigger": ["miyu_(blue_archive)"],
         "identity": [
           "black_hair",
           "long_hair",
@@ -3384,10 +2449,7 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "miyu_(blue_archive)",
-          "miyu_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["miyu_(blue_archive)", "miyu_(swimsuit)_(blue_archive)"],
         "identity": [
           "black_hair",
           "long_hair",
@@ -3402,12 +2464,7 @@
           "animal_ears",
           "fake_animal_ears"
         ],
-        "outfit": [
-          "white_bikini",
-          "print_bikini",
-          "serafuku",
-          "leaf_print"
-        ],
+        "outfit": ["white_bikini", "print_bikini", "serafuku", "leaf_print"],
         "tags_kept": 16,
         "notes": []
       }
@@ -3417,29 +2474,13 @@
     "base": "moe",
     "character": "Kazekura Moe",
     "japanese": "風倉 モエ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "swimsuit",
-        "trigger": [
-          "moe_(blue_archive)",
-          "moe_(swimsuit)_(blue_archive)"
-        ],
-        "identity": [
-          "glasses",
-          "large_breasts",
-          "navel",
-          "stomach",
-          "halo"
-        ],
-        "outfit": [
-          "black_bikini",
-          "blue_hoodie",
-          "long_sleeves",
-          "side-tie_bikini_bottom"
-        ],
+        "trigger": ["moe_(blue_archive)", "moe_(swimsuit)_(blue_archive)"],
+        "identity": ["glasses", "large_breasts", "navel", "stomach", "halo"],
+        "outfit": ["black_bikini", "blue_hoodie", "long_sleeves", "side-tie_bikini_bottom"],
         "tags_kept": 9,
         "notes": []
       }
@@ -3449,21 +2490,12 @@
     "base": "momiji",
     "character": "Akīzumi Momiji",
     "japanese": "秋泉 モミジ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "momiji_(blue_archive)"
-        ],
-        "identity": [
-          "hood_up",
-          "animal_hood",
-          "halo",
-          "blue_halo"
-        ],
+        "trigger": ["momiji_(blue_archive)"],
+        "identity": ["hood_up", "animal_hood", "halo", "blue_halo"],
         "outfit": [
           "white_coat",
           "hooded_coat",
@@ -3482,16 +2514,11 @@
     "base": "momoi",
     "character": "Saiba Momoi",
     "japanese": "才羽 モモイ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "momoi_(blue_archive)"
-        ],
+        "trigger": ["momoi_(blue_archive)"],
         "identity": [
           "blonde_hair",
           "hair_bow",
@@ -3519,10 +2546,7 @@
       },
       {
         "costume": "maid",
-        "trigger": [
-          "momoi_(blue_archive)",
-          "momoi_(maid)_(blue_archive)"
-        ],
+        "trigger": ["momoi_(blue_archive)", "momoi_(maid)_(blue_archive)"],
         "identity": [
           "blonde_hair",
           "headphones",
@@ -3550,20 +2574,12 @@
     "base": "momoka",
     "character": "Yuragi Momoka",
     "japanese": "由良木 モモカ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "momoka_(blue_archive)"
-        ],
-        "identity": [
-          "small_breasts",
-          "bare_shoulders",
-          "pointy_ears"
-        ],
+        "trigger": ["momoka_(blue_archive)"],
+        "identity": ["small_breasts", "bare_shoulders", "pointy_ears"],
         "outfit": [
           "white_dress",
           "sleeveless_dress",
@@ -3582,16 +2598,11 @@
     "base": "mutsuki",
     "character": "Asagi Mutsuki",
     "japanese": "浅黄 ムツキ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "mutsuki_(blue_archive)"
-        ],
+        "trigger": ["mutsuki_(blue_archive)"],
         "identity": [
           "grey_hair",
           "white_hair",
@@ -3620,10 +2631,7 @@
       },
       {
         "costume": "dress",
-        "trigger": [
-          "mutsuki_(blue_archive)",
-          "mutsuki_(dress)_(blue_archive)"
-        ],
+        "trigger": ["mutsuki_(blue_archive)", "mutsuki_(dress)_(blue_archive)"],
         "identity": [
           "grey_hair",
           "white_hair",
@@ -3647,10 +2655,7 @@
       },
       {
         "costume": "new_year",
-        "trigger": [
-          "mutsuki_(blue_archive)",
-          "mutsuki_(new_year)_(blue_archive)"
-        ],
+        "trigger": ["mutsuki_(blue_archive)", "mutsuki_(new_year)_(blue_archive)"],
         "identity": [
           "grey_hair",
           "white_hair",
@@ -3662,13 +2667,7 @@
           "grin",
           "pointy_ears"
         ],
-        "outfit": [
-          "white_kimono",
-          "obi",
-          "wide_sleeves",
-          "long_sleeves",
-          "floral_print"
-        ],
+        "outfit": ["white_kimono", "obi", "wide_sleeves", "long_sleeves", "floral_print"],
         "tags_kept": 14,
         "notes": []
       }
@@ -3678,15 +2677,11 @@
     "base": "nagisa",
     "character": "Kirifuji Nagisa",
     "japanese": "桐藤 ナギサ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "nagisa_(blue_archive)"
-        ],
+        "trigger": ["nagisa_(blue_archive)"],
         "identity": [
           "hair_flower",
           "white_flower",
@@ -3695,11 +2690,7 @@
           "angel_wings",
           "halo"
         ],
-        "outfit": [
-          "white_dress",
-          "long_sleeves",
-          "black_pantyhose"
-        ],
+        "outfit": ["white_dress", "long_sleeves", "black_pantyhose"],
         "tags_kept": 9,
         "notes": []
       }
@@ -3709,19 +2700,12 @@
     "base": "natsu",
     "character": "Yutori Natsu",
     "japanese": "柚鳥 ナツ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "natsu_(blue_archive)"
-        ],
-        "identity": [
-          "pink_halo",
-          "halo"
-        ],
+        "trigger": ["natsu_(blue_archive)"],
+        "identity": ["pink_halo", "halo"],
         "outfit": [
           "white_cardigan",
           "serafuku",
@@ -3741,34 +2725,19 @@
     "base": "neru",
     "character": "Mikamo Neru",
     "japanese": "美甘 ネル",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "neru_(blue_archive)"
-        ],
-        "identity": [
-          "maid_headdress",
-          "small_breasts"
-        ],
-        "outfit": [
-          "sukajan",
-          "open_jacket",
-          "white_shirt",
-          "long_sleeves"
-        ],
+        "trigger": ["neru_(blue_archive)"],
+        "identity": ["maid_headdress", "small_breasts"],
+        "outfit": ["sukajan", "open_jacket", "white_shirt", "long_sleeves"],
         "tags_kept": 6,
         "notes": []
       },
       {
         "costume": "bunny",
-        "trigger": [
-          "neru_(blue_archive)",
-          "neru_(bunny)_(blue_archive)"
-        ],
+        "trigger": ["neru_(blue_archive)", "neru_(bunny)_(blue_archive)"],
         "identity": [
           "mole_under_eye",
           "small_breasts",
@@ -3776,13 +2745,7 @@
           "fake_animal_ears",
           "playboy_bunny"
         ],
-        "outfit": [
-          "red_leotard",
-          "strapless_leotard",
-          "sukajan",
-          "detached_collar",
-          "red_bowtie"
-        ],
+        "outfit": ["red_leotard", "strapless_leotard", "sukajan", "detached_collar", "red_bowtie"],
         "tags_kept": 10,
         "notes": []
       }
@@ -3792,19 +2755,12 @@
     "base": "niko",
     "character": "Yoshino Niko",
     "japanese": "ニコ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "niko_(blue_archive)"
-        ],
-        "identity": [
-          "fox_ears",
-          "animal_ear_fluff"
-        ],
+        "trigger": ["niko_(blue_archive)"],
+        "identity": ["fox_ears", "animal_ear_fluff"],
         "outfit": [
           "serafuku",
           "red_neckerchief",
@@ -3823,16 +2779,11 @@
     "base": "noa",
     "character": "Ushio Noa",
     "japanese": "生塩 ノア",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "noa_(blue_archive)"
-        ],
+        "trigger": ["noa_(blue_archive)"],
         "identity": [
           "white_hair",
           "grey_hair",
@@ -3864,42 +2815,21 @@
     "base": "nodoka",
     "character": "Amami Nodoka",
     "japanese": "天見 ノドカ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "nodoka_(blue_archive)"
-        ],
-        "identity": [
-          "braid",
-          "medium_breasts",
-          "collarbone",
-          "halo"
-        ],
-        "outfit": [
-          "long_sleeves",
-          "pleated_skirt"
-        ],
+        "trigger": ["nodoka_(blue_archive)"],
+        "identity": ["braid", "medium_breasts", "collarbone", "halo"],
+        "outfit": ["long_sleeves", "pleated_skirt"],
         "tags_kept": 6,
         "notes": []
       },
       {
         "costume": "hot_spring",
-        "trigger": [
-          "nodoka_(blue_archive)",
-          "nodoka_(hot_spring)_(blue_archive)"
-        ],
-        "identity": [
-          "collarbone"
-        ],
-        "outfit": [
-          "obi",
-          "yukata",
-          "long_sleeves"
-        ],
+        "trigger": ["nodoka_(blue_archive)", "nodoka_(hot_spring)_(blue_archive)"],
+        "identity": ["collarbone"],
+        "outfit": ["obi", "yukata", "long_sleeves"],
         "tags_kept": 4,
         "notes": []
       }
@@ -3909,48 +2839,21 @@
     "base": "nonomi",
     "character": "Izayoi Nonomi",
     "japanese": "十六夜 ノノミ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "nonomi_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "cleavage",
-          "collarbone"
-        ],
-        "outfit": [
-          "white_shirt",
-          "collared_shirt",
-          "long_sleeves",
-          "black_skirt",
-          "pleated_skirt"
-        ],
+        "trigger": ["nonomi_(blue_archive)"],
+        "identity": ["large_breasts", "cleavage", "collarbone"],
+        "outfit": ["white_shirt", "collared_shirt", "long_sleeves", "black_skirt", "pleated_skirt"],
         "tags_kept": 8,
         "notes": []
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "nonomi_(blue_archive)",
-          "nonomi_(swimsuit)_(blue_archive)"
-        ],
-        "identity": [
-          "sun_hat",
-          "white_hat",
-          "large_breasts",
-          "cleavage",
-          "navel",
-          "collarbone"
-        ],
-        "outfit": [
-          "yellow_bikini",
-          "side-tie_bikini_bottom"
-        ],
+        "trigger": ["nonomi_(blue_archive)", "nonomi_(swimsuit)_(blue_archive)"],
+        "identity": ["sun_hat", "white_hat", "large_breasts", "cleavage", "navel", "collarbone"],
+        "outfit": ["yellow_bikini", "side-tie_bikini_bottom"],
         "tags_kept": 8,
         "notes": []
       }
@@ -3960,15 +2863,11 @@
     "base": "nozomi",
     "character": "Tachibana Nozomi",
     "japanese": "橘 ノゾミ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "nozomi_(blue_archive)"
-        ],
+        "trigger": ["nozomi_(blue_archive)"],
         "identity": [
           "green_hair",
           "long_hair",
@@ -3979,11 +2878,7 @@
           "pointy_ears",
           "demon_tail"
         ],
-        "outfit": [
-          "long_sleeves",
-          "white_pantyhose",
-          "white_gloves"
-        ],
+        "outfit": ["long_sleeves", "white_pantyhose", "white_gloves"],
         "tags_kept": 11,
         "notes": []
       }
@@ -3993,30 +2888,13 @@
     "base": "pina",
     "character": "Asahina Pina",
     "japanese": "朝比奈 フィーナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "guide",
-        "trigger": [
-          "pina_(blue_archive)",
-          "pina_(guide)_(blue_archive)"
-        ],
-        "identity": [
-          "black_hat",
-          "large_breasts",
-          "cleavage",
-          "collarbone",
-          "halo"
-        ],
-        "outfit": [
-          "tour_guide",
-          "white_shirt",
-          "long_sleeves",
-          "black_skirt",
-          "white_gloves"
-        ],
+        "trigger": ["pina_(blue_archive)", "pina_(guide)_(blue_archive)"],
+        "identity": ["black_hat", "large_breasts", "cleavage", "collarbone", "halo"],
+        "outfit": ["tour_guide", "white_shirt", "long_sleeves", "black_skirt", "white_gloves"],
         "tags_kept": 10,
         "notes": []
       }
@@ -4026,16 +2904,11 @@
     "base": "plana",
     "character": "Plana",
     "japanese": "プラナ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "plana_(blue_archive)"
-        ],
+        "trigger": ["plana_(blue_archive)"],
         "identity": [
           "white_hair",
           "pink_hair",
@@ -4068,18 +2941,12 @@
     "base": "reisa",
     "character": "Uzawa Reisa",
     "japanese": "宇沢 レイサ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "reisa_(blue_archive)"
-        ],
-        "identity": [
-          "pink_halo"
-        ],
+        "trigger": ["reisa_(blue_archive)"],
+        "identity": ["pink_halo"],
         "outfit": [
           "grey_serafuku",
           "open_jacket",
@@ -4099,29 +2966,13 @@
     "base": "rin",
     "character": "Nanagami Rin",
     "japanese": "七神 リン",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "rin_(blue_archive)"
-        ],
-        "identity": [
-          "glasses",
-          "large_breasts",
-          "cleavage",
-          "bare_shoulders",
-          "pointy_ears"
-        ],
-        "outfit": [
-          "white_dress",
-          "black_pantyhose",
-          "blue_necktie",
-          "white_gloves",
-          "earrings"
-        ],
+        "trigger": ["rin_(blue_archive)"],
+        "identity": ["glasses", "large_breasts", "cleavage", "bare_shoulders", "pointy_ears"],
+        "outfit": ["white_dress", "black_pantyhose", "blue_necktie", "white_gloves", "earrings"],
         "tags_kept": 10,
         "notes": []
       }
@@ -4131,27 +2982,13 @@
     "base": "rio",
     "character": "Tsukatsuki Rio",
     "japanese": "調月 リオ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "rio_(blue_archive)"
-        ],
-        "identity": [
-          "hairclip",
-          "hairpin",
-          "large_breasts",
-          "cleavage",
-          "navel"
-        ],
-        "outfit": [
-          "white_sweater",
-          "long_sleeves",
-          "black_pantyhose"
-        ],
+        "trigger": ["rio_(blue_archive)"],
+        "identity": ["hairclip", "hairpin", "large_breasts", "cleavage", "navel"],
+        "outfit": ["white_sweater", "long_sleeves", "black_pantyhose"],
         "tags_kept": 8,
         "notes": []
       }
@@ -4161,21 +2998,12 @@
     "base": "rumi",
     "character": "Akeshiro Rumi",
     "japanese": "朱城 ルミ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "rumi_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "sweat",
-          "halo",
-          "red_halo"
-        ],
+        "trigger": ["rumi_(blue_archive)"],
+        "identity": ["large_breasts", "sweat", "halo", "red_halo"],
         "outfit": [
           "chinese_clothes",
           "red_shirt",
@@ -4192,20 +3020,12 @@
     "base": "saki",
     "character": "Sorai Saki",
     "japanese": "空井 サキ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "saki_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "navel",
-          "rabbit_ears"
-        ],
+        "trigger": ["saki_(blue_archive)"],
+        "identity": ["large_breasts", "navel", "rabbit_ears"],
         "outfit": [
           "blue_serafuku",
           "blue_sailor_collar",
@@ -4218,17 +3038,8 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "saki_(blue_archive)",
-          "saki_(swimsuit)_(blue_archive)"
-        ],
-        "identity": [
-          "bucket_hat",
-          "black_hat",
-          "large_breasts",
-          "navel",
-          "stomach"
-        ],
+        "trigger": ["saki_(blue_archive)", "saki_(swimsuit)_(blue_archive)"],
+        "identity": ["bucket_hat", "black_hat", "large_breasts", "navel", "stomach"],
         "outfit": [
           "rash_guard",
           "blue_bikini",
@@ -4245,21 +3056,12 @@
     "base": "sakurako",
     "character": "Utazumi Sakurako",
     "japanese": "歌住 サクラコ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "justina_follower_(blue_archive)",
-          "sakurako_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "halo",
-          "nun"
-        ],
+        "trigger": ["justina_follower_(blue_archive)", "sakurako_(blue_archive)"],
+        "identity": ["large_breasts", "halo", "nun"],
         "outfit": [
           "habit",
           "black_leotard",
@@ -4277,16 +3079,11 @@
     "base": "saori",
     "character": "Jōmae Saori",
     "japanese": "錠前 サオリ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "saori_(blue_archive)"
-        ],
+        "trigger": ["saori_(blue_archive)"],
         "identity": [
           "blue_hair",
           "black_hair",
@@ -4318,10 +3115,7 @@
       },
       {
         "costume": "dress",
-        "trigger": [
-          "saori_(blue_archive)",
-          "saori_(dress)_(blue_archive)"
-        ],
+        "trigger": ["saori_(blue_archive)", "saori_(dress)_(blue_archive)"],
         "identity": [
           "blue_hair",
           "black_hair",
@@ -4352,27 +3146,13 @@
     "base": "satsuki",
     "character": "Kyōgoku Satsuki",
     "japanese": "京極 サツキ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "satsuki_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "cleavage",
-          "mole_on_breast"
-        ],
-        "outfit": [
-          "red_bra",
-          "long_sleeves",
-          "red_thighhighs",
-          "red_necktie",
-          "black_gloves"
-        ],
+        "trigger": ["satsuki_(blue_archive)"],
+        "identity": ["large_breasts", "cleavage", "mole_on_breast"],
+        "outfit": ["red_bra", "long_sleeves", "red_thighhighs", "red_necktie", "black_gloves"],
         "tags_kept": 8,
         "notes": []
       }
@@ -4382,9 +3162,7 @@
     "base": "saya",
     "character": "Yakushi Saya",
     "japanese": "薬子 サヤ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "casual",
@@ -4393,18 +3171,8 @@
           "saya_(blue_archive)",
           "saya_(casual)_(blue_archive)"
         ],
-        "identity": [
-          "medium_breasts",
-          "small_breasts",
-          "ear_tag",
-          "halo",
-          "mouse_girl"
-        ],
-        "outfit": [
-          "blue_dress",
-          "china_dress",
-          "detached_sleeves"
-        ],
+        "identity": ["medium_breasts", "small_breasts", "ear_tag", "halo", "mouse_girl"],
+        "outfit": ["blue_dress", "china_dress", "detached_sleeves"],
         "tags_kept": 8,
         "notes": []
       }
@@ -4414,16 +3182,11 @@
     "base": "seia",
     "character": "Yurizono Seia",
     "japanese": "百合園 セイア",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "seia_(blue_archive)"
-        ],
+        "trigger": ["seia_(blue_archive)"],
         "identity": [
           "blonde_hair",
           "long_hair",
@@ -4456,21 +3219,12 @@
     "base": "sena",
     "character": "Himuro Sena",
     "japanese": "氷室 セナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "sena_(blue_archive)"
-        ],
-        "identity": [
-          "nurse_cap",
-          "white_hat",
-          "large_breasts",
-          "halo"
-        ],
+        "trigger": ["sena_(blue_archive)"],
+        "identity": ["nurse_cap", "white_hat", "large_breasts", "halo"],
         "outfit": [
           "blue_dress",
           "white_apron",
@@ -4488,57 +3242,27 @@
     "base": "serika",
     "character": "Kuromi Serika",
     "japanese": "黒見 セリカ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "serika_(blue_archive)"
-        ],
-        "identity": [
-          "hair_ribbon",
-          "cat_ears",
-          "animal_ear_fluff",
-          "extra_ears"
-        ],
-        "outfit": [
-          "white_shirt",
-          "collared_shirt",
-          "long_sleeves",
-          "pleated_skirt"
-        ],
+        "trigger": ["serika_(blue_archive)"],
+        "identity": ["hair_ribbon", "cat_ears", "animal_ear_fluff", "extra_ears"],
+        "outfit": ["white_shirt", "collared_shirt", "long_sleeves", "pleated_skirt"],
         "tags_kept": 8,
         "notes": []
       },
       {
         "costume": "new_year",
-        "trigger": [
-          "serika_(blue_archive)",
-          "serika_(new_year)_(blue_archive)"
-        ],
-        "identity": [
-          "cat_ears",
-          "animal_ear_fluff",
-          "miko"
-        ],
-        "outfit": [
-          "white_kimono",
-          "wide_sleeves",
-          "long_sleeves",
-          "red_hakama",
-          "hakama_skirt"
-        ],
+        "trigger": ["serika_(blue_archive)", "serika_(new_year)_(blue_archive)"],
+        "identity": ["cat_ears", "animal_ear_fluff", "miko"],
+        "outfit": ["white_kimono", "wide_sleeves", "long_sleeves", "red_hakama", "hakama_skirt"],
         "tags_kept": 8,
         "notes": []
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "serika_(blue_archive)",
-          "serika_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["serika_(blue_archive)", "serika_(swimsuit)_(blue_archive)"],
         "identity": [
           "hair_ribbon",
           "navel",
@@ -4549,11 +3273,7 @@
           "animal_ear_fluff",
           "extra_ears"
         ],
-        "outfit": [
-          "black_bikini",
-          "frilled_bikini",
-          "off-shoulder_bikini"
-        ],
+        "outfit": ["black_bikini", "frilled_bikini", "off-shoulder_bikini"],
         "tags_kept": 11,
         "notes": []
       }
@@ -4563,19 +3283,12 @@
     "base": "serina",
     "character": "Sumi Serina",
     "japanese": "鷲見 セリナ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "natsu_(blue_archive)"
-        ],
-        "identity": [
-          "pink_halo",
-          "halo"
-        ],
+        "trigger": ["natsu_(blue_archive)"],
+        "identity": ["pink_halo", "halo"],
         "outfit": [
           "white_cardigan",
           "serafuku",
@@ -4595,15 +3308,11 @@
     "base": "shigure",
     "character": "Mayoi Shigure",
     "japanese": "間宵 シグレ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "shigure_(blue_archive)"
-        ],
+        "trigger": ["shigure_(blue_archive)"],
         "identity": [
           "medium_breasts",
           "large_breasts",
@@ -4612,10 +3321,7 @@
           "blue_halo",
           "weasel_girl"
         ],
-        "outfit": [
-          "bath_yukata",
-          "grey_kimono"
-        ],
+        "outfit": ["bath_yukata", "grey_kimono"],
         "tags_kept": 8,
         "notes": []
       }
@@ -4625,28 +3331,13 @@
     "base": "shimiko",
     "character": "Endō Shimiko",
     "japanese": "円堂 シミコ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "shimiko_(blue_archive)"
-        ],
-        "identity": [
-          "hair_bow",
-          "hairclip",
-          "glasses",
-          "halo"
-        ],
-        "outfit": [
-          "white_shirt",
-          "long_sleeves",
-          "white_skirt",
-          "holding_book",
-          "book"
-        ],
+        "trigger": ["shimiko_(blue_archive)"],
+        "identity": ["hair_bow", "hairclip", "glasses", "halo"],
+        "outfit": ["white_shirt", "long_sleeves", "white_skirt", "holding_book", "book"],
         "tags_kept": 9,
         "notes": []
       }
@@ -4656,56 +3347,27 @@
     "base": "shiroko",
     "character": "Sunaōkami Shiroko",
     "japanese": "砂狼 シロコ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "shiroko_(blue_archive)"
-        ],
-        "identity": [
-          "medium_breasts",
-          "animal_ear_fluff",
-          "wolf_ears",
-          "extra_ears"
-        ],
-        "outfit": [
-          "white_shirt",
-          "long_sleeves"
-        ],
+        "trigger": ["shiroko_(blue_archive)"],
+        "identity": ["medium_breasts", "animal_ear_fluff", "wolf_ears", "extra_ears"],
+        "outfit": ["white_shirt", "long_sleeves"],
         "tags_kept": 6,
         "notes": []
       },
       {
         "costume": "cycling",
-        "trigger": [
-          "shiroko_(blue_archive)",
-          "shiroko_(cycling)_(blue_archive)"
-        ],
-        "identity": [
-          "medium_breasts",
-          "sweat",
-          "wolf_ears",
-          "animal_ear_fluff",
-          "extra_ears"
-        ],
-        "outfit": [
-          "cycling_uniform",
-          "short_sleeves",
-          "bike_shorts",
-          "green_gloves"
-        ],
+        "trigger": ["shiroko_(blue_archive)", "shiroko_(cycling)_(blue_archive)"],
+        "identity": ["medium_breasts", "sweat", "wolf_ears", "animal_ear_fluff", "extra_ears"],
+        "outfit": ["cycling_uniform", "short_sleeves", "bike_shorts", "green_gloves"],
         "tags_kept": 9,
         "notes": []
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "shiroko_(blue_archive)",
-          "shiroko_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["shiroko_(blue_archive)", "shiroko_(swimsuit)_(blue_archive)"],
         "identity": [
           "medium_breasts",
           "covered_navel",
@@ -4714,11 +3376,7 @@
           "animal_ear_fluff",
           "extra_ears"
         ],
-        "outfit": [
-          "competition_swimsuit",
-          "black_one-piece_swimsuit",
-          "multicolored_swimsuit"
-        ],
+        "outfit": ["competition_swimsuit", "black_one-piece_swimsuit", "multicolored_swimsuit"],
         "tags_kept": 9,
         "notes": []
       }
@@ -4728,16 +3386,11 @@
     "base": "shizuko",
     "character": "Kawawa Shizuko",
     "japanese": "河和 シズコ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "swimsuit",
-        "trigger": [
-          "shizuko_(blue_archive)",
-          "shizuko_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["shizuko_(blue_archive)", "shizuko_(swimsuit)_(blue_archive)"],
         "identity": [
           "kanzashi",
           "hair_flower",
@@ -4747,10 +3400,7 @@
           "collarbone",
           "fake_animal_ears"
         ],
-        "outfit": [
-          "frilled_bikini",
-          "pink_bikini"
-        ],
+        "outfit": ["frilled_bikini", "pink_bikini"],
         "tags_kept": 9,
         "notes": []
       }
@@ -4760,50 +3410,21 @@
     "base": "shun",
     "character": "Sunohara Shun",
     "japanese": "春原 シュン",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "shun_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "cleavage",
-          "blue_halo"
-        ],
-        "outfit": [
-          "center_opening",
-          "valentine",
-          "china_dress",
-          "black_dress",
-          "bridal_gauntlets"
-        ],
+        "trigger": ["shun_(blue_archive)"],
+        "identity": ["large_breasts", "cleavage", "blue_halo"],
+        "outfit": ["center_opening", "valentine", "china_dress", "black_dress", "bridal_gauntlets"],
         "tags_kept": 8,
-        "notes": [
-          "s_large_breasts -> large_breasts (leading char dropped)"
-        ]
+        "notes": ["s_large_breasts -> large_breasts (leading char dropped)"]
       },
       {
         "costume": "small",
-        "trigger": [
-          "shun_(blue_archive)",
-          "shun_(small)_(blue_archive)"
-        ],
-        "identity": [
-          "tiger_ears",
-          "animal_ear_fluff",
-          "animal_ears",
-          "tiger_girl"
-        ],
-        "outfit": [
-          "black_dress",
-          "china_dress",
-          "short_sleeves",
-          "white_thighhighs"
-        ],
+        "trigger": ["shun_(blue_archive)", "shun_(small)_(blue_archive)"],
+        "identity": ["tiger_ears", "animal_ear_fluff", "animal_ears", "tiger_girl"],
+        "outfit": ["black_dress", "china_dress", "short_sleeves", "white_thighhighs"],
         "tags_kept": 8,
         "notes": []
       }
@@ -4813,20 +3434,12 @@
     "base": "sora",
     "character": "Sora",
     "japanese": "ソラ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "angel's_24_uniform_(blue_archive)",
-          "sora_(blue_archive)"
-        ],
-        "identity": [
-          "hair_ribbon",
-          "white_wings"
-        ],
+        "trigger": ["angel's_24_uniform_(blue_archive)", "sora_(blue_archive)"],
+        "identity": ["hair_ribbon", "white_wings"],
         "outfit": [
           "white_shirt",
           "blue_apron",
@@ -4844,15 +3457,11 @@
     "base": "sumire",
     "character": "Otohana Sumire",
     "japanese": "乙花 スミレ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "sumire_(blue_archive)"
-        ],
+        "trigger": ["sumire_(blue_archive)"],
         "identity": [
           "sidelocks",
           "hair_flower",
@@ -4864,12 +3473,7 @@
           "stomach",
           "halo"
         ],
-        "outfit": [
-          "white_sports_bra",
-          "black_pants",
-          "yoga_pants",
-          "green_choker"
-        ],
+        "outfit": ["white_sports_bra", "black_pants", "yoga_pants", "green_choker"],
         "tags_kept": 13,
         "notes": []
       }
@@ -4879,20 +3483,12 @@
     "base": "suzumi",
     "character": "Morizuki Suzumi",
     "japanese": "守月 スズミ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "suzumi_(blue_archive)"
-        ],
-        "identity": [
-          "head_wings",
-          "single_head_wing",
-          "halo"
-        ],
+        "trigger": ["suzumi_(blue_archive)"],
+        "identity": ["head_wings", "single_head_wing", "halo"],
         "outfit": [
           "school_uniform",
           "grey_jacket",
@@ -4911,39 +3507,20 @@
     "base": "toki",
     "character": "Asuma Toki",
     "japanese": "飛鳥馬 トキ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "toki_(blue_archive)"
-        ],
-        "identity": [
-          "maid_headdress",
-          "medium_breasts",
-          "large_breasts"
-        ],
-        "outfit": [
-          "long_sleeves",
-          "white_thighhighs"
-        ],
+        "trigger": ["toki_(blue_archive)"],
+        "identity": ["maid_headdress", "medium_breasts", "large_breasts"],
+        "outfit": ["long_sleeves", "white_thighhighs"],
         "tags_kept": 5,
         "notes": []
       },
       {
         "costume": "bunny",
-        "trigger": [
-          "toki_(blue_archive)",
-          "toki_(bunny)_(blue_archive)"
-        ],
-        "identity": [
-          "medium_breasts",
-          "rabbit_ears",
-          "fake_animal_ears",
-          "playboy_bunny"
-        ],
+        "trigger": ["toki_(blue_archive)", "toki_(bunny)_(blue_archive)"],
+        "identity": ["medium_breasts", "rabbit_ears", "fake_animal_ears", "playboy_bunny"],
         "outfit": [
           "blue_leotard",
           "strapless_leotard",
@@ -4960,27 +3537,13 @@
     "base": "tomoe",
     "character": "Sashiro Tomoe",
     "japanese": "佐城 トモエ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "tomoe_(blue_archive)"
-        ],
-        "identity": [
-          "twin_braids",
-          "large_breasts",
-          "thighs"
-        ],
-        "outfit": [
-          "black_shirt",
-          "collared_shirt",
-          "long_sleeves",
-          "miniskirt",
-          "pencil_skirt"
-        ],
+        "trigger": ["tomoe_(blue_archive)"],
+        "identity": ["twin_braids", "large_breasts", "thighs"],
+        "outfit": ["black_shirt", "collared_shirt", "long_sleeves", "miniskirt", "pencil_skirt"],
         "tags_kept": 8,
         "notes": []
       }
@@ -4990,16 +3553,11 @@
     "base": "tsubaki",
     "character": "Kasuga Tsubaki",
     "japanese": "春日 ツバキ",
-    "sources": [
-      "anima",
-      "lora200"
-    ],
+    "sources": ["anima", "lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "tsubaki_(blue_archive)"
-        ],
+        "trigger": ["tsubaki_(blue_archive)"],
         "identity": [
           "black_hair",
           "short_hair",
@@ -5039,10 +3597,7 @@
       },
       {
         "costume": "guide",
-        "trigger": [
-          "tsubaki_(blue_archive)",
-          "tsubaki_(guide)_(blue_archive)"
-        ],
+        "trigger": ["tsubaki_(blue_archive)", "tsubaki_(guide)_(blue_archive)"],
         "identity": [
           "black_hair",
           "short_hair",
@@ -5068,9 +3623,7 @@
           "white_gloves"
         ],
         "tags_kept": 20,
-        "notes": [
-          "absurdresrown_pantyhose -> absurdres + brown_pantyhose (run-on)"
-        ]
+        "notes": ["absurdresrown_pantyhose -> absurdres + brown_pantyhose (run-on)"]
       }
     ]
   },
@@ -5078,15 +3631,11 @@
     "base": "tsukuyo",
     "character": "Oono Tsukuyo",
     "japanese": "大野 ツクヨ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "tsukuyo_(blue_archive)"
-        ],
+        "trigger": ["tsukuyo_(blue_archive)"],
         "identity": [
           "hair_over_one_eye",
           "large_breasts",
@@ -5096,12 +3645,7 @@
           "halo",
           "rabbit_girl"
         ],
-        "outfit": [
-          "serafuku",
-          "purple_cardigan",
-          "long_sleeves",
-          "purple_scarf"
-        ],
+        "outfit": ["serafuku", "purple_cardigan", "long_sleeves", "purple_scarf"],
         "tags_kept": 11,
         "notes": []
       }
@@ -5111,36 +3655,19 @@
     "base": "tsurugi",
     "character": "Kenzaki Tsurugi",
     "japanese": "剣先 ツルギ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "tsurugi_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "cleavage",
-          "collarbone",
-          "black_wings",
-          "low_wings"
-        ],
-        "outfit": [
-          "black_serafuku",
-          "long_sleeves",
-          "black_skirt"
-        ],
+        "trigger": ["tsurugi_(blue_archive)"],
+        "identity": ["large_breasts", "cleavage", "collarbone", "black_wings", "low_wings"],
+        "outfit": ["black_serafuku", "long_sleeves", "black_skirt"],
         "tags_kept": 8,
         "notes": []
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "tsurugi_(blue_archive)",
-          "tsurugi_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["tsurugi_(blue_archive)", "tsurugi_(swimsuit)_(blue_archive)"],
         "identity": [
           "hair_flower",
           "large_breasts",
@@ -5150,10 +3677,7 @@
           "bare_shoulders",
           "black_wings"
         ],
-        "outfit": [
-          "black_bikini",
-          "criss-cross_halter"
-        ],
+        "outfit": ["black_bikini", "criss-cross_halter"],
         "tags_kept": 9,
         "notes": []
       }
@@ -5163,19 +3687,12 @@
     "base": "ui",
     "character": "Kozeki Ui",
     "japanese": "古関 ウイ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "ui_(blue_archive)"
-        ],
-        "identity": [
-          "blue_hairband",
-          "purple_hairband"
-        ],
+        "trigger": ["ui_(blue_archive)"],
+        "identity": ["blue_hairband", "purple_hairband"],
         "outfit": [
           "brown_cardigan",
           "grey_cardigan",
@@ -5190,22 +3707,9 @@
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "ui_(blue_archive)",
-          "ui_(swimsuit)_(blue_archive)"
-        ],
-        "identity": [
-          "purple_hairband",
-          "small_breasts",
-          "navel",
-          "collarbone"
-        ],
-        "outfit": [
-          "black_bikini",
-          "grey_cardigan",
-          "long_sleeves",
-          "necklace"
-        ],
+        "trigger": ["ui_(blue_archive)", "ui_(swimsuit)_(blue_archive)"],
+        "identity": ["purple_hairband", "small_breasts", "navel", "collarbone"],
+        "outfit": ["black_bikini", "grey_cardigan", "long_sleeves", "necklace"],
         "tags_kept": 8,
         "notes": []
       }
@@ -5215,15 +3719,11 @@
     "base": "wakamo",
     "character": "Kosaka Wakamo",
     "japanese": "狐坂 ワカモ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "wakamo_(blue_archive)"
-        ],
+        "trigger": ["wakamo_(blue_archive)"],
         "identity": [
           "hair_flower",
           "fox_mask",
@@ -5233,18 +3733,13 @@
           "animal_ear_fluff",
           "fox_girl"
         ],
-        "outfit": [
-          "long_sleeves"
-        ],
+        "outfit": ["long_sleeves"],
         "tags_kept": 8,
         "notes": []
       },
       {
         "costume": "swimsuit",
-        "trigger": [
-          "wakamo_(blue_archive)",
-          "wakamo_(swimsuit)_(blue_archive)"
-        ],
+        "trigger": ["wakamo_(blue_archive)", "wakamo_(swimsuit)_(blue_archive)"],
         "identity": [
           "hair_flower",
           "large_breasts",
@@ -5255,10 +3750,7 @@
           "animal_ear_fluff",
           "fox_girl"
         ],
-        "outfit": [
-          "white_bikini",
-          "thigh_strap"
-        ],
+        "outfit": ["white_bikini", "thigh_strap"],
         "tags_kept": 10,
         "notes": []
       }
@@ -5268,19 +3760,12 @@
     "base": "yoshimi",
     "character": "Ibaraki Yoshimi",
     "japanese": "伊原木 ヨシミ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "yoshimi_(blue_archive)"
-        ],
-        "identity": [
-          "hair_ribbon",
-          "halo"
-        ],
+        "trigger": ["yoshimi_(blue_archive)"],
+        "identity": ["hair_ribbon", "halo"],
         "outfit": [
           "red_jacket",
           "track_jacket",
@@ -5299,28 +3784,13 @@
     "base": "yukari",
     "character": "Kadenokouji Yukari",
     "japanese": "勘解由小路 ユカリ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "yukari_(blue_archive)"
-        ],
-        "identity": [
-          "hair_flower",
-          "pink_flower",
-          "purple_halo",
-          "skin_fang"
-        ],
-        "outfit": [
-          "haori",
-          "serafuku",
-          "red_neckerchief",
-          "white_sailor_collar",
-          "pleated_skirt"
-        ],
+        "trigger": ["yukari_(blue_archive)"],
+        "identity": ["hair_flower", "pink_flower", "purple_halo", "skin_fang"],
+        "outfit": ["haori", "serafuku", "red_neckerchief", "white_sailor_collar", "pleated_skirt"],
         "tags_kept": 9,
         "notes": []
       }
@@ -5330,20 +3800,12 @@
     "base": "yume",
     "character": "Kuchinashi Yume",
     "japanese": "梔子 ユメ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "yume_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "huge_breasts",
-          "cleavage"
-        ],
+        "trigger": ["yume_(blue_archive)"],
+        "identity": ["large_breasts", "huge_breasts", "cleavage"],
         "outfit": [
           "white_shirt",
           "abydos_high_school_swimsuit",
@@ -5361,19 +3823,12 @@
     "base": "yuuka",
     "character": "Hayase Yuuka",
     "japanese": "早瀬 ユウカ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "yuuka_(blue_archive)"
-        ],
-        "identity": [
-          "large_breasts",
-          "medium_breasts"
-        ],
+        "trigger": ["yuuka_(blue_archive)"],
+        "identity": ["large_breasts", "medium_breasts"],
         "outfit": [
           "white_shirt",
           "collared_shirt",
@@ -5388,13 +3843,8 @@
       },
       {
         "costume": "track",
-        "trigger": [
-          "yuuka_(blue_archive)",
-          "yuuka_(track)_(blue_archive)"
-        ],
-        "identity": [
-          "medium_breasts"
-        ],
+        "trigger": ["yuuka_(blue_archive)", "yuuka_(track)_(blue_archive)"],
+        "identity": ["medium_breasts"],
         "outfit": [
           "black_shirt",
           "blue_buruma",
@@ -5414,39 +3864,20 @@
     "base": "yuzu",
     "character": "Hanaoka Yuzu",
     "japanese": "花岡 ユズ",
-    "sources": [
-      "lora200"
-    ],
+    "sources": ["lora200"],
     "costumes": [
       {
         "costume": "normal",
-        "trigger": [
-          "yuzu_(blue_archive)"
-        ],
-        "identity": [
-          "hair_bow",
-          "parted_lips"
-        ],
-        "outfit": [
-          "hooded_jacket",
-          "white_jacket",
-          "long_sleeves",
-          "white_bow"
-        ],
+        "trigger": ["yuzu_(blue_archive)"],
+        "identity": ["hair_bow", "parted_lips"],
+        "outfit": ["hooded_jacket", "white_jacket", "long_sleeves", "white_bow"],
         "tags_kept": 6,
         "notes": []
       },
       {
         "costume": "maid",
-        "trigger": [
-          "yuzu_(blue_archive)",
-          "yuzu_(maid)_(blue_archive)"
-        ],
-        "identity": [
-          "hair_bow",
-          "hair_ribbon",
-          "maid_headdress"
-        ],
+        "trigger": ["yuzu_(blue_archive)", "yuzu_(maid)_(blue_archive)"],
+        "identity": ["hair_bow", "hair_ribbon", "maid_headdress"],
         "outfit": [
           "maid_apron",
           "white_apron",
