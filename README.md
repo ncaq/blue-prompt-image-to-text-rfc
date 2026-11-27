@@ -77,6 +77,9 @@ blue-prompt-rfc --help
 ネットワークからの取得は以下でまとめて実行できます。
 `fetch civitai-models`のように情報源ごとに実行することもできます。
 環境変数`CIVITAI_API_KEY`を設定していれば、CivitaiのAPIへ付けて送ります。
+キーが無いとレート制限が厳しいため、
+`.envrc`がsopsで暗号化した`secrets/civitai.yaml`から読み込みます。
+復号できるのは`.sops.yaml`に載っている鍵の持ち主だけです。
 
 ```console
 blue-prompt-rfc fetch all

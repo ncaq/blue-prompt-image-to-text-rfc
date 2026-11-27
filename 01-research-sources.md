@@ -86,7 +86,7 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 実在キャラクターの再現に実際に効くタグ列です。
 Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の標準になっています。
 
-- API: `https://civitai.red/api/v1` (環境変数`CIVITAI_API_KEY`があれば付けて送る。2026-11-27の時点では無くても取得できた)
+- API: `https://civitai.red/api/v1` (環境変数`CIVITAI_API_KEY`があれば付けて送る。2026-11-27の時点では無くても取得できたが、レート制限が厳しいため`.envrc`がsopsの`secrets/civitai.yaml`から読み込む)
 - 取得: `blue-prompt-rfc fetch civitai-models` (5クエリの結果を合わせて556件) → `data/civitai_models.json`
 - 特定モデルの詳細の取得: `blue-prompt-rfc fetch civitai-details` → `data/civitai_details.json`
 - モデルに付けられたタグの集計: `blue-prompt-rfc build` → `data/ba_tags.txt`
