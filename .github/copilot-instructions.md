@@ -110,6 +110,28 @@ JSONの直列化の設定は`src/BluePromptRfc/JsonCodec.fs`にあり、
 blue-promptから同じレコードの書き方で読めるように、blue-promptのものと同じにしています。
 キーはcamelCaseで、値の無い項目はnullで書きます。
 
+## テキストの解析
+
+書式のあるテキストは、
+正規表現ではなくパーサコンビネータの[XParsec](https://github.com/roboz0r/XParsec)で読みます。
+wiki記法の行やLoRAの説明文の項目のように、部品に名前を付けて組み立てたほうが読めるためです。
+
+文字列へ当てるための部品は`src/BluePromptRfc/Parse.fs`にあります。
+
+- `Parse.whole`: 文字列の全体を読む
+- `Parse.search`と`Parse.searchAll`: 文字列の中から探して読む。正規表現の検索に当たる
+- `Parse.before`と`Parse.remove`: 終端より手前を取り出す、一致する部分を取り除く
+
+XParsecの連接は途中で失敗しても読み進めた位置を戻しません。
+位置を戻すのは`<|>`や`opt`や`manyTill`のような分岐と繰り返しの側です。
+`Parse.fs`の部品は失敗した時に位置を戻すので、これらを通して使ってください。
+
+正規表現は次の用途にだけ残しています。
+
+- `Wd14Category.fs`の規則表: 構文を読むのではなく、キーワードを照合する表なので正規表現が適している
+- `LoraDescription.fs`: 自由な文章の中から、タグらしい語の並びを拾う
+- `Str.fs`: 空白の圧縮や文字種の判定のような、1つの文字クラスで済むもの
+
 ## リンター
 
 F#のリンターとして[fsharp-analyzers](https://github.com/ionide/FSharp.Analyzers.SDK)を使っています。

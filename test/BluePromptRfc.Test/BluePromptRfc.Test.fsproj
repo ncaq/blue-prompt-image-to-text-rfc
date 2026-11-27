@@ -5,6 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="LocalServer.fs" />
+    <Compile Include="ParseSpec.fs" />
     <Compile Include="StrSpec.fs" />
     <Compile Include="HttpSpec.fs" />
     <Compile Include="AttributesSpec.fs" />

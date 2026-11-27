@@ -20,9 +20,11 @@ module BluePromptRfc.Guide
 
 open System
 open System.Text.Json
-open System.Text.RegularExpressions
 open AngleSharp.Dom
 open AngleSharp.Html.Parser
+open XParsec
+open XParsec.CharParsers
+open XParsec.Parsers
 
 /// 衣装1つ分のプロンプト。
 type Costume =
@@ -125,9 +127,23 @@ let japaneseName (text: string) : string option =
 
     runs |> List.tryFind Str.hasKana |> Option.orElse (List.tryHead runs)
 
-/// 名前の後ろの注記。末尾の`(?)`や`(!)`や`(-)`を、その前の文字列と分けて読む。
-/// 括弧は全角(U+FF08とU+FF09)でも書かれる。
-let private notePattern = Regex @"^(.*?)\s*[(\uFF08]([?!-])[)\uFF09]\s*$"
+/// 再現度の注記。括弧で囲んだ`?`か`!`か`-`の1文字。
+let private note: Parse.TextParser<string> =
+    Parse.openParen >>. Parse.matched (anyOf "?!-") .>> Parse.closeParen
+
+/// 名前の行の、リンクの後ろに続く部分。名前の書かれた部分と、末尾の注記に分けて読む。
+///
+///     / 空崎 ヒナ (-)
+///     / 空崎 ヒナ
+///     アロナ 阿罗娜
+let private nameTail: Parse.TextParser<string * string option> =
+    let noted =
+        Parse.textUntil (Parse.blanks >>. note .>> Parse.blanks .>> eof)
+        |>> fun (names, note) -> names, Some note
+
+    let plain = Parse.rest |>> fun names -> names, None
+
+    optional (pchar '/') >>. Parse.blanks >>. (noted <|> plain)
 
 /// 要素の中で、anchorより後ろにあるテキストを空白で繋ぐ。
 let private textAfter (anchor: IElement) (container: IElement) : string =
@@ -161,18 +177,15 @@ let private nameLine (paragraph: IElement) : NameLine option =
         |> Option.bind (fun anchor ->
             baseTagOfLink anchor
             |> Option.map (fun baseTag ->
-                // リンクの後ろは「/ 日本語名 (注記)」か、斜線の無い「日本語名 中国語名」か、空。
-                let tail =
-                    Regex.Replace(Str.squash (textAfter anchor paragraph), @"^/\s*", "").Trim()
-
-                let tail, note =
-                    match tail with
-                    | Str.Matched notePattern [ rest; note ] -> rest.Trim(), Some note
-                    | tail -> tail, None
+                // 後ろに何が続いていても名前と注記へ分けられるので、読めない行は無い。
+                let names, note =
+                    Str.squash (textAfter anchor paragraph)
+                    |> Parse.whole nameTail
+                    |> Option.defaultValue ("", None)
 
                 { BaseTag = baseTag
                   Name = Str.nonEmpty (Str.squash anchor.TextContent)
-                  Japanese = japaneseName tail
+                  Japanese = japaneseName names
                   Note = note }))
     else
         None
@@ -205,13 +218,11 @@ let private tokenOf (element: IElement) : Token option =
 /// `base_(blue_archive)`しか無ければ通常衣装で、
 /// `base_(version)_(blue_archive)`があればそのバージョンの衣装。
 let detectCostume (baseTag: string) (prompt: string) : string =
-    let versioned =
-        Regex.Match(prompt, Regex.Escape baseTag + @"_\(([^)]+)\)_\(blue_archive\)")
+    let version: Parse.TextParser<string> =
+        pstring (baseTag + "_(") >>. many1Chars (satisfy (fun c -> c <> ')'))
+        .>> pstring ")_(blue_archive)"
 
-    if versioned.Success then
-        versioned.Groups[1].Value
-    else
-        "normal"
+    Parse.search version prompt |> Option.defaultValue "normal"
 
 /// 本文を上から読んでいる途中の状態。
 type private Reading =

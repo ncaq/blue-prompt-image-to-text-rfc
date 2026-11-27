@@ -50,6 +50,42 @@ let ``parseDescriptionは説明文の各項目を読む`` () =
         parseDescription 1 "Hina (空崎ヒナ)" description
     )
 
+[<Fact>]
+let ``parseDescriptionは項目が文で区切られていない実際の書き方も読む`` () =
+    // HTMLの段落を除くと、項目の間にピリオドが無いまま1行に並ぶ。
+    let lora =
+        parseDescription
+            1
+            "Hina"
+            ("Character LoRA (v1) for the Anima model family "
+             + "Trained on 212 curated solo images with danbooru-tag captions "
+             + "(4 epochs, 1316 steps). "
+             + "Trigger: hina (blue archive) "
+             + "Identity tags (usually appear on their own): long hair, horns "
+             + "Canon outfit (add these to reproduce it): long sleeves, dress "
+             + "Recommended weight: 0.7 to 0.9 (0.8 default). "
+             + "Trained on anima-base-v1.0 (Anima family).")
+
+    Assert.Equal(Some "hina (blue archive)", lora.Trigger)
+    Assert.Equal<string list>([ "long hair"; "horns" ], lora.Identity)
+    Assert.Equal<string list>([ "long sleeves"; "dress" ], lora.Outfit)
+    Assert.Equal(Some "0.7 to 0.9", lora.Weight)
+    Assert.Equal(Some "0.8", lora.WeightDefault)
+    Assert.Equal(Some 212, lora.Images)
+    Assert.Equal(Some 4, lora.Epochs)
+    Assert.Equal(Some 1316, lora.Steps)
+    Assert.Equal(Some "anima-base-v1.0", lora.TrainedOn)
+
+[<Fact>]
+let ``parseDescriptionは書かれていない項目を空として読む`` () =
+    let lora = parseDescription 1 "Hina" "Trigger: hina (blue archive)."
+
+    Assert.Equal(Some "hina (blue archive)", lora.Trigger)
+    Assert.Equal<string list>([], lora.Identity)
+    Assert.Equal(None, lora.Weight)
+    Assert.Equal(None, lora.Images)
+    Assert.Equal(None, lora.TrainedOn)
+
 let private model (description: string) : Civitai.Model =
     { Id = 7
       Name = "Sorasaki Hina (空崎ヒナ) - Blue Archive (ブルアカ)"

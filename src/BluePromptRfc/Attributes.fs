@@ -12,7 +12,9 @@
 module BluePromptRfc.Attributes
 
 open System
-open System.Text.RegularExpressions
+open XParsec
+open XParsec.CharParsers
+open XParsec.Parsers
 
 /// 記述を分ける2つのセグメント。
 /// 人物に固有の見た目と、衣装で変わる見た目。
@@ -50,14 +52,6 @@ type Schema =
     { Order: Target list
       Values: Map<string, Target> }
 
-let private segmentPattern = Regex @"^## (Identity|Outfit) セグメント$"
-
-let private categoryPattern = Regex @"^### (.+)$"
-
-let private attributePattern = Regex @"^#### (.+)$"
-
-let private valuePattern = Regex @"^\s+- `([^`]+)`$"
-
 /// 文書の1行の種類。
 type private Line =
     /// 2階層目の見出し。
@@ -68,18 +62,34 @@ type private Line =
     | Value of string
     | Other
 
-let private classify (line: string) : Line =
-    if line.StartsWith("## ", StringComparison.Ordinal) then
-        match line with
-        | Str.Matched segmentPattern [ "Identity" ] -> SectionHeading(Some Identity)
-        | Str.Matched segmentPattern [ "Outfit" ] -> SectionHeading(Some Outfit)
-        | _ -> SectionHeading None
-    else
-        match line with
-        | Str.Matched categoryPattern [ name ] -> CategoryHeading(name.Trim())
-        | Str.Matched attributePattern [ name ] -> AttributeHeading(name.Trim())
-        | Str.Matched valuePattern [ tag ] -> Value tag
-        | _ -> Other
+/// 見出しの行の題名。`#`を階層の数だけ並べ、空白を1つ挟んで題名が続く。
+let private heading (level: int) : Parse.TextParser<string> =
+    pstring (String('#', level) + " ") >>. many1Chars anyChar |>> _.Trim()
+
+/// セグメントの見出しの題名。`Identity セグメント`か`Outfit セグメント`。
+let private segmentTitle: Parse.TextParser<Segment> =
+    anyStringReturn [ "Identity", Identity; "Outfit", Outfit ] .>> pstring " セグメント"
+
+/// 値の行のタグ。インデントしたリスト項目で、タグをバッククォートで囲む。
+///
+///         - `black_hair`
+let private valueItem: Parse.TextParser<string> =
+    Parse.blanks1 >>. pstring "- `" >>. many1Chars (satisfy (fun c -> c <> '`'))
+    .>> pchar '`'
+
+/// 文書の1行。
+let private line: Parse.TextParser<Line> =
+    let section =
+        pstring "## " >>. ((segmentTitle .>> eof |>> Some) <|> (Parse.rest >>% None))
+
+    (section |>> SectionHeading)
+    <|> (heading 3 |>> CategoryHeading)
+    <|> (heading 4 |>> AttributeHeading)
+    <|> (valueItem |>> Value)
+
+/// 行の種類を読む。見出しでも値でもない行は読み飛ばすものとして扱う。
+let private classify (text: string) : Line =
+    Parse.whole line text |> Option.defaultValue Other
 
 /// 文書を上から読んでいる途中の、今いる場所。
 type private Cursor =

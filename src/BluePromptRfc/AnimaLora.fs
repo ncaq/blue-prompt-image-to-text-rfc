@@ -3,10 +3,23 @@
 /// Anima系のLoRAの説明文は、
 /// 人物に固有のタグ(Identity tags)と通常衣装のタグ(Canon outfit)を分けて書く、
 /// 共通の書式に従っている。
+/// HTMLを除いて空白を潰すと、次のように見出しの付いた項目が1行に並ぶ。
+///
+///     Character LoRA (v1) for the Anima model family.
+///     Trained on 212 curated solo images with danbooru-tag captions (4 epochs, 1316 steps).
+///     Trigger: hina (blue archive)
+///     Identity tags (usually appear on their own): long hair, horns, purple eyes
+///     Canon outfit (add these to reproduce it): long sleeves, dress, black gloves
+///     Recommended weight: 0.7 to 0.9 (0.8 default).
+///     Trained on anima-base-v1.0 (Anima family).
+///
+/// 項目の並びや前後の文は決まっていないものとして、項目ごとに説明文の中から探して読む。
 module BluePromptRfc.AnimaLora
 
 open System
-open System.Text.RegularExpressions
+open XParsec
+open XParsec.CharParsers
+open XParsec.Parsers
 
 /// 説明文から読めたLoRA1件分。
 type Lora =
@@ -35,39 +48,73 @@ type Lora =
         TrainedOn: string option
     }
 
-let private identityPattern =
-    Regex(
-        @"Identity tags[^:]*:\s*(.+?)(?:\s+Canon outfit|\s*Recommended|$)",
-        RegexOptions.Singleline
+/// 項目の値。次の項目の見出しの手前か、説明文の終わりまで続く。
+let private value: Parse.TextParser<string> =
+    let nextLabel =
+        anyString [ "Identity tags"; "Canon outfit"; "Recommended weight"; "Trained on" ]
+
+    Parse.blanks
+    >>. Parse.textBefore (Parse.blanks >>. ((nextLabel >>% ()) <|> eof))
+
+/// トリガーワード。
+let private trigger: Parse.TextParser<string> = pstring "Trigger:" >>. value
+
+/// タグの並びの項目。見出しは名前の後ろへ補足の括弧を挟んで、コロンで終わる。
+///
+///     Identity tags (usually appear on their own): long hair, horns, purple eyes
+let private tagList (name: string) : Parse.TextParser<string> =
+    pstring name >>. skipManySatisfies (fun c -> c <> ':') >>. pchar ':' >>. value
+
+/// 小数。`0.8`のような、数字と小数点の並び。
+/// 文末のピリオドを取り込まないように、ピリオドは数字が続く時だけ小数点として読む。
+let private decimalNumber: Parse.TextParser<unit> =
+    skipMany1Satisfies isDigit
+    >>. skipMany (pchar '.' >>. skipMany1Satisfies isDigit)
+
+[<Literal>]
+let private weightLabel = "Recommended weight:"
+
+/// 推奨するウェイトの範囲。`0.7 to 0.9`か、単独の`0.8`。
+let private weightRange: Parse.TextParser<string> =
+    pstring weightLabel
+    >>. Parse.blanks
+    >>. Parse.matched (
+        decimalNumber
+        >>. optional (Parse.blanks >>. pstring "to" >>. Parse.blanks >>. decimalNumber)
     )
 
-let private outfitPattern =
-    Regex(@"Canon outfit[^:]*:\s*(.+?)(?:\s*Recommended|$)", RegexOptions.Singleline)
+/// 推奨するウェイトの既定値。範囲の後ろの括弧に`(0.8 default)`と書かれる。
+let private weightDefault: Parse.TextParser<string> =
+    pstring weightLabel
+    >>. skipManySatisfies (fun c -> c <> '(')
+    >>. pchar '('
+    >>. Parse.blanks
+    >>. Parse.matched decimalNumber
+    .>> Parse.blanks1
+    .>> pstring "default"
 
-let private triggerPattern = Regex @"Trigger:\s*(.+?)(?:Identity|Canon|$)"
+/// 学習に使った画像の枚数。
+let private images: Parse.TextParser<int> =
+    pstring "Trained on " >>. Parse.natural .>> pstring " curated solo images"
 
-let private weightPattern =
-    Regex @"Recommended weight:\s*([\d.]+(?:\s*to\s*[\d.]+)?)"
+/// 学習のエポック数とステップ数。
+let private training: Parse.TextParser<int * int> =
+    Parse.natural .>> pstring " epochs," .>> Parse.blanks .>>. Parse.natural
+    .>> pstring " steps"
+    |>> fun struct (epochs, steps) -> epochs, steps
 
-let private weightDefaultPattern =
-    Regex @"Recommended weight:[^(]*\(\s*([\d.]+)\s+default"
+/// 学習の土台にしたモデル。`anima-base-v1.0`のように版の番号で終わる。
+let private baseModel: Parse.TextParser<string> =
+    pstring "Trained on "
+    >>. Parse.matched (
+        pstring "anima-base"
+        >>. skipManySatisfies (fun c -> c <> '.' && c <> '(' && c <> ')')
+        >>. skipMany1 (pchar '.' >>. skipMany1Satisfies isDigit)
+    )
 
-let private imagesPattern = Regex @"Trained on (\d+) curated solo images"
-
-let private epochsStepsPattern = Regex @"(\d+) epochs,\s*(\d+) steps"
-
-/// 文末のピリオドを取り込まないように、バージョンは数字で終わるものとする。
-let private trainedOnPattern = Regex @"Trained on (anima-base[^.()]*\.[\d.]*\d)"
-
-/// 末尾に付く「 - Blue Archive (ブルアカ)」のような作品名。
-let private titleSuffixPattern =
-    Regex(@"\s*-\s*Blue Archive.*$", RegexOptions.IgnoreCase ||| RegexOptions.CultureInvariant)
-
-/// 最初の括弧より前の部分。括弧は全角(U+FF08)でも書かれる。
-let private romajiPattern = Regex @"^[^(\uFF08]+"
-
-/// 括弧の中身。
-let private bracketPattern = Regex @"[\uFF08(]([^)\uFF09]+)[)\uFF09]"
+/// 名前の末尾に付く作品名。「 - Blue Archive (ブルアカ)」のように書かれる。
+let private titleSuffix: Parse.TextParser<unit> =
+    Parse.blanks >>. pchar '-' >>. Parse.blanks >>. stringCIReturn "Blue Archive" ()
 
 /// タグの並びを分ける。区切りは半角のカンマと読点。
 let splitTags (tags: string) : string list = Str.splitTrimmed [| ','; '、' |] tags
@@ -77,32 +124,22 @@ let private isStructured (description: string) : bool =
     [ "Anima model family"; "Identity tags"; "Canon outfit" ]
     |> List.forall (fun marker -> description.Contains(marker, StringComparison.Ordinal))
 
-/// パターンの最初のグループ。一致しなければNone。
-let private capture (pattern: Regex) (text: string) : string option =
-    match text with
-    | Str.Matched pattern (first :: _) -> Some first
-    | _ -> None
-
 /// モデルの名前から、ローマ字の名前と日本語の名前を読む。
 ///
 ///     'Aris (Blue Archive) (天童アリス)'                   -> ('Aris', Some '天童アリス')
 ///     'Sorasaki Hina (空崎ヒナ) - Blue Archive (ブルアカ)' -> ('Sorasaki Hina', Some '空崎ヒナ')
 let parseName (name: string) : string * string option =
-    let withoutTitle = titleSuffixPattern.Replace(name, "").Trim()
+    let withoutTitle = (Parse.before titleSuffix name).Trim()
 
+    // ローマ字の名前は最初の括弧より前の部分。括弧から始まる名前は全体をそのまま使う。
     let romaji =
-        let matched = romajiPattern.Match withoutTitle
-
-        if matched.Success then
-            matched.Value.Trim()
-        else
-            withoutTitle
+        Str.nonEmpty ((Parse.before Parse.openParen withoutTitle).Trim())
+        |> Option.defaultValue withoutTitle
 
     // 日本語の名前は、かなか漢字を含む最初の括弧の中身。
     let japanese =
-        bracketPattern.Matches name
-        |> Seq.map _.Groups[1].Value
-        |> Seq.tryFind Str.hasCjk
+        Parse.searchAll Parse.inParens name
+        |> List.tryFind Str.hasCjk
         |> Option.map _.Trim()
 
     romaji, japanese
@@ -111,31 +148,29 @@ let parseName (name: string) : string * string option =
 let parseDescription (id: int) (name: string) (description: string) : Lora =
     let romaji, japanese = parseName name
 
-    let tags (pattern: Regex) : string list =
-        capture pattern description
+    /// 説明文の中から項目を探して読む。
+    let find (parser: Parse.TextParser<'T>) : 'T option = Parse.search parser description
+
+    let tags (name: string) : string list =
+        find (tagList name)
         |> Option.map (fun tags -> splitTags (tags.TrimEnd('.', ' ')))
         |> Option.defaultValue []
 
-    let epochs, steps =
-        match description with
-        | Str.Matched epochsStepsPattern [ epochs; steps ] -> Some(int epochs), Some(int steps)
-        | _ -> None, None
+    let training = find training
 
     { Id = id
       Name = name
       Romaji = romaji
       Japanese = japanese
-      Trigger =
-        capture triggerPattern description
-        |> Option.map (fun trigger -> trigger.Trim().TrimEnd '.')
-      Identity = tags identityPattern
-      Outfit = tags outfitPattern
-      Weight = capture weightPattern description |> Option.map _.Trim()
-      WeightDefault = capture weightDefaultPattern description |> Option.map _.Trim()
-      Images = capture imagesPattern description |> Option.map int
-      Epochs = epochs
-      Steps = steps
-      TrainedOn = capture trainedOnPattern description |> Option.map _.Trim() }
+      Trigger = find trigger |> Option.map _.TrimEnd('.')
+      Identity = tags "Identity tags"
+      Outfit = tags "Canon outfit"
+      Weight = find weightRange
+      WeightDefault = find weightDefault
+      Images = find images
+      Epochs = training |> Option.map fst
+      Steps = training |> Option.map snd
+      TrainedOn = find baseModel }
 
 /// モデルがAnima系の共通の書式の説明文を持つなら、その内容を読む。
 let parseModel (model: Civitai.Model) : Lora option =

@@ -3,6 +3,9 @@ module BluePromptRfc.Str
 
 open System
 open System.Text.RegularExpressions
+open XParsec
+open XParsec.CharParsers
+open XParsec.Parsers
 
 /// 空文字を、値を持たないケースとしてnullと一緒に受ける。
 ///
@@ -22,17 +25,6 @@ let nonEmpty (value: string) : string option =
     match value with
     | NullOrEmpty -> None
     | NonEmpty value -> Some value
-
-/// 正規表現が一致した時に、全体の一致を除いた各グループの文字列を取り出す。
-/// 一致に加わらなかった省略可能なグループは空文字になる。
-[<return: Struct>]
-let (|Matched|_|) (pattern: Regex) (input: string) : string list voption =
-    let matched = pattern.Match input
-
-    if matched.Success then
-        ValueSome [ for group in Seq.tail matched.Groups -> group.Value ]
-    else
-        ValueNone
 
 /// 空白の連なりを1つの空白へ潰して、前後の空白を落とす。
 let squash (value: string) : string =
@@ -87,12 +79,17 @@ let private cjkRunPattern = Regex("[" + kanaRanges + ideographRanges + "]+")
 let cjkRuns (value: string) : string list =
     [ for run in cjkRunPattern.Matches value -> run.Value ]
 
-[<Literal>]
-let private blueArchiveSuffix = "_(blue_archive)"
-
-/// 括弧は全角で書かれることもあるので、全角括弧(U+FF08とU+FF09)も受ける。
-let private blueArchiveBracketPattern =
-    Regex @"^(.*?)\s*[(\uFF08]blue[_ ]archive[)\uFF09]$"
+/// タグの末尾に付く作品名。
+/// `_(blue_archive)`か、空白を挟むこともある`(blue archive)`や`(blue_archive)`。
+let private blueArchiveSuffix: Parse.TextParser<unit> =
+    (pstring "_(blue_archive)" >>% ())
+    <|> (Parse.blanks
+         >>. Parse.openParen
+         >>. pstring "blue"
+         >>. anyOf "_ "
+         >>. pstring "archive"
+         >>. Parse.closeParen
+         >>% ())
 
 /// キャラクターのタグをsnake_caseの基底名へ揃える。
 /// `Hina (Blue Archive)`も`hina_(blue_archive)`も`Kisaki (blue_archive)`も、
@@ -101,15 +98,5 @@ let private blueArchiveBracketPattern =
 let baseTag (tag: string) : string =
     let lowered = tag.ToLowerInvariant().Trim()
 
-    let stripped =
-        if lowered.EndsWith(blueArchiveSuffix, StringComparison.Ordinal) then
-            lowered.Substring(0, lowered.Length - blueArchiveSuffix.Length)
-        else
-            lowered
-
-    let name =
-        match stripped with
-        | Matched blueArchiveBracketPattern [ name ] -> name
-        | name -> name
-
-    name.Replace(' ', '_')
+    // 作品名が末尾に付いていなければ、どこでも成功しないので全体が名前になる。
+    (Parse.before (blueArchiveSuffix .>> eof) lowered).Replace(' ', '_')
