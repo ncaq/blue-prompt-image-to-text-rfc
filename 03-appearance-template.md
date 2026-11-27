@@ -22,8 +22,9 @@
 | 頭   | 光輪, 髪, 耳, 角             | かぶり物, 髪飾り, 頭の装着物       |
 | 顔   | 目と眉の形, 瞳の色           | 顔の装着物, 耳飾り                 |
 | 首   |                              | 襟, 首元                           |
-| 胴   | 胸の大きさ, 翼               | 上衣, 上衣の柄, 胴の小物, 胴の露出 |
+| 胸   | 胸の大きさ, 翼               | 上衣, 上衣の柄, 胸の小物, 胸の露出 |
 | 腕   |                              | 袖, 腕の装身具, 手袋, 腕の露出     |
+| 腹   |                              | 腹の露出                           |
 | 腰   | 尾                           | 下衣, 腰の小物, 腰の露出           |
 | 脚   |                              | レッグウェア, 脚の小物, 脚の露出   |
 | 足   |                              | 靴                                 |
@@ -86,7 +87,7 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
 見る時に目が向く位置と、書いてある位置を揃えるためです。
 
 ワンピース、着物、レオタード、ワンピース水着のような一続きの衣服は、
-上端がある胴の上衣に書きます。
+上端がある胸の上衣に書きます。
 スカートやズボンは、上端がある腰に書きます。
 
 ### 重ね着は内側から外側へ
@@ -100,7 +101,7 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
 
 ### 露出は露出している部位に書き、衣装として扱う
 
-`bare_shoulders`と`cleavage`は胴、`navel`は腰、`zettai_ryouiki`は脚のように、
+`bare_shoulders`と`cleavage`は胸、`navel`は腹、`zettai_ryouiki`は脚のように、
 露出のタグは露出している部位の最後に書きます。
 
 露出は体の見え方ですが、
@@ -237,7 +238,7 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
   `demon_girl`のようにまとめたタグがあれば書く
 - 衣装の系統は衣装全体の種類で、個々の衣服は部位に書く。
   例えばバニーガールは`playboy_bunny`を全体に、
-  `white_leotard`を胴に、`fake_animal_ears`を頭に書く
+  `white_leotard`を胸に、`fake_animal_ears`を頭に書く
 
 ### 頭
 
@@ -284,9 +285,11 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
 | 襟       | 衣装 | 該当時 | `sailor_collar`, `white_sailor_collar`, `detached_collar`, `frilled_collar`, `high_collar`                                    |
 | 首元     | 衣装 | 該当時 | `choker`, `black_choker`, `necktie`, `blue_necktie`, `neckerchief`, `bowtie`, `neck_ribbon`, `scarf`, `necklace`, `neck_bell` |
 
-- `collared_shirt`は襟ではなくシャツのタグなので胴の上衣に書く
+- `collared_shirt`は襟ではなくシャツのタグなので胸の上衣に書く
 
-### 胴
+### 胸
+
+肩から胸、背中までの高さをまとめた部位です。
 
 | スロット   | 区分 | 記入   | 代表的な値                                                                                                                                                                      |
 | ---------- | ---- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -294,10 +297,10 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
 | 翼         | 固有 | 該当時 | `wings`, `feathered_wings`, `black_wings`, `white_wings`, `demon_wings`, `angel_wings`, `low_wings`                                                                             |
 | 上衣       | 衣装 | 必須   | `white_shirt`, `collared_shirt`, `sweater`, `cardigan`, `vest`, `jacket`, `open_jacket`, `hoodie`, `coat`, `coat_on_shoulders`, `dress`, `kimono`, `leotard`, `bikini`, `apron` |
 | 上衣の柄   | 衣装 | 該当時 | `plaid`, `striped_clothes`, `floral_print`, `polka_dot`, `frills`, `fur_trim`, `lace_trim`                                                                                      |
-| 胴の小物   | 衣装 | 該当時 | `brooch`, `id_card`, `lanyard`, `chest_harness`, `epaulettes`                                                                                                                   |
-| 胴の露出   | 衣装 | 該当時 | `collarbone`, `bare_shoulders`, `off_shoulder`, `cleavage`, `sideboob`, `bare_back`                                                                                             |
+| 胸の小物   | 衣装 | 該当時 | `brooch`, `id_card`, `lanyard`, `chest_harness`, `epaulettes`                                                                                                                   |
+| 胸の露出   | 衣装 | 該当時 | `collarbone`, `bare_shoulders`, `off_shoulder`, `cleavage`, `sideboob`, `underboob`, `bare_back`                                                                                |
 
-- 翼は背中から生えているが、胴の高さにあるので胴に書く
+- 翼は背中から生えているが、胸の高さにあるので胸に書く
 - 上衣は内側から外側へ書く。エプロンやケープは一番外側になる
 - 柄が衣服のタグに含まれている場合(`plaid_skirt`, `striped_bikini`のような形)はその衣服のスロットに書き、
   上衣の柄には衣服から独立した柄のタグだけを書く
@@ -313,6 +316,15 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
 
 - 袖は上衣の一部だが、腕の位置にあるので腕に書く
 - 腕の装身具は上腕から手首の順で、手袋より先に書く
+- 腕は上端が肩にあるので、胸の直後で腹より先に書く
+
+### 腹
+
+| スロット | 区分 | 記入   | 代表的な値                                     |
+| -------- | ---- | ------ | ---------------------------------------------- |
+| 腹の露出 | 衣装 | 該当時 | `navel`, `midriff`, `stomach`, `covered_navel` |
+
+- 腹を覆う上衣や下衣は上端がある胸や腰に書くので、腹には露出だけを書く
 
 ### 腰
 
@@ -321,7 +333,7 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
 | 尾       | 固有 | 該当時                       | `tail`, `demon_tail`, `fox_tail`, `cat_tail`, `multiple_tails`, `mechanical_tail`                                |
 | 下衣     | 衣装 | 必須(一続きの衣服の時は不要) | `pleated_skirt`, `black_skirt`, `miniskirt`, `long_skirt`, `shorts`, `pants`, `hakama`, `side-tie_bikini_bottom` |
 | 腰の小物 | 衣装 | 該当時                       | `belt`, `obi`, `sash`, `waist_bow`, `belt_pouch`, `holster`, `waist_apron`                                       |
-| 腰の露出 | 衣装 | 該当時                       | `navel`, `midriff`, `stomach`, `covered_navel`                                                                   |
+| 腰の露出 | 衣装 | 該当時                       | `bare_hips`, `hip_vent`                                                                                          |
 
 - 尾は腰の後ろから生えているので腰に書く
 - 着物の帯(`obi`)は腰の小物に書く
@@ -412,18 +424,20 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
 - 首
   - 襟:
   - 首元:
-- 胴
+- 胸
   - 胸の大きさ:
   - 翼:
   - 上衣:
   - 上衣の柄:
-  - 胴の小物:
-  - 胴の露出:
+  - 胸の小物:
+  - 胸の露出:
 - 腕
   - 袖:
   - 腕の装身具:
   - 手袋:
   - 腕の露出:
+- 腹
+  - 腹の露出:
 - 腰
   - 尾:
   - 下衣:
@@ -467,7 +481,7 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
   - 瞳の色: `blue_eyes`
 - 首
   - 首元: `blue_necktie, necktie`
-- 胴
+- 胸
   - 上衣: `white_shirt, collared_shirt, white_jacket, open_jacket`
 - 腕
   - 袖: `long_sleeves`
@@ -486,7 +500,7 @@ IdentityとOutfitの違いはスロットごとの区分として持ちます。
   - かぶり物: `maid_headdress`
 - 顔
   - 瞳の色: `blue_eyes`
-- 胴
+- 胸
   - 上衣: `black_dress, white_apron, maid_apron, frilled_apron`
 - 腕
   - 袖: `puffy_short_sleeves`
@@ -509,7 +523,7 @@ normalと比べると、
   - 髪飾り: `hair_ribbon, black_ribbon`
 - 顔
   - 瞳の色: `yellow_eyes`
-- 胴
+- 胸
   - 翼: `demon_wings, black_wings`
   - 上衣: `white_shirt, collared_shirt, black_dress, pinafore_dress, black_coat`
 - 腕
@@ -518,7 +532,7 @@ normalと比べると、
   - 尾: `tail, demon_tail`
 ```
 
-角は頭、翼は胴、尾は腰と、
+角は頭、翼は胸、尾は腰と、
 種族の部位が体の上下の位置に分かれて並びます。
 
 `black_ribbon`は元のデータからは付いている位置が分からないので、
@@ -532,10 +546,10 @@ normalと比べると、
   - 前髪: `hair_over_one_eye`
 - 顔
   - 目と眉の形: `thick_eyebrows`
-- 胴
+- 胸
   - 胸の大きさ: `large_breasts`
   - 上衣: `white_kimono, sideless_kimono`
-  - 胴の露出: `bare_shoulders, sideboob`
+  - 胸の露出: `bare_shoulders, sideboob`
 - 腕
   - 袖: `detached_sleeves, wide_sleeves`
 - 特殊
@@ -567,54 +581,54 @@ normalと比べると、
 例外の欄の値は、属性の主な行き先とは別のスロットに入ります。
 例外には`resolution.py`の対応表(`RESIDUAL`)でその属性に置いている値も含めています。
 
-| カテゴリ          | 属性              | 部位   | スロット         | 例外                                                                                                                           |
-| ----------------- | ----------------- | ------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| 髪                | 髪色              | 頭     | 髪色             |                                                                                                                                |
-| 髪                | 髪柄              | 頭     | 髪の配色         | `sidelocks`は頭の横髪、`hair_intakes`は頭の前髪                                                                                |
-| 髪                | 髪長              | 頭     | 髪の長さ         |                                                                                                                                |
-| 髪                | 束ね              | 頭     | 髪型             |                                                                                                                                |
-| 髪                | 編み              | 頭     | 髪型             |                                                                                                                                |
-| 髪                | 前髪              | 頭     | 前髪             |                                                                                                                                |
-| 髪                | 目にかかる髪      | 頭     | 前髪             |                                                                                                                                |
-| 髪                | アホ毛            | 頭     | アホ毛           |                                                                                                                                |
-| 髪                | 髪艶 / 質感       | 頭     | 髪質             | `bob_cut`は頭の髪型                                                                                                            |
-| 髪                | 髪飾り            | 頭     | 髪飾り           | `headphones`は頭の装着物、`leaf_on_head`は特殊の固有の小道具                                                                   |
-| 髪                | 帽子・頭飾り      | 頭     | かぶり物         |                                                                                                                                |
-| 目                | 瞳色              | 顔     | 瞳の色           | `pink_pupils`は特殊の特殊な瞳                                                                                                  |
-| 目                | 目の形 / 状態     | 特殊   | 特殊な瞳         | `one_eye_closed`, `closed_eyes`は表情なので対象外                                                                              |
-| 顔                | 顔の刻印          | 特殊   | ほくろ、模様、傷 |                                                                                                                                |
-| 顔                | 眉 / まぶた       | 顔     | 目と眉の形       | `eyebrows_hidden_by_hair`は頭の前髪                                                                                            |
-| 顔                | 化粧              | 特殊   | 化粧とネイル     | `fake_mustache`は特殊の固有の小道具                                                                                            |
-| 顔                | 目元装具          | 顔     | 顔の装着物       | `goggles_on_head`, `eyewear_on_head`, `headset`は頭の装着物                                                                    |
-| 顔                | 表情              | 対象外 |                  |                                                                                                                                |
-| 顔                | 視線              | 対象外 |                  |                                                                                                                                |
-| 顔                | 頬                | 対象外 |                  | `blush_stickers`は特殊のそばかす、模様、日焼け跡                                                                               |
-| 体                | 体型              | 全体   | 体格             |                                                                                                                                |
-| 体                | 胸のサイズ        | 胴     | 胸の大きさ       |                                                                                                                                |
-| 体                | 谷間              | 胴     | 胴の露出         |                                                                                                                                |
-| 体                | 露出              | 胴     | 胴の露出         | `navel`, `bare_hips`, `abs`, `midriff`, `stomach`は腰の露出、`bare_arms`, `armpits`は腕の露出、`bare_legs`, `thighs`は脚の露出 |
-| 体                | 肌色              | 全体   | 肌の色           |                                                                                                                                |
-| 体                | 有色肌            | 特殊   | 人外の肌         |                                                                                                                                |
-| 体                | 肌の付加          | 特殊   | 刺青、模様、傷   | `sweat`は対象外                                                                                                                |
-| 種族部位          | 耳                | 頭     | 耳               |                                                                                                                                |
-| 種族部位          | 偽りの耳 (衣装)   | 頭     | 頭の装着物       |                                                                                                                                |
-| 種族部位          | 角                | 頭     | 角               |                                                                                                                                |
-| 種族部位          | 翼                | 胴     | 翼               | `head_wings`は特殊のその他の人外の部位                                                                                         |
-| 種族部位          | 尾                | 腰     | 尾               |                                                                                                                                |
-| 種族部位          | 光輪              | 頭     | 光輪             |                                                                                                                                |
-| 種族部位          | 種族 (メタ)       | 全体   | 種族             | `nun`, `miko`, `ninja`, `policewoman`, `playboy_bunny`のような役柄は全体の衣装の系統                                           |
-| 種族部位          | 牙 / 爪           | 特殊   | 牙               |                                                                                                                                |
-| 上衣              | 上衣              | 胴     | 上衣             | `serafuku`, `school_uniform`, `gym_uniform`は全体の衣装の系統、`obi`, `jacket_around_waist`は腰の小物                          |
-| 上衣              | 襟                | 首     | 襟               | ネッカチーフは首元、`sailor_shirt`は胴の上衣、`strapless`, `plunging_neckline`は胴の露出                                       |
-| 上衣              | 袖                | 腕     | 袖               | `off_shoulder`, `shoulder_cutout`, `side_cutout`は胴の露出、`armpit_cutout`は腕の露出                                          |
-| 上衣              | 肩                | 胴     | 胴の小物         | `bare_shoulders`は胴の露出                                                                                                     |
-| 上衣              | 生地柄            | 胴     | 上衣の柄         |                                                                                                                                |
-| 下衣              | 下衣              | 腰     | 下衣             |                                                                                                                                |
-| レッグウェア / 靴 | レッグウェア      | 脚     | レッグウェア     | `garter_straps`, `single_garter_strap`は脚の小物                                                                               |
-| レッグウェア / 靴 | 靴                | 足     | 靴               |                                                                                                                                |
-| 小物 (Outfit)     | 首                | 首     | 首元             | `head_scarf`は頭のかぶり物、`name_tag`は胴の小物                                                                               |
-| 小物 (Outfit)     | 胸 / 腰           | 胴     | 胴の小物         | ベルト類、`waist_bow`, `belt_pouch`, `waist_apron`は腰の小物、`garter_straps`は脚の小物、`arm_ribbon`は腕の装身具              |
-| 小物 (Outfit)     | 腕 / 手           | 腕     | 腕の装身具、手袋 | `bandaged_arm`, `bandaged_leg`は特殊の傷と包帯と絆創膏、`thigh_strap`は脚の小物                                                |
-| 小物 (Outfit)     | 耳 (イヤリング等) | 顔     | 耳飾り           |                                                                                                                                |
-| 小物 (Outfit)     | 持物              | 持ち物 |                  |                                                                                                                                |
-| 小物 (Outfit)     | バッグ / 腰       | 持ち物 |                  | `belt_pouch`は腰の小物                                                                                                         |
+| カテゴリ          | 属性              | 部位   | スロット         | 例外                                                                                                                                     |
+| ----------------- | ----------------- | ------ | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| 髪                | 髪色              | 頭     | 髪色             |                                                                                                                                          |
+| 髪                | 髪柄              | 頭     | 髪の配色         | `sidelocks`は頭の横髪、`hair_intakes`は頭の前髪                                                                                          |
+| 髪                | 髪長              | 頭     | 髪の長さ         |                                                                                                                                          |
+| 髪                | 束ね              | 頭     | 髪型             |                                                                                                                                          |
+| 髪                | 編み              | 頭     | 髪型             |                                                                                                                                          |
+| 髪                | 前髪              | 頭     | 前髪             |                                                                                                                                          |
+| 髪                | 目にかかる髪      | 頭     | 前髪             |                                                                                                                                          |
+| 髪                | アホ毛            | 頭     | アホ毛           |                                                                                                                                          |
+| 髪                | 髪艶 / 質感       | 頭     | 髪質             | `bob_cut`は頭の髪型                                                                                                                      |
+| 髪                | 髪飾り            | 頭     | 髪飾り           | `headphones`は頭の装着物、`leaf_on_head`は特殊の固有の小道具                                                                             |
+| 髪                | 帽子・頭飾り      | 頭     | かぶり物         |                                                                                                                                          |
+| 目                | 瞳色              | 顔     | 瞳の色           | `pink_pupils`は特殊の特殊な瞳                                                                                                            |
+| 目                | 目の形 / 状態     | 特殊   | 特殊な瞳         | `one_eye_closed`, `closed_eyes`は表情なので対象外                                                                                        |
+| 顔                | 顔の刻印          | 特殊   | ほくろ、模様、傷 |                                                                                                                                          |
+| 顔                | 眉 / まぶた       | 顔     | 目と眉の形       | `eyebrows_hidden_by_hair`は頭の前髪                                                                                                      |
+| 顔                | 化粧              | 特殊   | 化粧とネイル     | `fake_mustache`は特殊の固有の小道具                                                                                                      |
+| 顔                | 目元装具          | 顔     | 顔の装着物       | `goggles_on_head`, `eyewear_on_head`, `headset`は頭の装着物                                                                              |
+| 顔                | 表情              | 対象外 |                  |                                                                                                                                          |
+| 顔                | 視線              | 対象外 |                  |                                                                                                                                          |
+| 顔                | 頬                | 対象外 |                  | `blush_stickers`は特殊のそばかす、模様、日焼け跡                                                                                         |
+| 体                | 体型              | 全体   | 体格             |                                                                                                                                          |
+| 体                | 胸のサイズ        | 胸     | 胸の大きさ       |                                                                                                                                          |
+| 体                | 谷間              | 胸     | 胸の露出         |                                                                                                                                          |
+| 体                | 露出              | 胸     | 胸の露出         | `navel`, `abs`, `midriff`, `stomach`は腹の露出、`bare_hips`は腰の露出、`bare_arms`, `armpits`は腕の露出、`bare_legs`, `thighs`は脚の露出 |
+| 体                | 肌色              | 全体   | 肌の色           |                                                                                                                                          |
+| 体                | 有色肌            | 特殊   | 人外の肌         |                                                                                                                                          |
+| 体                | 肌の付加          | 特殊   | 刺青、模様、傷   | `sweat`は対象外                                                                                                                          |
+| 種族部位          | 耳                | 頭     | 耳               |                                                                                                                                          |
+| 種族部位          | 偽りの耳 (衣装)   | 頭     | 頭の装着物       |                                                                                                                                          |
+| 種族部位          | 角                | 頭     | 角               |                                                                                                                                          |
+| 種族部位          | 翼                | 胸     | 翼               | `head_wings`は特殊のその他の人外の部位                                                                                                   |
+| 種族部位          | 尾                | 腰     | 尾               |                                                                                                                                          |
+| 種族部位          | 光輪              | 頭     | 光輪             |                                                                                                                                          |
+| 種族部位          | 種族 (メタ)       | 全体   | 種族             | `nun`, `miko`, `ninja`, `policewoman`, `playboy_bunny`のような役柄は全体の衣装の系統                                                     |
+| 種族部位          | 牙 / 爪           | 特殊   | 牙               |                                                                                                                                          |
+| 上衣              | 上衣              | 胸     | 上衣             | `serafuku`, `school_uniform`, `gym_uniform`は全体の衣装の系統、`obi`, `jacket_around_waist`は腰の小物                                    |
+| 上衣              | 襟                | 首     | 襟               | ネッカチーフは首元、`sailor_shirt`は胸の上衣、`strapless`, `plunging_neckline`は胸の露出                                                 |
+| 上衣              | 袖                | 腕     | 袖               | `off_shoulder`, `shoulder_cutout`, `side_cutout`は胸の露出、`armpit_cutout`は腕の露出                                                    |
+| 上衣              | 肩                | 胸     | 胸の小物         | `bare_shoulders`は胸の露出                                                                                                               |
+| 上衣              | 生地柄            | 胸     | 上衣の柄         |                                                                                                                                          |
+| 下衣              | 下衣              | 腰     | 下衣             |                                                                                                                                          |
+| レッグウェア / 靴 | レッグウェア      | 脚     | レッグウェア     | `garter_straps`, `single_garter_strap`は脚の小物                                                                                         |
+| レッグウェア / 靴 | 靴                | 足     | 靴               |                                                                                                                                          |
+| 小物 (Outfit)     | 首                | 首     | 首元             | `head_scarf`は頭のかぶり物、`name_tag`は胸の小物                                                                                         |
+| 小物 (Outfit)     | 胸 / 腰           | 胸     | 胸の小物         | ベルト類、`waist_bow`, `belt_pouch`, `waist_apron`は腰の小物、`garter_straps`は脚の小物、`arm_ribbon`は腕の装身具                        |
+| 小物 (Outfit)     | 腕 / 手           | 腕     | 腕の装身具、手袋 | `bandaged_arm`, `bandaged_leg`は特殊の傷と包帯と絆創膏、`thigh_strap`は脚の小物                                                          |
+| 小物 (Outfit)     | 耳 (イヤリング等) | 顔     | 耳飾り           |                                                                                                                                          |
+| 小物 (Outfit)     | 持物              | 持ち物 |                  |                                                                                                                                          |
+| 小物 (Outfit)     | バッグ / 腰       | 持ち物 |                  | `belt_pouch`は腰の小物                                                                                                                   |
