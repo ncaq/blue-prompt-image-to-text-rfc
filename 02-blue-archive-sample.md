@@ -5,7 +5,7 @@
 
 出所は`data/appearance_dataset.json`です。
 これはAnima系LoRA(20キャラ)と200キャラLoRAのガイド(144キャラ)を合わせたものから、
-danbooru wikiの正規キャラリスト(301キャラ)に載っている126キャラを抜き出したものです。
+danbooru wikiの正規キャラリスト(303キャラ)に載っている126キャラを抜き出したものです。
 
 - Anima系LoRAにあるキャラ: 19
 - 200キャラLoRAにあるキャラ: 126

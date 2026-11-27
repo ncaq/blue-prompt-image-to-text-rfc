@@ -30,7 +30,7 @@
   {
     "school": "General Student Council",
     "section": null,
-    "tag": "Blonde Student Council President (Blue Archive)",
+    "tag": "False Student Council President (blue archive)",
     "display": null,
     "japanese": "偽連邦生徒会長(仮)"
   },
@@ -338,7 +338,7 @@
   {
     "school": "Gehenna Academy",
     "section": "Gehenna Revival Force",
-    "tag": "Karen (Blue Archive)",
+    "tag": "Caren (blue archive)",
     "display": "Myoraku Karen",
     "japanese": "明楽カレン"
   },
@@ -355,6 +355,13 @@
     "tag": "Gehenna Student (Blue Archive)",
     "display": null,
     "japanese": "ゲヘナ生徒"
+  },
+  {
+    "school": "Gehenna Academy",
+    "section": "Others",
+    "tag": "Tyrant Emperor (Blue Archive)",
+    "display": null,
+    "japanese": "雷帝"
   },
   {
     "school": "Trinity General School",
@@ -1424,8 +1431,15 @@
     "school": "Wild Hunt Academy of Arts",
     "section": "Arts Council",
     "tag": "Manami (Blue Archive)",
-    "display": null,
-    "japanese": "マナミ"
+    "display": "Uruwashi Manami",
+    "japanese": "雲類鷲マナミ"
+  },
+  {
+    "school": "Wild Hunt Academy of Arts",
+    "section": "Arts Council",
+    "tag": "Urara (blue archive)",
+    "display": "Urin'in Urara",
+    "japanese": "雲林院ウララ"
   },
   {
     "school": "Wild Hunt Academy of Arts",
@@ -1955,21 +1969,21 @@
   {
     "school": "Other Students, NPCs and Misc.",
     "section": null,
-    "tag": "professor niyaniya (blue archive)",
-    "display": "Professor Smug",
-    "japanese": "ニヤニヤ教授"
+    "tag": "Professor Niyaniya (Blue Archive)",
+    "display": null,
+    "japanese": "Professor Smug / ニヤニヤ教授"
   },
   {
     "school": "Other Students, NPCs and Misc.",
     "section": "Kivotos Residents",
-    "tag": "Master Shiba (blue archive)",
+    "tag": "Master Shiba (Blue Archive)",
     "display": null,
     "japanese": "柴大将"
   },
   {
     "school": "Other Students, NPCs and Misc.",
     "section": "Kivotos Residents",
-    "tag": "Android (blue archive)",
+    "tag": "Android (Blue Archive)",
     "display": null,
     "japanese": null
   },
@@ -1983,7 +1997,7 @@
   {
     "school": "Other Students, NPCs and Misc.",
     "section": "Kivotos Residents",
-    "tag": "Nameless Priest (blue archive)",
+    "tag": "Nameless Priest (Blue Archive)",
     "display": null,
     "japanese": "無名の司祭"
   },

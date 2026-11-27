@@ -9,7 +9,7 @@
       "baseModel": "SDXL 1.0",
       "stats": {
         "downloadCount": 469027,
-        "thumbsUpCount": 43884,
+        "thumbsUpCount": 43885,
         "thumbsDownCount": 67,
         "commentCount": 124,
         "tippedAmountCount": 12535
@@ -213,7 +213,7 @@
       ],
       "baseModel": "ZImageBase, ZImageTurbo, Flux.1 D, Illustrious, Pony, SDXL 1.0, SD 1.5",
       "stats": {
-        "downloadCount": 316433,
+        "downloadCount": 316439,
         "thumbsUpCount": 16520,
         "thumbsDownCount": 95,
         "commentCount": 159,
@@ -228,7 +228,7 @@
       "tags": ["neon", "lighting", "gothic", "style", "gothic neon", "artist styles"],
       "baseModel": "Anima, Pony",
       "stats": {
-        "downloadCount": 112347,
+        "downloadCount": 112348,
         "thumbsUpCount": 16268,
         "thumbsDownCount": 24,
         "commentCount": 24,
@@ -286,7 +286,7 @@
       ],
       "baseModel": "MOSS Image, Anima, Krea 2, ZImageTurbo, Illustrious, Flux.1 D, Pony",
       "stats": {
-        "downloadCount": 253889,
+        "downloadCount": 253893,
         "thumbsUpCount": 15023,
         "thumbsDownCount": 6,
         "commentCount": 146,
@@ -301,7 +301,7 @@
       "tags": ["anime", "style", "artstyle", "chibi", "cute"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 309385,
+        "downloadCount": 309390,
         "thumbsUpCount": 14256,
         "thumbsDownCount": 1,
         "commentCount": 64,
@@ -345,7 +345,7 @@
       "tags": ["anime", "background"],
       "baseModel": "SD 1.5, Other",
       "stats": {
-        "downloadCount": 99334,
+        "downloadCount": 99335,
         "thumbsUpCount": 13537,
         "thumbsDownCount": 0,
         "commentCount": 40,
@@ -390,7 +390,7 @@
       "tags": ["anime", "concept", "aesthetic", "styles"],
       "baseModel": "MOSS Image, Krea 2, Anima, ZImageTurbo, Flux.2 Klein 4B-base, Illustrious, Qwen, NoobAI, Wan Video 14B t2v, Wan Video 1.3B t2v, Pony",
       "stats": {
-        "downloadCount": 193248,
+        "downloadCount": 193261,
         "thumbsUpCount": 12911,
         "thumbsDownCount": 14,
         "commentCount": 51,
@@ -451,7 +451,7 @@
       "tags": ["anime", "style", "woman", "cute", "girls"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 69288,
+        "downloadCount": 69291,
         "thumbsUpCount": 11270,
         "thumbsDownCount": 4,
         "commentCount": 17,
@@ -506,7 +506,7 @@
       "tags": ["anime", "style", "girls"],
       "baseModel": "NoobAI, Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 96206,
+        "downloadCount": 96210,
         "thumbsUpCount": 11038,
         "thumbsDownCount": 6,
         "commentCount": 26,
@@ -536,7 +536,7 @@
       "tags": ["anime", "landscapes", "pixel art", "pixel", "style", "video game", "pixelart"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 107034,
+        "downloadCount": 107036,
         "thumbsUpCount": 10829,
         "thumbsDownCount": 5,
         "commentCount": 50,
@@ -551,7 +551,7 @@
       "tags": ["concept", "detailed", "enhancer", "extremely detailed", "sliders"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 102367,
+        "downloadCount": 102368,
         "thumbsUpCount": 10651,
         "thumbsDownCount": 16,
         "commentCount": 33,
@@ -578,7 +578,7 @@
       ],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 77431,
+        "downloadCount": 77432,
         "thumbsUpCount": 10599,
         "thumbsDownCount": 4,
         "commentCount": 44,
@@ -688,7 +688,7 @@
       ],
       "baseModel": "Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 109808,
+        "downloadCount": 109809,
         "thumbsUpCount": 10236,
         "thumbsDownCount": 8,
         "commentCount": 55,
@@ -760,7 +760,7 @@
       "tags": ["photorealistic", "style", "amateur", "real"],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 168428,
+        "downloadCount": 168429,
         "thumbsUpCount": 9316,
         "thumbsDownCount": 10,
         "commentCount": 27,
@@ -805,8 +805,8 @@
       "tags": ["concept", "fat", "skinny", "body type"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 78532,
-        "thumbsUpCount": 9034,
+        "downloadCount": 78534,
+        "thumbsUpCount": 9035,
         "thumbsDownCount": 5,
         "commentCount": 51,
         "tippedAmountCount": 1050
@@ -835,7 +835,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 71538,
+        "downloadCount": 71539,
         "thumbsUpCount": 8886,
         "thumbsDownCount": 6,
         "commentCount": 33,
@@ -880,7 +880,7 @@
       "tags": ["anime", "sexy", "style", "shiny skin"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 52612,
+        "downloadCount": 52613,
         "thumbsUpCount": 8605,
         "thumbsDownCount": 4,
         "commentCount": 30,
@@ -935,7 +935,7 @@
       ],
       "baseModel": "Anima, Pony, Krea 2, MiniMax H3, Illustrious, NoobAI, Flux.1 D",
       "stats": {
-        "downloadCount": 118248,
+        "downloadCount": 118251,
         "thumbsUpCount": 8460,
         "thumbsDownCount": 4,
         "commentCount": 56,
@@ -993,7 +993,7 @@
       ],
       "baseModel": "Pony, SDXL 1.0",
       "stats": {
-        "downloadCount": 131926,
+        "downloadCount": 131927,
         "thumbsUpCount": 8192,
         "thumbsDownCount": 5,
         "commentCount": 55,
@@ -1008,7 +1008,7 @@
       "tags": ["lightning", "tool", "sdxl 1,0"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 73017,
+        "downloadCount": 73018,
         "thumbsUpCount": 7831,
         "thumbsDownCount": 60,
         "commentCount": 37,
@@ -1106,7 +1106,7 @@
       ],
       "baseModel": "ZImageBase, ZImageTurbo, Flux.1 D, SDXL 1.0, Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 197944,
+        "downloadCount": 197946,
         "thumbsUpCount": 7649,
         "thumbsDownCount": 19,
         "commentCount": 71,
@@ -1150,7 +1150,7 @@
       ],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 124000,
+        "downloadCount": 124003,
         "thumbsUpCount": 7405,
         "thumbsDownCount": 1,
         "commentCount": 36,
@@ -1214,7 +1214,7 @@
       "tags": ["character", "photorealistic", "woman"],
       "baseModel": "ZImageTurbo, Flux.1 D, SD 1.5",
       "stats": {
-        "downloadCount": 84446,
+        "downloadCount": 84448,
         "thumbsUpCount": 7288,
         "thumbsDownCount": 4,
         "commentCount": 136,
@@ -1272,7 +1272,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 46244,
+        "downloadCount": 46245,
         "thumbsUpCount": 7093,
         "thumbsDownCount": 13,
         "commentCount": 19,
@@ -1304,7 +1304,7 @@
       ],
       "baseModel": "Illustrious, Pony, ZImageTurbo",
       "stats": {
-        "downloadCount": 109725,
+        "downloadCount": 109726,
         "thumbsUpCount": 7029,
         "thumbsDownCount": 9,
         "commentCount": 36,
@@ -1346,7 +1346,7 @@
       "tags": ["ghibli", "scenery", "background"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 88537,
+        "downloadCount": 88538,
         "thumbsUpCount": 6889,
         "thumbsDownCount": 1,
         "commentCount": 19,
@@ -1429,7 +1429,7 @@
       ],
       "baseModel": "ZImageBase, ZImageTurbo, Flux.1 D, SDXL 1.0, Pony, Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 140688,
+        "downloadCount": 140690,
         "thumbsUpCount": 6869,
         "thumbsDownCount": 19,
         "commentCount": 39,
@@ -1444,7 +1444,7 @@
       "tags": ["anime", "photorealistic", "style", "woman", "girls", "realistic", "lora"],
       "baseModel": "Anima, Illustrious, Flux.1 D, Pony",
       "stats": {
-        "downloadCount": 62620,
+        "downloadCount": 62623,
         "thumbsUpCount": 6865,
         "thumbsDownCount": 2,
         "commentCount": 30,
@@ -1459,7 +1459,7 @@
       "tags": ["concept", "ahegao"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 54923,
+        "downloadCount": 54924,
         "thumbsUpCount": 6842,
         "thumbsDownCount": 3,
         "commentCount": 20,
@@ -1515,7 +1515,7 @@
       ],
       "baseModel": "Krea 2, ZImageTurbo, Flux.1 D",
       "stats": {
-        "downloadCount": 238525,
+        "downloadCount": 238531,
         "thumbsUpCount": 6741,
         "thumbsDownCount": 26,
         "commentCount": 103,
@@ -1530,7 +1530,7 @@
       "tags": ["style", "midjourney v5", "midjourney v6"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 90576,
+        "downloadCount": 90577,
         "thumbsUpCount": 6700,
         "thumbsDownCount": 18,
         "commentCount": 59,
@@ -1545,7 +1545,7 @@
       "tags": ["neon", "lighting", "style", "dramatic light", "lighting concept"],
       "baseModel": "Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 64855,
+        "downloadCount": 64856,
         "thumbsUpCount": 6664,
         "thumbsDownCount": 7,
         "commentCount": 32,
@@ -1591,7 +1591,7 @@
       "tags": ["anime", "background", "slider", "shedtheskin", "ponyxl"],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 62070,
+        "downloadCount": 62071,
         "thumbsUpCount": 6539,
         "thumbsDownCount": 12,
         "commentCount": 17,
@@ -1665,7 +1665,7 @@
       "tags": ["pixel art", "style", "pixelart"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 121706,
+        "downloadCount": 121707,
         "thumbsUpCount": 6300,
         "thumbsDownCount": 4,
         "commentCount": 95,
@@ -1695,7 +1695,7 @@
       "tags": ["anime", "style", "flat color", "flat", "no lineart", "wan"],
       "baseModel": "MOSS Image, Anima, ZImageBase, ZImageTurbo, Flux.2 Klein 4B-base, Qwen, Illustrious, Wan Video 14B t2v, NoobAI, Wan Video 2.2 TI2V-5B, Wan Video 1.3B t2v, HiDream, Hunyuan Video",
       "stats": {
-        "downloadCount": 58338,
+        "downloadCount": 58340,
         "thumbsUpCount": 6190,
         "thumbsDownCount": 3,
         "commentCount": 55,
@@ -1740,7 +1740,7 @@
       "tags": ["anime", "action", "dynamic pose", "ponyxl"],
       "baseModel": "Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 48411,
+        "downloadCount": 48414,
         "thumbsUpCount": 6087,
         "thumbsDownCount": 6,
         "commentCount": 21,
@@ -1779,7 +1779,7 @@
       "tags": ["photorealistic", "style", "girls", "realistic", "dramatic"],
       "baseModel": "MOSS Image, Qwen 2.1, Krea 2, Ideogram 4.0, Anima, Flux.2 Klein 9B-base, ZImageBase, ZImageTurbo, Flux.2 D, Chroma, Qwen, Wan Video 14B t2v, Flux.1 D",
       "stats": {
-        "downloadCount": 231071,
+        "downloadCount": 231078,
         "thumbsUpCount": 6018,
         "thumbsDownCount": 12,
         "commentCount": 184,
@@ -1794,7 +1794,7 @@
       "tags": ["dark", "lighting", "women", "brightness", "tool", "slider"],
       "baseModel": "Anima, Illustrious",
       "stats": {
-        "downloadCount": 53100,
+        "downloadCount": 53103,
         "thumbsUpCount": 5970,
         "thumbsDownCount": 4,
         "commentCount": 37,
@@ -1824,7 +1824,7 @@
       "tags": ["anime", "style"],
       "baseModel": "Illustrious, NoobAI, SDXL 1.0, Pony",
       "stats": {
-        "downloadCount": 68389,
+        "downloadCount": 68391,
         "thumbsUpCount": 5940,
         "thumbsDownCount": 6,
         "commentCount": 26,
@@ -1839,7 +1839,7 @@
       "tags": ["sexy", "woman", "face", "doll", "beautiful face"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 262046,
+        "downloadCount": 262047,
         "thumbsUpCount": 5833,
         "thumbsDownCount": 5,
         "commentCount": 69,
@@ -1914,7 +1914,7 @@
       "tags": ["anime", "background", "detail", "lora", "slider", "shedtheskin", "illustriousxl"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 46565,
+        "downloadCount": 46567,
         "thumbsUpCount": 5654,
         "thumbsDownCount": 7,
         "commentCount": 11,
@@ -1988,7 +1988,7 @@
       ],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 56994,
+        "downloadCount": 56995,
         "thumbsUpCount": 5556,
         "thumbsDownCount": 11,
         "commentCount": 28,
@@ -2014,7 +2014,7 @@
       ],
       "baseModel": "Krea 2, Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 54074,
+        "downloadCount": 54076,
         "thumbsUpCount": 5539,
         "thumbsDownCount": 4,
         "commentCount": 31,
@@ -2108,7 +2108,7 @@
       ],
       "baseModel": "Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 56489,
+        "downloadCount": 56490,
         "thumbsUpCount": 5378,
         "thumbsDownCount": 9,
         "commentCount": 22,
@@ -2208,7 +2208,7 @@
       ],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 63319,
+        "downloadCount": 63320,
         "thumbsUpCount": 5299,
         "thumbsDownCount": 10,
         "commentCount": 21,
@@ -2307,8 +2307,8 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 58525,
-        "thumbsUpCount": 5106,
+        "downloadCount": 58527,
+        "thumbsUpCount": 5107,
         "thumbsDownCount": 3,
         "commentCount": 19,
         "tippedAmountCount": 9560
@@ -2419,7 +2419,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 80956,
+        "downloadCount": 80958,
         "thumbsUpCount": 4994,
         "thumbsDownCount": 4,
         "commentCount": 25,
@@ -2449,7 +2449,7 @@
       "tags": ["character", "photorealistic", "beauty"],
       "baseModel": "Krea 2, MOSS Image, Qwen 2.1, Anima, Qwen, Flux.2 Klein 9B-base, ZImageBase, ZImageTurbo, Flux.2 D, Chroma",
       "stats": {
-        "downloadCount": 168329,
+        "downloadCount": 168340,
         "thumbsUpCount": 4930,
         "thumbsDownCount": 7,
         "commentCount": 92,
@@ -2482,7 +2482,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 51207,
+        "downloadCount": 51208,
         "thumbsUpCount": 4921,
         "thumbsDownCount": 4,
         "commentCount": 17,
@@ -2514,8 +2514,8 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 58491,
-        "thumbsUpCount": 4911,
+        "downloadCount": 58492,
+        "thumbsUpCount": 4912,
         "thumbsDownCount": 3,
         "commentCount": 17,
         "tippedAmountCount": 110
@@ -2529,7 +2529,7 @@
       "tags": ["anime", "aesthetic", "style", "painting"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 29747,
+        "downloadCount": 29748,
         "thumbsUpCount": 4845,
         "thumbsDownCount": 3,
         "commentCount": 10,
@@ -2568,7 +2568,7 @@
       ],
       "baseModel": "Pony, SD 1.5",
       "stats": {
-        "downloadCount": 38814,
+        "downloadCount": 38815,
         "thumbsUpCount": 4792,
         "thumbsDownCount": 0,
         "commentCount": 23,
@@ -2647,7 +2647,7 @@
       "tags": ["concept", "detailer", "illustrious"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 39761,
+        "downloadCount": 39763,
         "thumbsUpCount": 4667,
         "thumbsDownCount": 6,
         "commentCount": 13,
@@ -2717,7 +2717,7 @@
       "tags": ["base model"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 40754,
+        "downloadCount": 40757,
         "thumbsUpCount": 4586,
         "thumbsDownCount": 4,
         "commentCount": 29,
@@ -2802,7 +2802,7 @@
       ],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 34239,
+        "downloadCount": 34240,
         "thumbsUpCount": 4559,
         "thumbsDownCount": 3,
         "commentCount": 8,
@@ -2832,7 +2832,7 @@
       "tags": ["western art", "style", "woman", "man", "style lora"],
       "baseModel": "MOSS Image, Krea 2, Anima, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 37671,
+        "downloadCount": 37672,
         "thumbsUpCount": 4515,
         "thumbsDownCount": 5,
         "commentCount": 20,
@@ -2855,7 +2855,7 @@
       ],
       "baseModel": "Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 46964,
+        "downloadCount": 46965,
         "thumbsUpCount": 4472,
         "thumbsDownCount": 6,
         "commentCount": 49,
@@ -2900,7 +2900,7 @@
       "tags": ["anime", "character"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 38634,
+        "downloadCount": 38635,
         "thumbsUpCount": 4434,
         "thumbsDownCount": 1,
         "commentCount": 43,
@@ -2956,7 +2956,7 @@
       "tags": ["sexy", "concept", "narrow waist", "wide hips", "woman", "body shapes"],
       "baseModel": "Flux.1 D, Pony, SDXL 1.0, SD 1.5",
       "stats": {
-        "downloadCount": 63088,
+        "downloadCount": 63089,
         "thumbsUpCount": 4406,
         "thumbsDownCount": 4,
         "commentCount": 21,
@@ -3013,10 +3013,10 @@
       ],
       "baseModel": "Krea 2, Anima, Illustrious",
       "stats": {
-        "downloadCount": 43931,
-        "thumbsUpCount": 4357,
+        "downloadCount": 43935,
+        "thumbsUpCount": 4359,
         "thumbsDownCount": 3,
-        "commentCount": 115,
+        "commentCount": 116,
         "tippedAmountCount": 1430
       }
     },
@@ -3102,7 +3102,7 @@
       "tags": ["anime", "ecchi", "style", "2d", "artstyle", "hentai"],
       "baseModel": "Anima, NoobAI, Illustrious, SDXL 1.0",
       "stats": {
-        "downloadCount": 78063,
+        "downloadCount": 78064,
         "thumbsUpCount": 4333,
         "thumbsDownCount": 3,
         "commentCount": 64,
@@ -3138,7 +3138,7 @@
       ],
       "baseModel": "ZImageTurbo, Flux.1 D, SDXL 1.0, Pony, Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 80877,
+        "downloadCount": 80878,
         "thumbsUpCount": 4286,
         "thumbsDownCount": 8,
         "commentCount": 31,
@@ -3162,7 +3162,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 77461,
+        "downloadCount": 77462,
         "thumbsUpCount": 4280,
         "thumbsDownCount": 4,
         "commentCount": 23,
@@ -3192,7 +3192,7 @@
       "tags": ["photorealistic", "style", "photorealism", "realistic", "amateur photography"],
       "baseModel": "ZImageBase, ZImageTurbo, Qwen, Flux.1 D",
       "stats": {
-        "downloadCount": 86207,
+        "downloadCount": 86208,
         "thumbsUpCount": 4269,
         "thumbsDownCount": 12,
         "commentCount": 183,
@@ -3265,7 +3265,7 @@
       "baseModel": "SDXL 1.0, SD 1.5",
       "stats": {
         "downloadCount": 79141,
-        "thumbsUpCount": 4237,
+        "thumbsUpCount": 4236,
         "thumbsDownCount": 16,
         "commentCount": 102,
         "tippedAmountCount": 1821
@@ -3324,7 +3324,7 @@
       ],
       "baseModel": "Krea 2 Turbo, Anima, Illustrious",
       "stats": {
-        "downloadCount": 32749,
+        "downloadCount": 32750,
         "thumbsUpCount": 4199,
         "thumbsDownCount": 2,
         "commentCount": 19,
@@ -3407,7 +3407,7 @@
       ],
       "baseModel": "Pony, SDXL 1.0",
       "stats": {
-        "downloadCount": 93515,
+        "downloadCount": 93516,
         "thumbsUpCount": 4167,
         "thumbsDownCount": 3,
         "commentCount": 26,
@@ -3845,7 +3845,7 @@
       "tags": ["style", "artstyle", "flatline"],
       "baseModel": "Anima, Illustrious",
       "stats": {
-        "downloadCount": 23619,
+        "downloadCount": 23620,
         "thumbsUpCount": 3849,
         "thumbsDownCount": 1,
         "commentCount": 20,
@@ -3905,7 +3905,7 @@
       "tags": ["oral", "cunnilingus", "pov", "poses", "woman", "sex", "masturbation", "female pov"],
       "baseModel": "Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 48068,
+        "downloadCount": 48069,
         "thumbsUpCount": 3803,
         "thumbsDownCount": 7,
         "commentCount": 25,
@@ -3964,7 +3964,7 @@
       ],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 31334,
+        "downloadCount": 31335,
         "thumbsUpCount": 3737,
         "thumbsDownCount": 8,
         "commentCount": 49,
@@ -4008,7 +4008,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 114331,
+        "downloadCount": 114334,
         "thumbsUpCount": 3723,
         "thumbsDownCount": 0,
         "commentCount": 32,
@@ -4328,7 +4328,7 @@
       "baseModel": "SDXL 1.0",
       "stats": {
         "downloadCount": 469027,
-        "thumbsUpCount": 43884,
+        "thumbsUpCount": 43885,
         "thumbsDownCount": 67,
         "commentCount": 124,
         "tippedAmountCount": 12535
@@ -4404,7 +4404,7 @@
       ],
       "baseModel": "ZImageBase, ZImageTurbo, Flux.1 D, Illustrious, Pony, SDXL 1.0, SD 1.5",
       "stats": {
-        "downloadCount": 316433,
+        "downloadCount": 316439,
         "thumbsUpCount": 16520,
         "thumbsDownCount": 95,
         "commentCount": 159,
@@ -4419,7 +4419,7 @@
       "tags": ["anime", "style", "artstyle", "chibi", "cute"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 309385,
+        "downloadCount": 309390,
         "thumbsUpCount": 14256,
         "thumbsDownCount": 1,
         "commentCount": 64,
@@ -4449,7 +4449,7 @@
       "tags": ["sexy", "woman", "face", "doll", "beautiful face"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 262046,
+        "downloadCount": 262047,
         "thumbsUpCount": 5833,
         "thumbsDownCount": 5,
         "commentCount": 69,
@@ -4477,7 +4477,7 @@
       ],
       "baseModel": "MOSS Image, Anima, Krea 2, ZImageTurbo, Illustrious, Flux.1 D, Pony",
       "stats": {
-        "downloadCount": 253889,
+        "downloadCount": 253893,
         "thumbsUpCount": 15023,
         "thumbsDownCount": 6,
         "commentCount": 146,
@@ -4507,7 +4507,7 @@
       ],
       "baseModel": "Krea 2, ZImageTurbo, Flux.1 D",
       "stats": {
-        "downloadCount": 238525,
+        "downloadCount": 238531,
         "thumbsUpCount": 6741,
         "thumbsDownCount": 26,
         "commentCount": 103,
@@ -4537,7 +4537,7 @@
       "tags": ["photorealistic", "style", "girls", "realistic", "dramatic"],
       "baseModel": "MOSS Image, Qwen 2.1, Krea 2, Ideogram 4.0, Anima, Flux.2 Klein 9B-base, ZImageBase, ZImageTurbo, Flux.2 D, Chroma, Qwen, Wan Video 14B t2v, Flux.1 D",
       "stats": {
-        "downloadCount": 231071,
+        "downloadCount": 231078,
         "thumbsUpCount": 6018,
         "thumbsDownCount": 12,
         "commentCount": 184,
@@ -4708,7 +4708,7 @@
       ],
       "baseModel": "ZImageBase, ZImageTurbo, Flux.1 D, SDXL 1.0, Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 197944,
+        "downloadCount": 197946,
         "thumbsUpCount": 7649,
         "thumbsDownCount": 19,
         "commentCount": 71,
@@ -4723,7 +4723,7 @@
       "tags": ["anime", "concept", "aesthetic", "styles"],
       "baseModel": "MOSS Image, Krea 2, Anima, ZImageTurbo, Flux.2 Klein 4B-base, Illustrious, Qwen, NoobAI, Wan Video 14B t2v, Wan Video 1.3B t2v, Pony",
       "stats": {
-        "downloadCount": 193248,
+        "downloadCount": 193261,
         "thumbsUpCount": 12911,
         "thumbsDownCount": 14,
         "commentCount": 51,
@@ -4738,7 +4738,7 @@
       "tags": ["photorealistic", "style", "amateur", "real"],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 168428,
+        "downloadCount": 168429,
         "thumbsUpCount": 9316,
         "thumbsDownCount": 10,
         "commentCount": 27,
@@ -4753,7 +4753,7 @@
       "tags": ["character", "photorealistic", "beauty"],
       "baseModel": "Krea 2, MOSS Image, Qwen 2.1, Anima, Qwen, Flux.2 Klein 9B-base, ZImageBase, ZImageTurbo, Flux.2 D, Chroma",
       "stats": {
-        "downloadCount": 168329,
+        "downloadCount": 168340,
         "thumbsUpCount": 4930,
         "thumbsDownCount": 7,
         "commentCount": 92,
@@ -4896,7 +4896,7 @@
       ],
       "baseModel": "ZImageBase, ZImageTurbo, Flux.1 D, SDXL 1.0, Pony, Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 140688,
+        "downloadCount": 140690,
         "thumbsUpCount": 6869,
         "thumbsDownCount": 19,
         "commentCount": 39,
@@ -4939,7 +4939,7 @@
       ],
       "baseModel": "Pony, SDXL 1.0",
       "stats": {
-        "downloadCount": 131926,
+        "downloadCount": 131927,
         "thumbsUpCount": 8192,
         "thumbsDownCount": 5,
         "commentCount": 55,
@@ -5047,7 +5047,7 @@
       ],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 124000,
+        "downloadCount": 124003,
         "thumbsUpCount": 7405,
         "thumbsDownCount": 1,
         "commentCount": 36,
@@ -5062,7 +5062,7 @@
       "tags": ["pixel art", "style", "pixelart"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 121706,
+        "downloadCount": 121707,
         "thumbsUpCount": 6300,
         "thumbsDownCount": 4,
         "commentCount": 95,
@@ -5114,7 +5114,7 @@
       ],
       "baseModel": "Anima, Pony, Krea 2, MiniMax H3, Illustrious, NoobAI, Flux.1 D",
       "stats": {
-        "downloadCount": 118248,
+        "downloadCount": 118251,
         "thumbsUpCount": 8460,
         "thumbsDownCount": 4,
         "commentCount": 56,
@@ -5158,7 +5158,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 114331,
+        "downloadCount": 114334,
         "thumbsUpCount": 3723,
         "thumbsDownCount": 0,
         "commentCount": 32,
@@ -5173,7 +5173,7 @@
       "tags": ["neon", "lighting", "gothic", "style", "gothic neon", "artist styles"],
       "baseModel": "Anima, Pony",
       "stats": {
-        "downloadCount": 112347,
+        "downloadCount": 112348,
         "thumbsUpCount": 16268,
         "thumbsDownCount": 24,
         "commentCount": 24,
@@ -5229,7 +5229,7 @@
       ],
       "baseModel": "Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 109808,
+        "downloadCount": 109809,
         "thumbsUpCount": 10236,
         "thumbsDownCount": 8,
         "commentCount": 55,
@@ -5261,7 +5261,7 @@
       ],
       "baseModel": "Illustrious, Pony, ZImageTurbo",
       "stats": {
-        "downloadCount": 109725,
+        "downloadCount": 109726,
         "thumbsUpCount": 7029,
         "thumbsDownCount": 9,
         "commentCount": 36,
@@ -5306,7 +5306,7 @@
       "tags": ["anime", "landscapes", "pixel art", "pixel", "style", "video game", "pixelart"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 107034,
+        "downloadCount": 107036,
         "thumbsUpCount": 10829,
         "thumbsDownCount": 5,
         "commentCount": 50,
@@ -5352,7 +5352,7 @@
       "tags": ["concept", "detailed", "enhancer", "extremely detailed", "sliders"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 102367,
+        "downloadCount": 102368,
         "thumbsUpCount": 10651,
         "thumbsDownCount": 16,
         "commentCount": 33,
@@ -5407,7 +5407,7 @@
       "tags": ["anime", "background"],
       "baseModel": "SD 1.5, Other",
       "stats": {
-        "downloadCount": 99334,
+        "downloadCount": 99335,
         "thumbsUpCount": 13537,
         "thumbsDownCount": 0,
         "commentCount": 40,
@@ -5480,7 +5480,7 @@
       "tags": ["anime", "style", "girls"],
       "baseModel": "NoobAI, Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 96206,
+        "downloadCount": 96210,
         "thumbsUpCount": 11038,
         "thumbsDownCount": 6,
         "commentCount": 26,
@@ -5509,7 +5509,7 @@
       ],
       "baseModel": "Pony, SDXL 1.0",
       "stats": {
-        "downloadCount": 93515,
+        "downloadCount": 93516,
         "thumbsUpCount": 4167,
         "thumbsDownCount": 3,
         "commentCount": 26,
@@ -5539,7 +5539,7 @@
       "tags": ["style", "midjourney v5", "midjourney v6"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 90576,
+        "downloadCount": 90577,
         "thumbsUpCount": 6700,
         "thumbsDownCount": 18,
         "commentCount": 59,
@@ -5569,7 +5569,7 @@
       "tags": ["ghibli", "scenery", "background"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 88537,
+        "downloadCount": 88538,
         "thumbsUpCount": 6889,
         "thumbsDownCount": 1,
         "commentCount": 19,
@@ -5599,7 +5599,7 @@
       "tags": ["photorealistic", "style", "photorealism", "realistic", "amateur photography"],
       "baseModel": "ZImageBase, ZImageTurbo, Qwen, Flux.1 D",
       "stats": {
-        "downloadCount": 86207,
+        "downloadCount": 86208,
         "thumbsUpCount": 4269,
         "thumbsDownCount": 12,
         "commentCount": 183,
@@ -5614,7 +5614,7 @@
       "tags": ["anime", "base model", "turbo", "distill"],
       "baseModel": "Anima",
       "stats": {
-        "downloadCount": 86199,
+        "downloadCount": 86202,
         "thumbsUpCount": 3181,
         "thumbsDownCount": 2,
         "commentCount": 91,
@@ -5644,7 +5644,7 @@
       "tags": ["character", "photorealistic", "woman"],
       "baseModel": "ZImageTurbo, Flux.1 D, SD 1.5",
       "stats": {
-        "downloadCount": 84446,
+        "downloadCount": 84448,
         "thumbsUpCount": 7288,
         "thumbsDownCount": 4,
         "commentCount": 136,
@@ -5671,7 +5671,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 80956,
+        "downloadCount": 80958,
         "thumbsUpCount": 4994,
         "thumbsDownCount": 4,
         "commentCount": 25,
@@ -5707,7 +5707,7 @@
       ],
       "baseModel": "ZImageTurbo, Flux.1 D, SDXL 1.0, Pony, Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 80877,
+        "downloadCount": 80878,
         "thumbsUpCount": 4286,
         "thumbsDownCount": 8,
         "commentCount": 31,
@@ -5722,7 +5722,7 @@
       "tags": ["character", "woman", "game character", "girls", "video game", "characters"],
       "baseModel": "Krea 2, Pony",
       "stats": {
-        "downloadCount": 79693,
+        "downloadCount": 79694,
         "thumbsUpCount": 1694,
         "thumbsDownCount": 4,
         "commentCount": 79,
@@ -5738,7 +5738,7 @@
       "baseModel": "SDXL 1.0, SD 1.5",
       "stats": {
         "downloadCount": 79141,
-        "thumbsUpCount": 4237,
+        "thumbsUpCount": 4236,
         "thumbsDownCount": 16,
         "commentCount": 102,
         "tippedAmountCount": 1821
@@ -5752,8 +5752,8 @@
       "tags": ["concept", "fat", "skinny", "body type"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 78532,
-        "thumbsUpCount": 9034,
+        "downloadCount": 78534,
+        "thumbsUpCount": 9035,
         "thumbsDownCount": 5,
         "commentCount": 51,
         "tippedAmountCount": 1050
@@ -5767,7 +5767,7 @@
       "tags": ["anime", "ecchi", "style", "2d", "artstyle", "hentai"],
       "baseModel": "Anima, NoobAI, Illustrious, SDXL 1.0",
       "stats": {
-        "downloadCount": 78063,
+        "downloadCount": 78064,
         "thumbsUpCount": 4333,
         "thumbsDownCount": 3,
         "commentCount": 64,
@@ -5806,7 +5806,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 77461,
+        "downloadCount": 77462,
         "thumbsUpCount": 4280,
         "thumbsDownCount": 4,
         "commentCount": 23,
@@ -5833,7 +5833,7 @@
       ],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 77431,
+        "downloadCount": 77432,
         "thumbsUpCount": 10599,
         "thumbsDownCount": 4,
         "commentCount": 44,
@@ -5887,7 +5887,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 76264,
+        "downloadCount": 76265,
         "thumbsUpCount": 3266,
         "thumbsDownCount": 7,
         "commentCount": 37,
@@ -5947,7 +5947,7 @@
       "tags": ["lightning", "tool", "sdxl 1,0"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 73017,
+        "downloadCount": 73018,
         "thumbsUpCount": 7831,
         "thumbsDownCount": 60,
         "commentCount": 37,
@@ -5977,7 +5977,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 71538,
+        "downloadCount": 71539,
         "thumbsUpCount": 8886,
         "thumbsDownCount": 6,
         "commentCount": 33,
@@ -6077,7 +6077,7 @@
       "tags": ["anime", "style", "woman", "cute", "girls"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 69288,
+        "downloadCount": 69291,
         "thumbsUpCount": 11270,
         "thumbsDownCount": 4,
         "commentCount": 17,
@@ -6092,7 +6092,7 @@
       "tags": ["anime", "style"],
       "baseModel": "Illustrious, NoobAI, SDXL 1.0, Pony",
       "stats": {
-        "downloadCount": 68389,
+        "downloadCount": 68391,
         "thumbsUpCount": 5940,
         "thumbsDownCount": 6,
         "commentCount": 26,
@@ -6196,7 +6196,7 @@
       "tags": ["hyper", "tool", "lora", "turbo", "speed", "lcm", "dmd2"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 65055,
+        "downloadCount": 65056,
         "thumbsUpCount": 2389,
         "thumbsDownCount": 3,
         "commentCount": 50,
@@ -6226,7 +6226,7 @@
       "tags": ["neon", "lighting", "style", "dramatic light", "lighting concept"],
       "baseModel": "Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 64855,
+        "downloadCount": 64856,
         "thumbsUpCount": 6664,
         "thumbsDownCount": 7,
         "commentCount": 32,
@@ -6331,7 +6331,7 @@
       ],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 63319,
+        "downloadCount": 63320,
         "thumbsUpCount": 5299,
         "thumbsDownCount": 10,
         "commentCount": 21,
@@ -6346,7 +6346,7 @@
       "tags": ["sexy", "concept", "narrow waist", "wide hips", "woman", "body shapes"],
       "baseModel": "Flux.1 D, Pony, SDXL 1.0, SD 1.5",
       "stats": {
-        "downloadCount": 63088,
+        "downloadCount": 63089,
         "thumbsUpCount": 4406,
         "thumbsDownCount": 4,
         "commentCount": 21,
@@ -6361,7 +6361,7 @@
       "tags": ["anime", "photorealistic", "style", "woman", "girls", "realistic", "lora"],
       "baseModel": "Anima, Illustrious, Flux.1 D, Pony",
       "stats": {
-        "downloadCount": 62620,
+        "downloadCount": 62623,
         "thumbsUpCount": 6865,
         "thumbsDownCount": 2,
         "commentCount": 30,
@@ -6376,7 +6376,7 @@
       "tags": ["anime", "background", "slider", "shedtheskin", "ponyxl"],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 62070,
+        "downloadCount": 62071,
         "thumbsUpCount": 6539,
         "thumbsDownCount": 12,
         "commentCount": 17,
@@ -6406,7 +6406,7 @@
       "tags": ["base model", "turbo", "h3", "minimax h3"],
       "baseModel": "MiniMax H3",
       "stats": {
-        "downloadCount": 61867,
+        "downloadCount": 61870,
         "thumbsUpCount": 1415,
         "thumbsDownCount": 0,
         "commentCount": 114,
@@ -6506,7 +6506,7 @@
       ],
       "baseModel": "MOSS Image, Krea 2, ZImageTurbo, Qwen",
       "stats": {
-        "downloadCount": 59127,
+        "downloadCount": 59131,
         "thumbsUpCount": 2381,
         "thumbsDownCount": 8,
         "commentCount": 102,
@@ -6551,7 +6551,7 @@
       "tags": ["realism", "style", "photography", "realistic", "klein"],
       "baseModel": "Krea 2 Turbo, MOSS Image, Krea 2, Flux.2 Klein 9B",
       "stats": {
-        "downloadCount": 58591,
+        "downloadCount": 58595,
         "thumbsUpCount": 1649,
         "thumbsDownCount": 2,
         "commentCount": 48,
@@ -6581,8 +6581,8 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 58525,
-        "thumbsUpCount": 5106,
+        "downloadCount": 58527,
+        "thumbsUpCount": 5107,
         "thumbsDownCount": 3,
         "commentCount": 19,
         "tippedAmountCount": 9560
@@ -6613,8 +6613,8 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 58491,
-        "thumbsUpCount": 4911,
+        "downloadCount": 58492,
+        "thumbsUpCount": 4912,
         "thumbsDownCount": 3,
         "commentCount": 17,
         "tippedAmountCount": 110
@@ -6628,7 +6628,7 @@
       "tags": ["anime", "style", "flat color", "flat", "no lineart", "wan"],
       "baseModel": "MOSS Image, Anima, ZImageBase, ZImageTurbo, Flux.2 Klein 4B-base, Qwen, Illustrious, Wan Video 14B t2v, NoobAI, Wan Video 2.2 TI2V-5B, Wan Video 1.3B t2v, HiDream, Hunyuan Video",
       "stats": {
-        "downloadCount": 58338,
+        "downloadCount": 58340,
         "thumbsUpCount": 6190,
         "thumbsDownCount": 3,
         "commentCount": 55,
@@ -6690,7 +6690,7 @@
       ],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 56994,
+        "downloadCount": 56995,
         "thumbsUpCount": 5556,
         "thumbsDownCount": 11,
         "commentCount": 28,
@@ -6795,7 +6795,7 @@
       ],
       "baseModel": "Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 56489,
+        "downloadCount": 56490,
         "thumbsUpCount": 5378,
         "thumbsDownCount": 9,
         "commentCount": 22,
@@ -6889,7 +6889,7 @@
       "tags": ["concept", "ahegao"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 54923,
+        "downloadCount": 54924,
         "thumbsUpCount": 6842,
         "thumbsDownCount": 3,
         "commentCount": 20,
@@ -7004,7 +7004,7 @@
       ],
       "baseModel": "Krea 2, Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 54074,
+        "downloadCount": 54076,
         "thumbsUpCount": 5539,
         "thumbsDownCount": 4,
         "commentCount": 31,
@@ -7019,7 +7019,7 @@
       "tags": ["dark", "lighting", "women", "brightness", "tool", "slider"],
       "baseModel": "Anima, Illustrious",
       "stats": {
-        "downloadCount": 53100,
+        "downloadCount": 53103,
         "thumbsUpCount": 5970,
         "thumbsDownCount": 4,
         "commentCount": 37,
@@ -7064,7 +7064,7 @@
       "tags": ["anime", "sexy", "style", "shiny skin"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 52612,
+        "downloadCount": 52613,
         "thumbsUpCount": 8605,
         "thumbsDownCount": 4,
         "commentCount": 30,
@@ -7079,7 +7079,7 @@
       "tags": ["anime", "style"],
       "baseModel": "Anima",
       "stats": {
-        "downloadCount": 51746,
+        "downloadCount": 51750,
         "thumbsUpCount": 2650,
         "thumbsDownCount": 1,
         "commentCount": 23,
@@ -7127,7 +7127,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 51207,
+        "downloadCount": 51208,
         "thumbsUpCount": 4921,
         "thumbsDownCount": 4,
         "commentCount": 17,
@@ -7225,7 +7225,7 @@
       "tags": ["anime", "action", "dynamic pose", "ponyxl"],
       "baseModel": "Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 48411,
+        "downloadCount": 48414,
         "thumbsUpCount": 6087,
         "thumbsDownCount": 6,
         "commentCount": 21,
@@ -7240,7 +7240,7 @@
       "tags": ["tools", "tool", "sdxl 1,0"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 48365,
+        "downloadCount": 48366,
         "thumbsUpCount": 2726,
         "thumbsDownCount": 2,
         "commentCount": 38,
@@ -7255,7 +7255,7 @@
       "tags": ["midjourney", "niji", "style", "midjourney v6", "arsmjstyle"],
       "baseModel": "MiniMax H3, MOSS Image, Krea 2, Qwen 2.1, Anima, Other, Flux.2 Klein 9B, Flux.2 Klein 4B, ZImageBase, ZImageTurbo, Ernie, Wan Video 2.2 T2V-A14B, Qwen, Chroma, Flux.1 D, Illustrious, Pony, SDXL 1.0, SD 1.5",
       "stats": {
-        "downloadCount": 48089,
+        "downloadCount": 48092,
         "thumbsUpCount": 3558,
         "thumbsDownCount": 3,
         "commentCount": 34,
@@ -7270,7 +7270,7 @@
       "tags": ["oral", "cunnilingus", "pov", "poses", "woman", "sex", "masturbation", "female pov"],
       "baseModel": "Anima, Illustrious, Pony",
       "stats": {
-        "downloadCount": 48068,
+        "downloadCount": 48069,
         "thumbsUpCount": 3803,
         "thumbsDownCount": 7,
         "commentCount": 25,
@@ -7392,7 +7392,7 @@
       "tags": ["poses", "woman", "photorealism", "detail", "hand"],
       "baseModel": "Flux.1 D, SDXL 1.0",
       "stats": {
-        "downloadCount": 47130,
+        "downloadCount": 47131,
         "thumbsUpCount": 3053,
         "thumbsDownCount": 9,
         "commentCount": 14,
@@ -7415,7 +7415,7 @@
       ],
       "baseModel": "Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 46964,
+        "downloadCount": 46965,
         "thumbsUpCount": 4472,
         "thumbsDownCount": 6,
         "commentCount": 49,
@@ -7430,7 +7430,7 @@
       "tags": ["anime", "background", "detail", "lora", "slider", "shedtheskin", "illustriousxl"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 46565,
+        "downloadCount": 46567,
         "thumbsUpCount": 5654,
         "thumbsDownCount": 7,
         "commentCount": 11,
@@ -7469,7 +7469,7 @@
       ],
       "baseModel": "Pony",
       "stats": {
-        "downloadCount": 46244,
+        "downloadCount": 46245,
         "thumbsUpCount": 7093,
         "thumbsDownCount": 13,
         "commentCount": 19,
@@ -7514,7 +7514,7 @@
       "tags": ["hyperrealism", "style", "instagram", "wan2.2"],
       "baseModel": "Wan Video 2.2 T2V-A14B, Wan Video 14B t2v",
       "stats": {
-        "downloadCount": 45590,
+        "downloadCount": 45591,
         "thumbsUpCount": 2418,
         "thumbsDownCount": 6,
         "commentCount": 131,
@@ -7605,7 +7605,7 @@
       ],
       "baseModel": "Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 44399,
+        "downloadCount": 44400,
         "thumbsUpCount": 2825,
         "thumbsDownCount": 2,
         "commentCount": 17,
@@ -7632,10 +7632,10 @@
       ],
       "baseModel": "Krea 2, Anima, Illustrious",
       "stats": {
-        "downloadCount": 43931,
-        "thumbsUpCount": 4357,
+        "downloadCount": 43935,
+        "thumbsUpCount": 4359,
         "thumbsDownCount": 3,
-        "commentCount": 115,
+        "commentCount": 116,
         "tippedAmountCount": 1430
       }
     },
@@ -7692,7 +7692,7 @@
       "tags": ["concept", "detail", "enhancer"],
       "baseModel": "Anima",
       "stats": {
-        "downloadCount": 43151,
+        "downloadCount": 43155,
         "thumbsUpCount": 1870,
         "thumbsDownCount": 0,
         "commentCount": 11,
@@ -7791,7 +7791,7 @@
       "tags": ["vintage", "vhs", "old", "2000s", "style", "90s", "tape", "crt"],
       "baseModel": "MOSS Image, Qwen 2.1, Krea 2, ZImageTurbo, Qwen, Flux.1 D",
       "stats": {
-        "downloadCount": 42003,
+        "downloadCount": 42004,
         "thumbsUpCount": 2696,
         "thumbsDownCount": 2,
         "commentCount": 47,
@@ -7836,7 +7836,7 @@
       "tags": ["img2img", "tool", "editing", "identity"],
       "baseModel": "Krea 2",
       "stats": {
-        "downloadCount": 40918,
+        "downloadCount": 40921,
         "thumbsUpCount": 1644,
         "thumbsDownCount": 3,
         "commentCount": 206,
@@ -7905,7 +7905,7 @@
       "tags": ["base model"],
       "baseModel": "SDXL 1.0",
       "stats": {
-        "downloadCount": 40754,
+        "downloadCount": 40757,
         "thumbsUpCount": 4586,
         "thumbsDownCount": 4,
         "commentCount": 29,
@@ -8016,7 +8016,7 @@
       "tags": ["concept", "detailer", "illustrious"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 39761,
+        "downloadCount": 39763,
         "thumbsUpCount": 4667,
         "thumbsDownCount": 6,
         "commentCount": 13,
@@ -8046,8 +8046,8 @@
       "tags": ["anime", "niji", "style", "semi-realistic"],
       "baseModel": "Krea 2, MOSS Image, Anima, Illustrious",
       "stats": {
-        "downloadCount": 39597,
-        "thumbsUpCount": 2030,
+        "downloadCount": 39600,
+        "thumbsUpCount": 2031,
         "thumbsDownCount": 1,
         "commentCount": 21,
         "tippedAmountCount": 9176
@@ -8191,7 +8191,7 @@
       "tags": ["butt", "tool", "thigh", "slider", "loraholic"],
       "baseModel": "Krea 2, ZImageTurbo",
       "stats": {
-        "downloadCount": 38961,
+        "downloadCount": 38964,
         "thumbsUpCount": 1635,
         "thumbsDownCount": 0,
         "commentCount": 67,
@@ -8230,7 +8230,7 @@
       ],
       "baseModel": "Pony, SD 1.5",
       "stats": {
-        "downloadCount": 38814,
+        "downloadCount": 38815,
         "thumbsUpCount": 4792,
         "thumbsDownCount": 0,
         "commentCount": 23,
@@ -8245,7 +8245,7 @@
       "tags": ["anime", "character"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 38634,
+        "downloadCount": 38635,
         "thumbsUpCount": 4434,
         "thumbsDownCount": 1,
         "commentCount": 43,
@@ -8348,6 +8348,21 @@
       }
     },
     {
+      "id": 3006599,
+      "name": "Moss Image Turbo LoRas",
+      "type": "LORA",
+      "description": "<p><em>I'll be uploading different Moss Image Turbo LoRAs I use here and crediting the original creators. Workflows are embedded into each example image.</em><br /></p><h3 id=\"included-loras\"><strong>Included LoRAs</strong></h3><ul><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/MOSS-Image-SFT-8-steps-dmd\">lodestones/MOSS-Image-SFT-8-steps-dmd</a> (v0.1 &amp; Latest)</p></li><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/MOSS-Image-Base-8-steps-dmd\">lodestones/MOSS-Image-Base-8-steps-dmd</a> (v0.1)</p></li><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/Kromoss\">lodestones/Kromoss 8-steps-dmd2-lora</a></p></li><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/akhaliq/MOSS-Image-SFT-4-steps\">akhaliq/MOSS-Image-SFT-4-steps</a> (v2.0)</p></li><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA\">lvladikov/MOSS-SFT-Distill-4step-LoRA </a>v1+v2 \"<em>Normal\" scheduler matches recommended manual sigmas.</em></p></li><li><p><span style=\"color:rgb(34, 139, 230)\">moss_image_sft_4stepakhaliq-4steplvladikov_merge.safetensors</span>: MOSS_Image_SFT_4_steps_v2 merged with MOSS-SFT-Distill-4step</p></li></ul><p><br /><strong>Intended Use:</strong></p><ul><li><p><strong>SFT 8-step:</strong> Trained for MOSS-Image-SFT, but can also be used on Base.</p></li><li><p><strong>Base 8-step:</strong> Trained for MOSS-Image-Base.</p></li><li><p><strong>Base 8-step DMD2 (from the Kromoss repo):</strong> Distilled from MOSS-Image-Base, then refined with a DMD2 GAN stage against real images. Works on Base, SFT and Kromoss. Gives slightly more contrast and detail than the plain DMD version, and is the creator’s recommended pick.</p></li><li><p><strong>SFT 4-step v2:</strong> Trained for MOSS-Image-SFT. Euler-native, so it runs on the stock sampler, also can be used on Base.</p></li><li><p><strong>SFT Distill 4step: </strong>Trained for MOSS-Image-SFT. eDMD + LADD - distribution matching with an endpoint critic (eDMD) against the 50-step teacher, plus a small LADD-style adversarial critic that compares the student's pictures with the teacher's and with about 8,000 real photo crops, so texture is anchored to real photographs as well as to the teacher. (lvladikov)</p></li><li><p>MOSS_Image_SFT_4_steps merge: Combining the vivid output of lvladikov's 4-step LoRA with akhaliq 4-step LoRA anatomy fidelity.</p></li></ul><h3 id=\"recommended-settings\">Recommended Settings</h3><p><strong>Steps:</strong></p><ul><li><p>8-step LoRAs (including DMD2): 8 steps. The Base and DMD2 versions also work at 4.</p></li><li><p>4-step LoRA (SFT 4-step v2): 4 steps up to 1024×1024, 6 steps around 1536 wide, 8 steps at 2048×2048. At 4 steps above 1024², images look hazy.</p></li><li><p></p></li></ul><p><strong>CFG:</strong> 1.0 (designed to run without CFG)</p><p>Sampler: Euler (flow-matching), shift 5</p><p>LoRA Strength:</p><ul><li><p><code>moss_image_sft_8_steps_dmd_v0.1</code>: 1.0</p></li><li><p><code>moss_image_sft_8_steps_dmd_Latest</code>: 0.7</p></li><li><p><code>moss_image_base_8_steps_dmd_v0.1</code>: 1.0</p></li><li><p><code>moss_image_base_8_steps_dmd2_v0.1</code>: 1.0</p></li><li><p><code>moss_image_sft_4step_v2.0</code>: 1.0</p></li><li><p><code>moss_sft_4step_rank_64_lora_comfyui</code> : 1.0 euler/er_sde \\ <strong>Normal </strong><em>(matches recommended manual sigmas)</em></p></li><li><p><code>moss_image_sft_4stepakhaliq-4steplvladikov_merge.safetensors</code> : 0.8-1.0 Normal scheduler</p></li></ul><p>Use one turbo LoRA at a time.</p><h3 id=\"disclaimer-and-attribution\">Disclaimer &amp; Attribution</h3><p>I did not train, distill, or create the original Turbo/DMD LoRA weights. This model page provides modified compatibility versions / repackaged safetensors intended to let compatible LoRA adapters load seamlessly with ComfyUI’s built-in LoRA loader.</p><p>Original Creators:</p><ul><li><p>Full credit goes to <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones\">lodestones</a> for the <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/MOSS-Image-SFT-8-steps-dmd\">MOSS-Image-SFT-8-steps-dmd</a> and <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/MOSS-Image-Base-8-steps-dmd\">MOSS-Image-Base-8-steps-dmd</a> distillations, and the 8-steps-dmd2 LoRA from <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/Kromoss\">Kromoss</a>.</p></li><li><p>Full credit to <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/akhaliq\">akhaliq</a> for the <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/akhaliq/MOSS-Image-SFT-4-steps\">MOSS-Image-SFT-4-steps</a> distillation (warm-started from lodestones’ 8-step work).</p></li><li><p>Full credit to <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lvladikov\">lvladikov</a> for the <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA\">MOSS-SFT-Distill-4step-LoRA</a> eDMD + LADD distillation.</p></li></ul><p>License: Apache-2.0</p>",
+      "tags": ["base model", "image", "moss", "turbo"],
+      "baseModel": "MOSS Image",
+      "stats": {
+        "downloadCount": 37993,
+        "thumbsUpCount": 1118,
+        "thumbsDownCount": 4,
+        "commentCount": 38,
+        "tippedAmountCount": 0
+      }
+    },
+    {
       "id": 23167,
       "name": "Pony Character Concept Art XL & 1.5 by creativehotia",
       "type": "LORA",
@@ -8390,21 +8405,6 @@
         "commentCount": 13,
         "tippedAmountCount": 697
       }
-    },
-    {
-      "id": 3006599,
-      "name": "Moss Image Turbo LoRas",
-      "type": "LORA",
-      "description": "<p><em>I'll be uploading different Moss Image Turbo LoRAs I use here and crediting the original creators. Workflows are embedded into each example image.</em><br /></p><h3 id=\"included-loras\"><strong>Included LoRAs</strong></h3><ul><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/MOSS-Image-SFT-8-steps-dmd\">lodestones/MOSS-Image-SFT-8-steps-dmd</a> (v0.1 &amp; Latest)</p></li><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/MOSS-Image-Base-8-steps-dmd\">lodestones/MOSS-Image-Base-8-steps-dmd</a> (v0.1)</p></li><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/Kromoss\">lodestones/Kromoss 8-steps-dmd2-lora</a></p></li><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/akhaliq/MOSS-Image-SFT-4-steps\">akhaliq/MOSS-Image-SFT-4-steps</a> (v2.0)</p></li><li><p><a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA\">lvladikov/MOSS-SFT-Distill-4step-LoRA </a>v1+v2 \"<em>Normal\" scheduler matches recommended manual sigmas.</em></p></li><li><p><span style=\"color:rgb(34, 139, 230)\">moss_image_sft_4stepakhaliq-4steplvladikov_merge.safetensors</span>: MOSS_Image_SFT_4_steps_v2 merged with MOSS-SFT-Distill-4step</p></li></ul><p><br /><strong>Intended Use:</strong></p><ul><li><p><strong>SFT 8-step:</strong> Trained for MOSS-Image-SFT, but can also be used on Base.</p></li><li><p><strong>Base 8-step:</strong> Trained for MOSS-Image-Base.</p></li><li><p><strong>Base 8-step DMD2 (from the Kromoss repo):</strong> Distilled from MOSS-Image-Base, then refined with a DMD2 GAN stage against real images. Works on Base, SFT and Kromoss. Gives slightly more contrast and detail than the plain DMD version, and is the creator’s recommended pick.</p></li><li><p><strong>SFT 4-step v2:</strong> Trained for MOSS-Image-SFT. Euler-native, so it runs on the stock sampler, also can be used on Base.</p></li><li><p><strong>SFT Distill 4step: </strong>Trained for MOSS-Image-SFT. eDMD + LADD - distribution matching with an endpoint critic (eDMD) against the 50-step teacher, plus a small LADD-style adversarial critic that compares the student's pictures with the teacher's and with about 8,000 real photo crops, so texture is anchored to real photographs as well as to the teacher. (lvladikov)</p></li><li><p>MOSS_Image_SFT_4_steps merge: Combining the vivid output of lvladikov's 4-step LoRA with akhaliq 4-step LoRA anatomy fidelity.</p></li></ul><h3 id=\"recommended-settings\">Recommended Settings</h3><p><strong>Steps:</strong></p><ul><li><p>8-step LoRAs (including DMD2): 8 steps. The Base and DMD2 versions also work at 4.</p></li><li><p>4-step LoRA (SFT 4-step v2): 4 steps up to 1024×1024, 6 steps around 1536 wide, 8 steps at 2048×2048. At 4 steps above 1024², images look hazy.</p></li><li><p></p></li></ul><p><strong>CFG:</strong> 1.0 (designed to run without CFG)</p><p>Sampler: Euler (flow-matching), shift 5</p><p>LoRA Strength:</p><ul><li><p><code>moss_image_sft_8_steps_dmd_v0.1</code>: 1.0</p></li><li><p><code>moss_image_sft_8_steps_dmd_Latest</code>: 0.7</p></li><li><p><code>moss_image_base_8_steps_dmd_v0.1</code>: 1.0</p></li><li><p><code>moss_image_base_8_steps_dmd2_v0.1</code>: 1.0</p></li><li><p><code>moss_image_sft_4step_v2.0</code>: 1.0</p></li><li><p><code>moss_sft_4step_rank_64_lora_comfyui</code> : 1.0 euler/er_sde \\ <strong>Normal </strong><em>(matches recommended manual sigmas)</em></p></li><li><p><code>moss_image_sft_4stepakhaliq-4steplvladikov_merge.safetensors</code> : 0.8-1.0 Normal scheduler</p></li></ul><p>Use one turbo LoRA at a time.</p><h3 id=\"disclaimer-and-attribution\">Disclaimer &amp; Attribution</h3><p>I did not train, distill, or create the original Turbo/DMD LoRA weights. This model page provides modified compatibility versions / repackaged safetensors intended to let compatible LoRA adapters load seamlessly with ComfyUI’s built-in LoRA loader.</p><p>Original Creators:</p><ul><li><p>Full credit goes to <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones\">lodestones</a> for the <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/MOSS-Image-SFT-8-steps-dmd\">MOSS-Image-SFT-8-steps-dmd</a> and <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/MOSS-Image-Base-8-steps-dmd\">MOSS-Image-Base-8-steps-dmd</a> distillations, and the 8-steps-dmd2 LoRA from <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lodestones/Kromoss\">Kromoss</a>.</p></li><li><p>Full credit to <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/akhaliq\">akhaliq</a> for the <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/akhaliq/MOSS-Image-SFT-4-steps\">MOSS-Image-SFT-4-steps</a> distillation (warm-started from lodestones’ 8-step work).</p></li><li><p>Full credit to <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lvladikov\">lvladikov</a> for the <a target=\"_blank\" rel=\"ugc\" href=\"https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA\">MOSS-SFT-Distill-4step-LoRA</a> eDMD + LADD distillation.</p></li></ul><p>License: Apache-2.0</p>",
-      "tags": ["base model", "image", "moss", "turbo"],
-      "baseModel": "MOSS Image",
-      "stats": {
-        "downloadCount": 37975,
-        "thumbsUpCount": 1118,
-        "thumbsDownCount": 4,
-        "commentCount": 38,
-        "tippedAmountCount": 0
-      }
     }
   ],
   "blueArchiveSearch": [
@@ -8430,7 +8430,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 114331,
+        "downloadCount": 114334,
         "thumbsUpCount": 3723,
         "thumbsDownCount": 0,
         "commentCount": 32,
@@ -8462,7 +8462,7 @@
       ],
       "baseModel": "Illustrious, Pony, ZImageTurbo",
       "stats": {
-        "downloadCount": 109725,
+        "downloadCount": 109726,
         "thumbsUpCount": 7029,
         "thumbsDownCount": 9,
         "commentCount": 36,
@@ -8520,7 +8520,7 @@
       "tags": ["character", "woman", "game character", "girls", "video game", "characters"],
       "baseModel": "Krea 2, Pony",
       "stats": {
-        "downloadCount": 79693,
+        "downloadCount": 79694,
         "thumbsUpCount": 1694,
         "thumbsDownCount": 4,
         "commentCount": 79,
@@ -8535,7 +8535,7 @@
       "tags": ["dark", "lighting", "women", "brightness", "tool", "slider"],
       "baseModel": "Anima, Illustrious",
       "stats": {
-        "downloadCount": 53100,
+        "downloadCount": 53103,
         "thumbsUpCount": 5970,
         "thumbsDownCount": 4,
         "commentCount": 37,
@@ -8622,7 +8622,7 @@
       ],
       "baseModel": "Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 44399,
+        "downloadCount": 44400,
         "thumbsUpCount": 2825,
         "thumbsDownCount": 2,
         "commentCount": 17,
@@ -8838,7 +8838,7 @@
       "tags": ["anime", "game art", "style", "blue archive", "artstyle"],
       "baseModel": "Krea 2, SD 1.5, Other",
       "stats": {
-        "downloadCount": 32468,
+        "downloadCount": 32469,
         "thumbsUpCount": 2849,
         "thumbsDownCount": 1,
         "commentCount": 14,
@@ -9073,7 +9073,7 @@
       ],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 24891,
+        "downloadCount": 24892,
         "thumbsUpCount": 1520,
         "thumbsDownCount": 0,
         "commentCount": 11,
@@ -9651,7 +9651,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 16231,
+        "downloadCount": 16232,
         "thumbsUpCount": 1979,
         "thumbsDownCount": 0,
         "commentCount": 7,
@@ -9696,7 +9696,7 @@
       "tags": ["anime", "character", "woman", "girls"],
       "baseModel": "NoobAI, SDXL 1.0, Illustrious",
       "stats": {
-        "downloadCount": 16001,
+        "downloadCount": 16002,
         "thumbsUpCount": 615,
         "thumbsDownCount": 1,
         "commentCount": 2,
@@ -10062,7 +10062,7 @@
       ],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 13728,
+        "downloadCount": 13729,
         "thumbsUpCount": 1606,
         "thumbsDownCount": 0,
         "commentCount": 5,
@@ -10201,7 +10201,7 @@
       "tags": ["style", "blue archive"],
       "baseModel": "Anima, MOSS Image, Qwen 2, Krea 2, Illustrious",
       "stats": {
-        "downloadCount": 13047,
+        "downloadCount": 13050,
         "thumbsUpCount": 668,
         "thumbsDownCount": 0,
         "commentCount": 9,
@@ -10247,7 +10247,7 @@
       ],
       "baseModel": "Illustrious, Krea 2, Pony",
       "stats": {
-        "downloadCount": 12725,
+        "downloadCount": 12726,
         "thumbsUpCount": 806,
         "thumbsDownCount": 0,
         "commentCount": 3,
@@ -10606,7 +10606,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 11302,
+        "downloadCount": 11304,
         "thumbsUpCount": 1565,
         "thumbsDownCount": 1,
         "commentCount": 5,
@@ -10665,7 +10665,7 @@
       "tags": ["style", "blue archive"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 11036,
+        "downloadCount": 11038,
         "thumbsUpCount": 1098,
         "thumbsDownCount": 1,
         "commentCount": 6,
@@ -10721,7 +10721,7 @@
       "tags": ["anime", "character", "hinata", "naruto shippuuden"],
       "baseModel": "Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 10824,
+        "downloadCount": 10825,
         "thumbsUpCount": 1151,
         "thumbsDownCount": 1,
         "commentCount": 3,
@@ -10745,7 +10745,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 10808,
+        "downloadCount": 10809,
         "thumbsUpCount": 1250,
         "thumbsDownCount": 0,
         "commentCount": 3,
@@ -10787,7 +10787,7 @@
       ],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 10686,
+        "downloadCount": 10687,
         "thumbsUpCount": 1091,
         "thumbsDownCount": 1,
         "commentCount": 2,
@@ -10824,7 +10824,7 @@
       "tags": ["character", "vtuber", "hololive", "lora", "vtuber character", "minato aqua"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 10622,
+        "downloadCount": 10623,
         "thumbsUpCount": 1396,
         "thumbsDownCount": 0,
         "commentCount": 2,
@@ -11068,7 +11068,7 @@
       "baseModel": "NoobAI, Illustrious, Pony",
       "stats": {
         "downloadCount": 10009,
-        "thumbsUpCount": 698,
+        "thumbsUpCount": 699,
         "thumbsDownCount": 0,
         "commentCount": 15,
         "tippedAmountCount": 1570
@@ -11121,7 +11121,7 @@
       "tags": ["character", "vtuber", "hololive", "lora", "amane kanata", "vtuber character"],
       "baseModel": "Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 9859,
+        "downloadCount": 9860,
         "thumbsUpCount": 1143,
         "thumbsDownCount": 0,
         "commentCount": 4,
@@ -11582,7 +11582,7 @@
       "tags": ["anime", "character", "naruto", "woman", "tsunade", "naruto shippuden"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 8891,
+        "downloadCount": 8892,
         "thumbsUpCount": 964,
         "thumbsDownCount": 1,
         "commentCount": 8,
@@ -11642,7 +11642,7 @@
       "tags": ["anime", "character", "ai", "anima", "deepseek"],
       "baseModel": "MOSS Image, Anima, Krea 2, Illustrious",
       "stats": {
-        "downloadCount": 8737,
+        "downloadCount": 8741,
         "thumbsUpCount": 282,
         "thumbsDownCount": 0,
         "commentCount": 32,
@@ -12088,7 +12088,7 @@
       "tags": ["character", "vtuber", "hololive", "lora", "vtuber character", "kazama iroha"],
       "baseModel": "Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 8348,
+        "downloadCount": 8350,
         "thumbsUpCount": 1111,
         "thumbsDownCount": 0,
         "commentCount": 0,
@@ -12376,7 +12376,7 @@
       "tags": ["anime", "character", "sexy", "sailor moon", "woman", "girls"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 8044,
+        "downloadCount": 8045,
         "thumbsUpCount": 695,
         "thumbsDownCount": 1,
         "commentCount": 1,
@@ -12621,7 +12621,7 @@
       "tags": ["photorealistic", "background", "backgtound"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 7848,
+        "downloadCount": 7849,
         "thumbsUpCount": 1070,
         "thumbsDownCount": 0,
         "commentCount": 4,
@@ -12705,7 +12705,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 114331,
+        "downloadCount": 114334,
         "thumbsUpCount": 3723,
         "thumbsDownCount": 0,
         "commentCount": 32,
@@ -12737,7 +12737,7 @@
       ],
       "baseModel": "Illustrious, Pony, ZImageTurbo",
       "stats": {
-        "downloadCount": 109725,
+        "downloadCount": 109726,
         "thumbsUpCount": 7029,
         "thumbsDownCount": 9,
         "commentCount": 36,
@@ -12795,7 +12795,7 @@
       "tags": ["character", "woman", "game character", "girls", "video game", "characters"],
       "baseModel": "Krea 2, Pony",
       "stats": {
-        "downloadCount": 79693,
+        "downloadCount": 79694,
         "thumbsUpCount": 1694,
         "thumbsDownCount": 4,
         "commentCount": 79,
@@ -12810,7 +12810,7 @@
       "tags": ["dark", "lighting", "women", "brightness", "tool", "slider"],
       "baseModel": "Anima, Illustrious",
       "stats": {
-        "downloadCount": 53100,
+        "downloadCount": 53103,
         "thumbsUpCount": 5970,
         "thumbsDownCount": 4,
         "commentCount": 37,
@@ -12897,7 +12897,7 @@
       ],
       "baseModel": "Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 44399,
+        "downloadCount": 44400,
         "thumbsUpCount": 2825,
         "thumbsDownCount": 2,
         "commentCount": 17,
@@ -13113,7 +13113,7 @@
       "tags": ["anime", "game art", "style", "blue archive", "artstyle"],
       "baseModel": "Krea 2, SD 1.5, Other",
       "stats": {
-        "downloadCount": 32468,
+        "downloadCount": 32469,
         "thumbsUpCount": 2849,
         "thumbsDownCount": 1,
         "commentCount": 14,
@@ -13348,7 +13348,7 @@
       ],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 24891,
+        "downloadCount": 24892,
         "thumbsUpCount": 1520,
         "thumbsDownCount": 0,
         "commentCount": 11,
@@ -13926,7 +13926,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 16231,
+        "downloadCount": 16232,
         "thumbsUpCount": 1979,
         "thumbsDownCount": 0,
         "commentCount": 7,
@@ -13971,7 +13971,7 @@
       "tags": ["anime", "character", "woman", "girls"],
       "baseModel": "NoobAI, SDXL 1.0, Illustrious",
       "stats": {
-        "downloadCount": 16001,
+        "downloadCount": 16002,
         "thumbsUpCount": 615,
         "thumbsDownCount": 1,
         "commentCount": 2,
@@ -14337,7 +14337,7 @@
       ],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 13728,
+        "downloadCount": 13729,
         "thumbsUpCount": 1606,
         "thumbsDownCount": 0,
         "commentCount": 5,
@@ -14476,7 +14476,7 @@
       "tags": ["style", "blue archive"],
       "baseModel": "Anima, MOSS Image, Qwen 2, Krea 2, Illustrious",
       "stats": {
-        "downloadCount": 13047,
+        "downloadCount": 13050,
         "thumbsUpCount": 668,
         "thumbsDownCount": 0,
         "commentCount": 9,
@@ -14522,7 +14522,7 @@
       ],
       "baseModel": "Illustrious, Krea 2, Pony",
       "stats": {
-        "downloadCount": 12725,
+        "downloadCount": 12726,
         "thumbsUpCount": 806,
         "thumbsDownCount": 0,
         "commentCount": 3,
@@ -14881,7 +14881,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 11302,
+        "downloadCount": 11304,
         "thumbsUpCount": 1565,
         "thumbsDownCount": 1,
         "commentCount": 5,
@@ -14940,7 +14940,7 @@
       "tags": ["style", "blue archive"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 11036,
+        "downloadCount": 11038,
         "thumbsUpCount": 1098,
         "thumbsDownCount": 1,
         "commentCount": 6,
@@ -14996,7 +14996,7 @@
       "tags": ["anime", "character", "hinata", "naruto shippuuden"],
       "baseModel": "Illustrious, Pony, SD 1.5",
       "stats": {
-        "downloadCount": 10824,
+        "downloadCount": 10825,
         "thumbsUpCount": 1151,
         "thumbsDownCount": 1,
         "commentCount": 3,
@@ -15020,7 +15020,7 @@
       ],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 10808,
+        "downloadCount": 10809,
         "thumbsUpCount": 1250,
         "thumbsDownCount": 0,
         "commentCount": 3,
@@ -15062,7 +15062,7 @@
       ],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 10686,
+        "downloadCount": 10687,
         "thumbsUpCount": 1091,
         "thumbsDownCount": 1,
         "commentCount": 2,
@@ -15099,7 +15099,7 @@
       "tags": ["character", "vtuber", "hololive", "lora", "vtuber character", "minato aqua"],
       "baseModel": "SD 1.5",
       "stats": {
-        "downloadCount": 10622,
+        "downloadCount": 10623,
         "thumbsUpCount": 1396,
         "thumbsDownCount": 0,
         "commentCount": 2,
@@ -15343,7 +15343,7 @@
       "baseModel": "NoobAI, Illustrious, Pony",
       "stats": {
         "downloadCount": 10009,
-        "thumbsUpCount": 698,
+        "thumbsUpCount": 699,
         "thumbsDownCount": 0,
         "commentCount": 15,
         "tippedAmountCount": 1570
@@ -15396,7 +15396,7 @@
       "tags": ["character", "vtuber", "hololive", "lora", "amane kanata", "vtuber character"],
       "baseModel": "Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 9859,
+        "downloadCount": 9860,
         "thumbsUpCount": 1143,
         "thumbsDownCount": 0,
         "commentCount": 4,
@@ -15857,7 +15857,7 @@
       "tags": ["anime", "character", "naruto", "woman", "tsunade", "naruto shippuden"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 8891,
+        "downloadCount": 8892,
         "thumbsUpCount": 964,
         "thumbsDownCount": 1,
         "commentCount": 8,
@@ -15917,7 +15917,7 @@
       "tags": ["anime", "character", "ai", "anima", "deepseek"],
       "baseModel": "MOSS Image, Anima, Krea 2, Illustrious",
       "stats": {
-        "downloadCount": 8737,
+        "downloadCount": 8741,
         "thumbsUpCount": 282,
         "thumbsDownCount": 0,
         "commentCount": 32,
@@ -16363,7 +16363,7 @@
       "tags": ["character", "vtuber", "hololive", "lora", "vtuber character", "kazama iroha"],
       "baseModel": "Illustrious, SD 1.5",
       "stats": {
-        "downloadCount": 8348,
+        "downloadCount": 8350,
         "thumbsUpCount": 1111,
         "thumbsDownCount": 0,
         "commentCount": 0,
@@ -16651,7 +16651,7 @@
       "tags": ["anime", "character", "sexy", "sailor moon", "woman", "girls"],
       "baseModel": "Illustrious",
       "stats": {
-        "downloadCount": 8044,
+        "downloadCount": 8045,
         "thumbsUpCount": 695,
         "thumbsDownCount": 1,
         "commentCount": 1,
@@ -16896,7 +16896,7 @@
       "tags": ["photorealistic", "background", "backgtound"],
       "baseModel": "Illustrious, Pony",
       "stats": {
-        "downloadCount": 7848,
+        "downloadCount": 7849,
         "thumbsUpCount": 1070,
         "thumbsDownCount": 0,
         "commentCount": 4,
@@ -17164,7 +17164,7 @@
       "tags": ["character"],
       "baseModel": "Anima",
       "stats": {
-        "downloadCount": 916,
+        "downloadCount": 917,
         "thumbsUpCount": 57,
         "thumbsDownCount": 0,
         "commentCount": 0,
@@ -17278,7 +17278,7 @@
       "tags": ["character"],
       "baseModel": "Anima",
       "stats": {
-        "downloadCount": 706,
+        "downloadCount": 707,
         "thumbsUpCount": 59,
         "thumbsDownCount": 0,
         "commentCount": 0,
@@ -17575,7 +17575,7 @@
       "tags": ["character"],
       "baseModel": "Anima",
       "stats": {
-        "downloadCount": 346,
+        "downloadCount": 347,
         "thumbsUpCount": 24,
         "thumbsDownCount": 0,
         "commentCount": 0,
@@ -17705,7 +17705,7 @@
       "tags": ["character"],
       "baseModel": "Anima",
       "stats": {
-        "downloadCount": 329,
+        "downloadCount": 330,
         "thumbsUpCount": 23,
         "thumbsDownCount": 0,
         "commentCount": 0,
@@ -17765,7 +17765,7 @@
       "tags": ["character"],
       "baseModel": "Anima",
       "stats": {
-        "downloadCount": 322,
+        "downloadCount": 323,
         "thumbsUpCount": 25,
         "thumbsDownCount": 0,
         "commentCount": 0,

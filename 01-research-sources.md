@@ -5,8 +5,9 @@
 最初の取得は2026-11-13から2026-11-14に行い、
 2026-11-15に全ての情報源を`blue-prompt-rfc fetch all`で取得し直しました。
 2026-11-27には、
-CivitaiのLoRA一覧を種類の絞り込みを直して取得し直し、
-キャラクターごとの関連タグを新しく取得しました。
+CivitaiのLoRA一覧の種類の絞り込みを直し、
+キャラクターごとの関連タグの取得を加えた上で、
+CivitaiのAPIキーを付けて全ての情報源を取得し直しました。
 
 取得と解析は`blue-prompt-rfc`コマンドのサブコマンドで行い、
 出力ファイルは`data/`に置いています。
@@ -37,7 +38,7 @@ danbooruにはタグの親子階層(tag tree)が存在しないため、
 親タグから子タグを辿る代わりに、
 `*_hair`や`*_eyes`のようなワイルドカードで語彙を収集しています。
 
-- タグ語彙の収集: `blue-prompt-rfc fetch danbooru-tags` → `data/danbooru_tags.json` (28カテゴリ, 9543タグ名)
+- タグ語彙の収集: `blue-prompt-rfc fetch danbooru-tags` → `data/danbooru_tags.json` (28カテゴリ, 9564タグ名)
 - 属性値の実在確認: 同上 → `data/danbooru_tags.json`の`attributeValues`
 
 属性値の実在確認では`00-attributes.md`の属性値を1件ずつ照会しています。
@@ -62,11 +63,15 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 - wikiページ: `list_of_blue_archive_characters`
 - 取得: `blue-prompt-rfc fetch danbooru-character-list` → `data/raw/danbooru_list_of_blue_archive_characters.json` (wikiページのJSON)
 - 解析: `blue-prompt-rfc build` → `data/ba_char_list.json`
-- 内容: 301キャラ(表示名182件、日本語名264件)。学校とセクションの付いた正規のフルネーム
+- 内容: 303キャラ(表示名183件、日本語名266件)。学校とセクションの付いた正規のフルネーム
 
 日本語名はdanbooruの正規リストを一次ソースとしています。
 200キャラLoRAのガイド記事側の日本語名は名前行の末尾にあるCJK文字の連続から得ているため、
 姓と名が分かれて片方だけになることがあるからです。
+
+wikiのタグ名はdanbooru側で改名されることがあります。
+2026-11-27の取得では`karen_(blue_archive)`が`caren_(blue_archive)`に、
+`blonde_student_council_president`が`false_student_council_president`に変わっていました。
 
 ### キャラクターごとの関連タグ
 
@@ -76,7 +81,7 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 `03-appearance-template.md`で汎用と特殊を分ける根拠にしています。
 
 - API: `/related_tag.json` (一般タグに絞り、頻度の高い順に200件)
-- 取得: `blue-prompt-rfc fetch danbooru-related-tags` → `data/danbooru_related_tags.json` (正規リストの301キャラ)
+- 取得: `blue-prompt-rfc fetch danbooru-related-tags` → `data/danbooru_related_tags.json` (正規リストの303キャラ)
 - 集計: `blue-prompt-rfc build` → `data/slot_coverage.json` (体の特徴のスロットごとの人数)
 
 ---
