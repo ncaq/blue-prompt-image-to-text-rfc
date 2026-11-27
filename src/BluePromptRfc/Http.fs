@@ -28,10 +28,12 @@ type Endpoint =
 exception StatusError of url: Uri * status: int with
     override this.Message = $"%O{this.url}: HTTP %d{this.status}"
 
-/// 取得先へ名乗るクライアント名。
+/// 取得先へ名乗るUser-Agent。
 /// danbooruはHTTPクライアントの既定のUser-Agentを拒否するため、必ず名乗る。
+/// 自動で取得するクライアントの慣習に従って、製品名と版の後ろの括弧へ、
+/// 何のための取得なのかが分かるURLと、取得先の管理者が苦情を送れる連絡先を載せる。
 [<Literal>]
-let userAgent = "blue-prompt-rfc/1.0"
+let userAgent = "blue-prompt-rfc/1.0 (+https://github.com/ncaq/blue-prompt)"
 
 /// 既定の設定の取得先。取得先ごとに違う項目だけを上書きして使う。
 let endpoint (baseUrl: string) : Endpoint =
