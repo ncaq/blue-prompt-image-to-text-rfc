@@ -31,6 +31,10 @@ module Repository =
     let attributes (repository: Repository) : string =
         Path.Combine(repository.Root, rootMarker)
 
+    /// 見た目のタグを書く枠を定める文書。
+    let appearanceTemplate (repository: Repository) : string =
+        Path.Combine(repository.Root, "03-appearance-template.md")
+
     /// 取得したデータと、それを加工したデータを置くディレクトリ。
     let dataDirectory (repository: Repository) : string = Path.Combine(repository.Root, "data")
 
@@ -104,3 +108,10 @@ module Repository =
     /// 人が読むための外見記述の生成結果。
     let appearanceDescriptions (repository: Repository) : string =
         data repository "appearance_descriptions.md"
+
+    /// 外見記述を見た目のテンプレートに当てはめた、衣装ごとの記入結果を置くディレクトリ。
+    /// 中身は全て生成物で、生成し直す時に置き換える。
+    let appearanceSheets (repository: Repository) : string = data repository "appearance_sheets"
+
+    /// 記入結果のディレクトリの目次の、ディレクトリからの相対パス。
+    let appearanceSheetsIndex: string = "index.md"

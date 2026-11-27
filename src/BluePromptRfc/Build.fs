@@ -187,8 +187,8 @@ let private appearanceDataset (repository: Repository) : unit =
     let lora200 = count (fun character -> Option.isSome character.Lora200)
     printfn $"characters: %d{List.length dataset} (anima %d{anima}, lora200 %d{lora200})"
 
-/// データセットのタグを解決して、分類済みの外見記述にする。
-let private appearance (repository: Repository) : unit =
+/// タグを`00-attributes.md`の分類へ解決するための辞書を読む。
+let private resolverOf (repository: Repository) : Resolution.Resolver =
     // タグごとに、そのタグを載せているカテゴリを引けるようにする。
     let wd14Category =
         JsonFile.read (Repository.wd14Categories repository)
@@ -196,9 +196,12 @@ let private appearance (repository: Repository) : unit =
         |> List.collect (fun (category, names) -> names |> List.map (fun name -> name, category))
         |> Map.ofList
 
-    let resolver: Resolution.Resolver =
-        { Schema = Attributes.parse (File.ReadAllText(Repository.attributes repository))
-          Wd14Category = wd14Category }
+    { Schema = Attributes.parse (File.ReadAllText(Repository.attributes repository))
+      Wd14Category = wd14Category }
+
+/// データセットのタグを解決して、分類済みの外見記述にする。
+let private appearance (repository: Repository) : unit =
+    let resolver = resolverOf repository
 
     let characters, summary =
         JsonFile.read (Repository.appearanceDataset repository)
@@ -217,6 +220,30 @@ let private appearance (repository: Repository) : unit =
 
     printfn $"characters: %d{List.length characters}, costumes: %d{costumes}"
     printfn $"kept: %d{summary.Kept}, dropped: %d{summary.Dropped}, residual: %d{residual}"
+
+/// 外見記述を見た目のテンプレートに当てはめて、衣装ごとのファイルへ書き出す。
+let private appearanceSheets (repository: Repository) : unit =
+    let template =
+        Template.parse (File.ReadAllText(Repository.appearanceTemplate repository))
+
+    let resolver = resolverOf repository
+    Placement.validate template resolver.Schema
+
+    let sheets =
+        JsonFile.read (Repository.appearance repository)
+        |> Sheet.build template resolver
+
+    let files =
+        (Repository.appearanceSheetsIndex, Sheet.renderIndex template sheets)
+        :: (sheets |> List.map (fun sheet -> Sheet.path sheet, Sheet.render sheet))
+
+    TextFile.replaceDirectory (Repository.appearanceSheets repository) files
+
+    let count (pick: Sheet.Sheet -> string list) : int =
+        sheets |> List.sumBy (pick >> List.length)
+
+    printfn $"sheets: %d{List.length sheets}, excluded: %d{count _.Excluded}"
+    printfn $"unplaced: %d{count _.Unplaced}, missing required slots: %d{count _.Missing}"
 
 /// 体の特徴のスロットごとに、その特徴を持つキャラクターの人数を数える。
 let private slotCoverage (repository: Repository) : unit =
@@ -243,6 +270,7 @@ let all (repository: Repository) : unit =
           "wd14-categories", wd14Categories
           "appearance-dataset", appearanceDataset
           "appearance", appearance
+          "appearance-sheets", appearanceSheets
           "slot-coverage", slotCoverage ]
 
     for name, step in steps do

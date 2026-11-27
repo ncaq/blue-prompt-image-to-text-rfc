@@ -227,6 +227,7 @@
                 cp ${./.editorconfig} work/.editorconfig
                 cp ${./.editorconfig-checker.json} work/.editorconfig-checker.json
                 cp ${./00-attributes.md} work/00-attributes.md
+                cp ${./03-appearance-template.md} work/03-appearance-template.md
                 cp -r ${./data} work/data
                 chmod -R u+w work
                 ${lib.getExe blue-prompt-rfc} build --root work

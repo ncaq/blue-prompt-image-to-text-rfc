@@ -20,8 +20,12 @@
     <Compile Include="DatasetSpec.fs" />
     <Compile Include="ResolutionSpec.fs" />
     <Compile Include="AppearanceSpec.fs" />
+    <Compile Include="TemplateSpec.fs" />
+    <Compile Include="PlacementSpec.fs" />
+    <Compile Include="SheetSpec.fs" />
     <Compile Include="SlotCoverageSpec.fs" />
     <Compile Include="RepositorySpec.fs" />
+    <Compile Include="TextFileSpec.fs" />
     <Compile Include="FetchSpec.fs" />
     <Compile Include="ProgramSpec.fs" />
   </ItemGroup>

@@ -16,6 +16,7 @@
 - `03-appearance-template.md`: 見た目タグを頭から足へ書くための記入テンプレート
 - `data/`: 取得したデータと、それを加工したデータ
 - `data/raw/`: ダウンロードしたままの一次資料
+- `data/appearance_sheets/`: 外見記述を`03-appearance-template.md`のテンプレートに当てはめた、衣装ごとの記入結果
 - `src/BluePromptRfc/`: 取得と解析を行う`blue-prompt-rfc`コマンドのF#プロジェクト
 - `src/BluePromptRfc.Analyzers/`: リントに使う自作のF#アナライザー
 - `test/BluePromptRfc.Test/`: そのテスト

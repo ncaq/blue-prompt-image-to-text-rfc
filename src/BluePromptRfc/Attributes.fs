@@ -11,7 +11,6 @@
 ///         - `black_hair`          (値。グループの項目の下へ入れ子にしてもよい)
 module BluePromptRfc.Attributes
 
-open System
 open XParsec
 open XParsec.CharParsers
 open XParsec.Parsers
@@ -62,10 +61,6 @@ type private Line =
     | Value of string
     | Other
 
-/// 見出しの行の題名。`#`を階層の数だけ並べ、空白を1つ挟んで題名が続く。
-let private heading (level: int) : Parse.TextParser<string> =
-    pstring (String('#', level) + " ") >>. many1Chars anyChar |>> _.Trim()
-
 /// セグメントの見出しの題名。`Identity セグメント`か`Outfit セグメント`。
 let private segmentTitle: Parse.TextParser<Segment> =
     anyStringReturn [ "Identity", Identity; "Outfit", Outfit ] .>> pstring " セグメント"
@@ -74,8 +69,7 @@ let private segmentTitle: Parse.TextParser<Segment> =
 ///
 ///         - `black_hair`
 let private valueItem: Parse.TextParser<string> =
-    Parse.blanks1 >>. pstring "- `" >>. many1Chars (satisfy (fun c -> c <> '`'))
-    .>> pchar '`'
+    Parse.blanks1 >>. pstring "- " >>. Parse.inlineCode
 
 /// 文書の1行。
 let private line: Parse.TextParser<Line> =
@@ -83,8 +77,8 @@ let private line: Parse.TextParser<Line> =
         pstring "## " >>. ((segmentTitle .>> eof |>> Some) <|> (Parse.rest >>% None))
 
     (section |>> SectionHeading)
-    <|> (heading 3 |>> CategoryHeading)
-    <|> (heading 4 |>> AttributeHeading)
+    <|> (Parse.heading 3 |>> CategoryHeading)
+    <|> (Parse.heading 4 |>> AttributeHeading)
     <|> (valueItem |>> Value)
 
 /// 行の種類を読む。見出しでも値でもない行は読み飛ばすものとして扱う。

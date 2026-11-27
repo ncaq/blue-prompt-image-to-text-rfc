@@ -94,3 +94,11 @@ let closeParen: TextParser<char> = anyOf [ ')'; fullwidthClose ]
 let inParens: TextParser<string> =
     openParen >>. many1Chars (satisfy (fun c -> c <> ')' && c <> fullwidthClose))
     .>> closeParen
+
+/// Markdownの見出しの行の題名。`#`を階層の数だけ並べ、空白を1つ挟んで題名が続く。
+let heading (level: int) : TextParser<string> =
+    pstring (String('#', level) + " ") >>. many1Chars anyChar |>> _.Trim()
+
+/// Markdownのインラインコードの、1文字以上の中身。バッククォートで囲む。
+let inlineCode: TextParser<string> =
+    pchar '`' >>. many1Chars (satisfy (fun c -> c <> '`')) .>> pchar '`'

@@ -138,7 +138,8 @@ let main argv =
     // 想定している失敗はスタックトレースではなく理由だけを表示する。
     | Repository.NotFound _
     | Http.StatusError _
-    | Guide.ArticleNotFound as e ->
+    | Guide.ArticleNotFound
+    | Template.TemplateError _ as e ->
         eprintfn $"%s{e.Message}"
         1
     // 整形の失敗は、書き出しは済んでいることと、nix fmtが何を言ったのかを表示する。

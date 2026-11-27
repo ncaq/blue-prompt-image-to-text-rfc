@@ -172,6 +172,14 @@ let build (resolver: Resolver) (dataset: Dataset.Character list) : Character lis
 
     characters, summarize (resolved |> List.collect (snd >> List.collect snd))
 
+/// 見出しに使うキャラクターの名前。
+/// 日本語の名前が無いキャラクターは、ローマ字の名前か基底のタグにする。
+let title (character: Character) : string =
+    character.Japanese
+    |> Option.map Str.squash
+    |> Option.orElse character.Name
+    |> Option.defaultValue character.BaseTag
+
 /// タグの並びをインラインコードにする。
 let private code (tags: string list) : string =
     tags |> List.map (fun tag -> $"`%s{tag}`") |> String.concat ", "
@@ -187,14 +195,7 @@ let renderMarkdown (characters: Character list) (summary: Summary) : string =
         | tags -> $"""- %s{label}: `%s{String.concat ", " tags}`"""
 
     let characterLines (character: Character) : string list =
-        // 日本語の名前が無いキャラクターは、ローマ字の名前か基底のタグで見出しにする。
-        let title =
-            character.Japanese
-            |> Option.map Str.squash
-            |> Option.orElse character.Name
-            |> Option.defaultValue character.BaseTag
-
-        [ $"## %s{title} (%s{character.BaseTag})"; "" ]
+        [ $"## %s{title character} (%s{character.BaseTag})"; "" ]
         @ (character.Costumes
            |> List.collect (fun costume ->
                [ $"### %s{costume.Name}"

@@ -95,6 +95,8 @@ devShellが置く`blue-prompt-rfc`コマンドを使います。
 
 データの変換処理を変更した場合は、
 以下でデータを再生成してからコミットしてください。
+`build`は`00-attributes.md`の値リストと`03-appearance-template.md`の表も読むので、
+これらの文書を変更した場合も再生成が必要です。
 
 ```console
 blue-prompt-rfc build
