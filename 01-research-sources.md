@@ -26,7 +26,7 @@ CivitaiのLoRA一覧(後述のバグ修正による増加)と、
 カテゴリは髪、髪色、目、体、服装、種族、衣装、装飾、背景、作画、構図などに自然に分かれています。
 
 - タグAPI: `https://danbooru.donmai.us` (匿名アクセス)
-- User-Agent: `blue-prompt-research/1.0 (contact: ncaq@ncaq.net)`
+- User-Agent: `blue-prompt-rfc/1.0 (+https://github.com/ncaq/blue-prompt)`
 - レート制限への配慮: リクエストごとに0.55秒の間隔を空ける
 
 タグの検索には`search[name_matches]`などの`search[...]`パラメータを使います。
@@ -64,6 +64,17 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 日本語名はdanbooruの正規リストを一次ソースとしています。
 200キャラLoRAのガイド記事側の日本語名は名前行の末尾にあるCJK文字の連続から得ているため、
 姓と名が分かれて片方だけになることがあるからです。
+
+### キャラクターごとの関連タグ
+
+キャラクターのタグが付いた投稿に、
+どの一般タグがどれくらいの割合で一緒に付いているかです。
+体の特徴がブルアカのキャラクターのうち何人に現れるかを数えて、
+`03-appearance-template.md`で汎用と特殊を分ける根拠にしています。
+
+- API: `/related_tag.json` (一般タグに絞り、頻度の高い順に200件)
+- 取得: `blue-prompt-rfc fetch danbooru-related-tags` → `data/danbooru_related_tags.json` (正規リストの301キャラ)
+- 集計: `blue-prompt-rfc build` → `data/slot_coverage.json` (体の特徴のスロットごとの人数)
 
 ---
 

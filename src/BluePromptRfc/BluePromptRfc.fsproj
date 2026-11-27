@@ -25,6 +25,7 @@
     <Compile Include="Dataset.fs" />
     <Compile Include="Resolution.fs" />
     <Compile Include="Appearance.fs" />
+    <Compile Include="SlotCoverage.fs" />
     <Compile Include="Repository.fs" />
     <Compile Include="Fetch.fs" />
     <Compile Include="Build.fs" />

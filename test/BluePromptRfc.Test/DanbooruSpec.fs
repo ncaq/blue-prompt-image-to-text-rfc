@@ -99,6 +99,40 @@ let ``fetchVocabularyは語彙と実在の確認をまとめる`` () : Task =
     }
 
 [<Fact>]
+let ``fetchProfileは一緒に付いている一般タグの頻度を取得する`` () : Task =
+    task {
+        // 関連タグのAPIの応答から、解析に使う項目だけを残した形。
+        let response =
+            """
+            {
+              "query": "hina_(blue_archive)",
+              "post_count": 5000,
+              "related_tags": [
+                {"tag": {"id": 1, "name": "long_hair"}, "frequency": 0.8},
+                {"tag": {"id": 2, "name": "horns"}, "frequency": 0.75}
+              ]
+            }
+            """
+
+        let! profile, requests =
+            withServer (fun _ -> ok response) (fun endpoint ->
+                Danbooru.fetchProfile endpoint "hina_(blue_archive)")
+
+        let expected: Danbooru.Profile =
+            { Tag = "hina_(blue_archive)"
+              PostCount = 5000
+              Frequencies = Map [ "long_hair", 0.8; "horns", 0.75 ] }
+
+        Assert.Equal(expected, profile)
+
+        let request = List.exactlyOne requests
+        Assert.Equal("/related_tag.json", request.Path)
+        Assert.Equal("hina_(blue_archive)", request.Query["search[query]"])
+        // キャラクターや作品のタグではなく、見た目を表す一般タグだけを取得する。
+        Assert.Equal("general", request.Query["search[category]"])
+    }
+
+[<Fact>]
 let ``配列ではない応答は失敗として止まる`` () : Task =
     task {
         // 壊れた応答を「タグが無い」と読むと、実在する値を無いものとして記録してしまう。

@@ -7,6 +7,7 @@
     <Compile Include="LocalServer.fs" />
     <Compile Include="ParseSpec.fs" />
     <Compile Include="StrSpec.fs" />
+    <Compile Include="JsonCodecSpec.fs" />
     <Compile Include="HttpSpec.fs" />
     <Compile Include="AttributesSpec.fs" />
     <Compile Include="Wd14Spec.fs" />
@@ -19,6 +20,7 @@
     <Compile Include="DatasetSpec.fs" />
     <Compile Include="ResolutionSpec.fs" />
     <Compile Include="AppearanceSpec.fs" />
+    <Compile Include="SlotCoverageSpec.fs" />
     <Compile Include="RepositorySpec.fs" />
     <Compile Include="FetchSpec.fs" />
     <Compile Include="ProgramSpec.fs" />

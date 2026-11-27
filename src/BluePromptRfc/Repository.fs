@@ -59,6 +59,14 @@ module Repository =
     let danbooruTags (repository: Repository) : JsonFile<Danbooru.Vocabulary> =
         JsonFile(data repository "danbooru_tags.json")
 
+    /// キャラクターごとの、投稿に一緒に付いている一般タグの頻度。
+    let danbooruRelatedTags (repository: Repository) : JsonFile<Danbooru.Profile list> =
+        JsonFile(data repository "danbooru_related_tags.json")
+
+    /// 体の特徴のスロットごとの、その特徴を持つキャラクターの人数。
+    let slotCoverage (repository: Repository) : JsonFile<SlotCoverage.Report> =
+        JsonFile(data repository "slot_coverage.json")
+
     let characterList (repository: Repository) : JsonFile<CharacterList.Entry list> =
         JsonFile(data repository "ba_char_list.json")
 

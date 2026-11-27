@@ -41,6 +41,48 @@ let ``一次資料は取得したまま保存する`` () : Task =
     }
 
 [<Fact>]
+let ``danbooruRelatedTagsは保存してあるキャラクター一覧の全員を取得する`` () : Task =
+    task {
+        let repository = createRepository ""
+
+        // 同じキャラクターが学校別の節と部活別の節へ2回載っている一覧。
+        let body =
+            [ "h3#abydos. Abydos"
+              "* [[Hoshino (Blue Archive)|Takanashi Hoshino]] / 小鳥遊 ホシノ"
+              "* [[Aru (Blue Archive)|]]"
+              "h5#club. Club"
+              "* [[Hoshino (Blue Archive)|]]" ]
+            |> String.concat "\n"
+
+        TextFile.write
+            (Repository.rawCharacterList repository)
+            (JsonCodec.serialize {| body = body |})
+
+        // どのキャラクターにも、光輪が9割の投稿に付いているという同じ応答を返す。
+        let response =
+            """{"post_count": 10, "related_tags": [{"tag": {"name": "halo"}, "frequency": 0.9}]}"""
+
+        let! _, requests =
+            withServer (fun _ -> ok response) (fun endpoint ->
+                Fetch.danbooruRelatedTags (endpoints endpoint) repository)
+
+        // 一覧の書き方からタグの実体の形へ直し、重複を除いて名前の順に取得する。
+        Assert.Equal<string list>(
+            [ "aru_(blue_archive)"; "hoshino_(blue_archive)" ],
+            requests |> List.map (fun request -> request.Query["search[query]"])
+        )
+
+        let profiles = JsonFile.read (Repository.danbooruRelatedTags repository)
+
+        Assert.Equal<string list>(
+            [ "aru_(blue_archive)"; "hoshino_(blue_archive)" ],
+            profiles |> List.map _.Tag
+        )
+
+        Assert.All(profiles, (fun profile -> Assert.Equal(0.9, profile.Frequencies["halo"])))
+    }
+
+[<Fact>]
 let ``civitaiDetailsは決まったモデルの説明文を保存する`` () : Task =
     task {
         let repository = createRepository ""

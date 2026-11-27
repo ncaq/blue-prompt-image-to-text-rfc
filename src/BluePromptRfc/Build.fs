@@ -222,6 +222,18 @@ let private appearance (repository: Repository) : unit =
     printfn $"characters: %d{List.length characters}, costumes: %d{costumes}"
     printfn $"kept: %d{summary.Kept}, dropped: %d{summary.Dropped}, residual: %d{residual}"
 
+/// 体の特徴のスロットごとに、その特徴を持つキャラクターの人数を数える。
+let private slotCoverage (repository: Repository) : unit =
+    let report =
+        JsonFile.read (Repository.danbooruRelatedTags repository) |> SlotCoverage.report
+
+    JsonFile.write (Repository.slotCoverage repository) report
+
+    printfn $"characters: %d{report.Characters}"
+
+    for slot in report.Slots do
+        printfn $"  %4d{slot.Characters} %5.1f{slot.Share * 100.}%%  %s{slot.Slot}"
+
 /// 全ての処理を依存の順に実行する。
 /// 前の処理が書き出したファイルを後の処理が読むので、並べ替える時は読み書きの関係を確かめる。
 let all (repository: Repository) : unit =
@@ -234,7 +246,8 @@ let all (repository: Repository) : unit =
           "wd14-ranking", wd14Ranking
           "wd14-categories", wd14Categories
           "appearance-dataset", appearanceDataset
-          "appearance", appearance ]
+          "appearance", appearance
+          "slot-coverage", slotCoverage ]
 
     for name, step in steps do
         printfn $"== %s{name}"

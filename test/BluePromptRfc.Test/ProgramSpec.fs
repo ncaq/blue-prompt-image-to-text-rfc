@@ -15,6 +15,7 @@ let private commands =
       "fetch civitai-details"
       "fetch civitai-models"
       "fetch danbooru-character-list"
+      "fetch danbooru-related-tags"
       "fetch danbooru-tags"
       "fetch guide-article"
       "build" ]
@@ -30,6 +31,7 @@ let private parsedName (argv: string array) : string =
         | Program.FetchCommand.Civitai_Details _ -> "fetch civitai-details"
         | Program.FetchCommand.Civitai_Models _ -> "fetch civitai-models"
         | Program.FetchCommand.Danbooru_Character_List _ -> "fetch danbooru-character-list"
+        | Program.FetchCommand.Danbooru_Related_Tags _ -> "fetch danbooru-related-tags"
         | Program.FetchCommand.Danbooru_Tags _ -> "fetch danbooru-tags"
         | Program.FetchCommand.Guide_Article _ -> "fetch guide-article"
     | Program.RootCommand.Build _ -> "build"

@@ -39,6 +39,17 @@ type Vocabulary =
         AttributeValues: Map<string, Validation>
     }
 
+/// あるタグの投稿に、一緒に付いている一般タグの頻度。
+type Profile =
+    {
+        /// 調べたタグ。
+        Tag: string
+        /// このタグが付いた投稿の件数。
+        PostCount: int
+        /// 一緒に付いている一般タグと、このタグの投稿のうちそのタグも付いている割合。
+        Frequencies: Map<string, float>
+    }
+
 /// 1回の検索で取得する件数。
 [<Literal>]
 let private pageLimit = 200
@@ -183,6 +194,34 @@ let validate
             value,
             { Attribute = target.Attribute |> Option.defaultValue target.Category
               Tag = List.tryHead tags }
+    }
+
+/// 1つのタグについて取得する、一緒に付いているタグの件数。
+[<Literal>]
+let private relatedLimit = 200
+
+/// タグの投稿に一緒に付いている一般タグを、頻度の高いものから取得する。
+/// 関連タグのAPIは、投稿の標本の中での共起を数えて返す。
+let fetchProfile (endpoint: Http.Endpoint) (tag: string) : Task<Profile> =
+    task {
+        let! response =
+            Http.get
+                JsonCodec.deserialize<JsonElement>
+                endpoint
+                "related_tag.json"
+                [ "search[query]", tag
+                  "search[category]", "general"
+                  "limit", $"%d{relatedLimit}" ]
+
+        return
+            { Tag = tag
+              PostCount = response.GetProperty("post_count").GetInt32()
+              Frequencies =
+                response.GetProperty("related_tags").EnumerateArray()
+                |> Seq.map (fun related ->
+                    related.GetProperty("tag").GetProperty("name").GetString(),
+                    related.GetProperty("frequency").GetDouble())
+                |> Map.ofSeq }
     }
 
 /// カテゴリごとの語彙を集め、属性の値リストの全ての値の実在を確かめる。

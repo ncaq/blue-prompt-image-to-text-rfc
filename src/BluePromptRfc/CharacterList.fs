@@ -108,3 +108,8 @@ let parse (body: string) : Entry list =
 
 /// 同じタグが複数回現れた時は、最初の1件だけを残す。
 let dedupe (entries: Entry list) : Entry list = List.distinctBy _.Tag entries
+
+/// danbooruの検索に使える形のタグ。
+/// 一覧は`Hina (Blue Archive)`のように書くが、タグの実体は`hina_(blue_archive)`。
+let danbooruTag (entry: Entry) : string =
+    entry.Tag.Trim().ToLowerInvariant().Replace(' ', '_')

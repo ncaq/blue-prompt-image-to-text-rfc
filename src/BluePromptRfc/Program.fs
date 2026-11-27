@@ -30,6 +30,7 @@ module FetchCommand =
         | Civitai_Details of ParseResults<Root.Args>
         | Civitai_Models of ParseResults<Root.Args>
         | Danbooru_Character_List of ParseResults<Root.Args>
+        | Danbooru_Related_Tags of ParseResults<Root.Args>
         | Danbooru_Tags of ParseResults<Root.Args>
         | Guide_Article of ParseResults<Root.Args>
 
@@ -40,6 +41,7 @@ module FetchCommand =
                 | Civitai_Details _ -> "全キャラLoRAなど特定のモデルの、省略されていない説明文を取得する。"
                 | Civitai_Models _ -> "LoRAのモデルを検索クエリごとに集める。環境変数CIVITAI_API_KEYが要る。"
                 | Danbooru_Character_List _ -> "danbooruのwikiのキャラクター一覧のページをそのまま保存する。"
+                | Danbooru_Related_Tags _ -> "キャラクターごとに、danbooruの投稿に一緒に付いている一般タグの頻度を取得する。"
                 | Danbooru_Tags _ -> "danbooruのタグの語彙を集め、00-attributes.mdの属性値の実在を確かめる。"
                 | Guide_Article _ -> "200キャラLoRAのガイド記事のページをそのまま保存する。"
 
@@ -86,6 +88,7 @@ let private runFetch (args: ParseResults<FetchCommand.Args>) : int =
     | FetchCommand.Civitai_Details sub -> fetch Fetch.civitaiDetails sub
     | FetchCommand.Civitai_Models sub -> fetch Fetch.civitaiModels sub
     | FetchCommand.Danbooru_Character_List sub -> fetch Fetch.characterList sub
+    | FetchCommand.Danbooru_Related_Tags sub -> fetch Fetch.danbooruRelatedTags sub
     | FetchCommand.Danbooru_Tags sub -> fetch Fetch.danbooruTags sub
     | FetchCommand.Guide_Article sub -> fetch Fetch.guideArticle sub
 

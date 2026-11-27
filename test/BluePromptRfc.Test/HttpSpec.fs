@@ -64,6 +64,46 @@ let ``一時的なステータスはやり直す`` (code: int) : Task =
     }
 
 [<Fact>]
+let ``接続の失敗はやり直す`` () : Task =
+    task {
+        let! body, requests =
+            withServer (sequence [ Abort; ok "done" ]) (fun endpoint ->
+                Http.get id (retrying endpoint) "api" [])
+
+        Assert.Equal("done", body)
+        Assert.Equal(2, List.length requests)
+    }
+
+[<Fact>]
+let ``打ち切り時間を超えた応答はやり直す`` () : Task =
+    task {
+        let! body, requests =
+            withServer (sequence [ Stall; ok "done" ]) (fun endpoint ->
+                Http.get
+                    id
+                    { retrying endpoint with
+                        Timeout = TimeSpan.FromMilliseconds 200. }
+                    "api"
+                    [])
+
+        Assert.Equal("done", body)
+        Assert.Equal(2, List.length requests)
+    }
+
+[<Fact>]
+let ``繋がらない取得先はやり直しが尽きると接続の失敗になる`` () : Task =
+    task {
+        // サーバを止めた後の取得先には誰も居ない。
+        let! closed, _ = withServer (fun _ -> ok "") (fun endpoint -> Task.FromResult endpoint)
+
+        let! _ =
+            Assert.ThrowsAsync<Net.Http.HttpRequestException>(fun () ->
+                Http.get id (retrying closed) "api" [])
+
+        ()
+    }
+
+[<Fact>]
 let ``読めない本文もやり直す`` () : Task =
     task {
         // 応答が途中で切れた時のように、成功のステータスでも本文が壊れていることがある。

@@ -104,6 +104,29 @@ let civitaiDetails (endpoints: Endpoints) (repository: Repository) : Task<unit> 
         JsonFile.write (Repository.civitaiDetails repository) details
     }
 
+/// キャラクターごとに、投稿に一緒に付いている一般タグの頻度を取得する。
+/// 対象は、保存してあるdanbooruのwikiのキャラクター一覧に載っている全員。
+let danbooruRelatedTags (endpoints: Endpoints) (repository: Repository) : Task<unit> =
+    task {
+        let page =
+            File.ReadAllText(Repository.rawCharacterList repository)
+            |> JsonCodec.deserialize<CharacterList.WikiPage>
+
+        let tags =
+            CharacterList.parse page.Body
+            |> List.map CharacterList.danbooruTag
+            |> List.distinct
+            |> List.sort
+
+        printfn $"fetching related tags of %d{List.length tags} characters"
+
+        let! profiles =
+            tags
+            |> Http.sequential endpoints.Danbooru (Danbooru.fetchProfile endpoints.Danbooru)
+
+        JsonFile.write (Repository.danbooruRelatedTags repository) profiles
+    }
+
 /// danbooruのタグの語彙を集め、`00-attributes.md`の属性値の実在を確かめる。
 let danbooruTags (endpoints: Endpoints) (repository: Repository) : Task<unit> =
     task {
@@ -132,6 +155,7 @@ let all (endpoints: Endpoints) (repository: Repository) : Task<unit> =
     task {
         let steps: (string * (Endpoints -> Repository -> Task<unit>)) list =
             [ "danbooru-character-list", characterList
+              "danbooru-related-tags", danbooruRelatedTags
               "guide-article", guideArticle
               "civitai-models", civitaiModels
               "civitai-details", civitaiDetails

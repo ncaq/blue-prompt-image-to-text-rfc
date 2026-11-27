@@ -1,0 +1,2289 @@
+{
+  "characters": 204,
+  "minPosts": 100,
+  "threshold": 0.3,
+  "slots": [
+    {
+      "slot": "髪の長さ",
+      "characters": 203,
+      "share": 0.995,
+      "tags": [
+        {
+          "tag": "long_hair",
+          "characters": 180
+        },
+        {
+          "tag": "very_long_hair",
+          "characters": 55
+        },
+        {
+          "tag": "short_hair",
+          "characters": 45
+        },
+        {
+          "tag": "medium_hair",
+          "characters": 4
+        }
+      ],
+      "baseTags": [
+        "airi",
+        "akane",
+        "akari",
+        "akemi",
+        "akira",
+        "ako",
+        "android",
+        "anna",
+        "aoba",
+        "aoi",
+        "aris",
+        "arona",
+        "aru",
+        "asuna",
+        "atsuko",
+        "ayame",
+        "ayane",
+        "ayumu",
+        "azami",
+        "azusa",
+        "beatrice",
+        "big_brother",
+        "binah",
+        "blonde_student_council_president",
+        "cherino",
+        "chiaki",
+        "chihiro",
+        "chinatsu",
+        "chise",
+        "chlorella_observation_club_member",
+        "decagrammaton",
+        "eimi",
+        "ein",
+        "eri",
+        "erika",
+        "erina",
+        "fubuki",
+        "fuuka",
+        "fuyu",
+        "general_student_council_president",
+        "genryumon_member",
+        "hanae",
+        "hanako",
+        "hare",
+        "haruka",
+        "haruna",
+        "hasumi",
+        "hibiki",
+        "hifumi",
+        "hikari",
+        "himari",
+        "hina",
+        "hinata",
+        "hiromi",
+        "hiyori",
+        "hoshino",
+        "hoshino_terror",
+        "ibuki",
+        "ichika",
+        "iori",
+        "iroha",
+        "izumi",
+        "izuna",
+        "junko",
+        "juri",
+        "justice_task_force_member",
+        "justina_follower",
+        "kaede",
+        "kaguya",
+        "kaho",
+        "kai",
+        "kanna",
+        "kanoe",
+        "karen",
+        "karin",
+        "kasumi",
+        "kaya",
+        "kayoko",
+        "kazusa",
+        "kei",
+        "kikyou",
+        "kirara",
+        "kirino",
+        "kisaki",
+        "koharu",
+        "kokona",
+        "kokoro",
+        "konoka",
+        "kotama",
+        "kotone",
+        "kotori",
+        "koyuki",
+        "kurumi",
+        "kuzunoha",
+        "maia",
+        "maki",
+        "makina",
+        "makoto",
+        "malkuth",
+        "mari",
+        "marina",
+        "mashiro",
+        "master_shiba",
+        "megu",
+        "meru",
+        "michiru",
+        "midori",
+        "mika",
+        "mimori",
+        "mina",
+        "minato",
+        "mine",
+        "minori",
+        "mirai",
+        "misaki",
+        "misuzu",
+        "miyako",
+        "miyo",
+        "miyu",
+        "moe",
+        "momiji",
+        "momoi",
+        "momoka",
+        "mutsuki",
+        "nagisa",
+        "nagusa",
+        "natsu",
+        "neru",
+        "niko",
+        "niya",
+        "noa",
+        "nodoka",
+        "nonomi",
+        "nozomi",
+        "ohr",
+        "otogi",
+        "peroro",
+        "pina",
+        "pinky-paca",
+        "plana",
+        "professor_niyaniya",
+        "rabu",
+        "rana",
+        "rei",
+        "reijo",
+        "reisa",
+        "rena",
+        "renge",
+        "rin",
+        "rio",
+        "ritsu",
+        "rumi",
+        "saki",
+        "sakurako",
+        "saori",
+        "satsuki",
+        "saya",
+        "sayuri",
+        "seia",
+        "sena",
+        "serika",
+        "serina",
+        "shigure",
+        "shimiko",
+        "shinon",
+        "shiroko",
+        "shiroko_terror",
+        "shizuko",
+        "shouko",
+        "shun",
+        "shuro",
+        "skullman",
+        "sof",
+        "sora",
+        "subaru",
+        "suiko",
+        "sukeban_(smg)",
+        "sumika",
+        "sumire",
+        "sumomo",
+        "suou",
+        "suzumi",
+        "takane",
+        "toki",
+        "tomoe",
+        "tsubaki",
+        "tsubasa",
+        "tsukuyo",
+        "tsumugi",
+        "tsurugi",
+        "ui",
+        "umika",
+        "utaha",
+        "wakamo",
+        "wavecat",
+        "yakumo",
+        "yoshimi",
+        "youko",
+        "yukari",
+        "yukino",
+        "yume",
+        "yuuka",
+        "yuzu"
+      ]
+    },
+    {
+      "slot": "光輪",
+      "characters": 202,
+      "share": 0.99,
+      "tags": [
+        {
+          "tag": "halo",
+          "characters": 202
+        },
+        {
+          "tag": "blue_halo",
+          "characters": 36
+        },
+        {
+          "tag": "red_halo",
+          "characters": 35
+        },
+        {
+          "tag": "yellow_halo",
+          "characters": 30
+        },
+        {
+          "tag": "pink_halo",
+          "characters": 27
+        },
+        {
+          "tag": "green_halo",
+          "characters": 12
+        },
+        {
+          "tag": "purple_halo",
+          "characters": 10
+        },
+        {
+          "tag": "grey_halo",
+          "characters": 6
+        },
+        {
+          "tag": "brown_halo",
+          "characters": 3
+        },
+        {
+          "tag": "rectangular_halo",
+          "characters": 3
+        },
+        {
+          "tag": "black_halo",
+          "characters": 2
+        },
+        {
+          "tag": "mechanical_halo",
+          "characters": 2
+        },
+        {
+          "tag": "multicolored_halo",
+          "characters": 2
+        },
+        {
+          "tag": "white_halo",
+          "characters": 2
+        },
+        {
+          "tag": "blood_halo",
+          "characters": 1
+        },
+        {
+          "tag": "liquid_halo",
+          "characters": 1
+        },
+        {
+          "tag": "melting_halo",
+          "characters": 1
+        },
+        {
+          "tag": "orange_halo",
+          "characters": 1
+        },
+        {
+          "tag": "star_halo",
+          "characters": 1
+        },
+        {
+          "tag": "two-tone_halo",
+          "characters": 1
+        },
+        {
+          "tag": "winged_halo",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "airi",
+        "akane",
+        "akari",
+        "akemi",
+        "akira",
+        "ako",
+        "android",
+        "anna",
+        "aoba",
+        "aoi",
+        "aris",
+        "arona",
+        "aru",
+        "asuna",
+        "atsuko",
+        "ayame",
+        "ayane",
+        "ayumu",
+        "azami",
+        "azusa",
+        "beatrice",
+        "big_brother",
+        "binah",
+        "blonde_student_council_president",
+        "cherino",
+        "chiaki",
+        "chihiro",
+        "chinatsu",
+        "chise",
+        "chlorella_observation_club_member",
+        "decagrammaton",
+        "eimi",
+        "eri",
+        "erika",
+        "erina",
+        "fubuki",
+        "fuuka",
+        "fuyu",
+        "general_student_council_president",
+        "genryumon_member",
+        "hanae",
+        "hanako",
+        "hare",
+        "haruka",
+        "haruna",
+        "hasumi",
+        "hibiki",
+        "hifumi",
+        "hikari",
+        "himari",
+        "hina",
+        "hinata",
+        "hiromi",
+        "hiyori",
+        "hoshino",
+        "hoshino_terror",
+        "ibuki",
+        "ichika",
+        "iori",
+        "iroha",
+        "izumi",
+        "izuna",
+        "junko",
+        "juri",
+        "justice_task_force_member",
+        "justina_follower",
+        "kaede",
+        "kaguya",
+        "kaho",
+        "kai",
+        "kanna",
+        "kanoe",
+        "karen",
+        "karin",
+        "kasumi",
+        "kaya",
+        "kayoko",
+        "kazusa",
+        "kei",
+        "kikyou",
+        "kirara",
+        "kirino",
+        "kisaki",
+        "koharu",
+        "kokona",
+        "kokoro",
+        "konoka",
+        "kotama",
+        "kotone",
+        "kotori",
+        "koyuki",
+        "kurumi",
+        "kuzunoha",
+        "maia",
+        "maki",
+        "makina",
+        "makoto",
+        "malkuth",
+        "mari",
+        "marina",
+        "mashiro",
+        "master_shiba",
+        "megu",
+        "meru",
+        "michiru",
+        "midori",
+        "mika",
+        "mimori",
+        "mina",
+        "minato",
+        "mine",
+        "minori",
+        "mirai",
+        "misaki",
+        "misuzu",
+        "miyako",
+        "miyo",
+        "miyu",
+        "moe",
+        "momiji",
+        "momoi",
+        "momoka",
+        "mutsuki",
+        "nagisa",
+        "nagusa",
+        "natsu",
+        "natsuki",
+        "neru",
+        "niko",
+        "niya",
+        "noa",
+        "nodoka",
+        "nonomi",
+        "nozomi",
+        "ohr",
+        "otogi",
+        "peroro",
+        "pina",
+        "pinky-paca",
+        "plana",
+        "professor_niyaniya",
+        "rabu",
+        "rana",
+        "rei",
+        "reijo",
+        "reisa",
+        "rena",
+        "renge",
+        "rin",
+        "rio",
+        "ritsu",
+        "rumi",
+        "saki",
+        "sakurako",
+        "saori",
+        "satsuki",
+        "saya",
+        "sayuri",
+        "seia",
+        "sena",
+        "serika",
+        "serina",
+        "shigure",
+        "shimiko",
+        "shinon",
+        "shiroko",
+        "shiroko_terror",
+        "shizuko",
+        "shouko",
+        "shun",
+        "shuro",
+        "skullman",
+        "sora",
+        "subaru",
+        "suiko",
+        "sukeban_(smg)",
+        "sumika",
+        "sumire",
+        "sumomo",
+        "suou",
+        "suzumi",
+        "takane",
+        "toki",
+        "tomoe",
+        "tsubaki",
+        "tsubasa",
+        "tsukuyo",
+        "tsumugi",
+        "tsurugi",
+        "ui",
+        "umika",
+        "utaha",
+        "wakamo",
+        "wavecat",
+        "yakumo",
+        "yoshimi",
+        "youko",
+        "yukari",
+        "yukino",
+        "yume",
+        "yuuka",
+        "yuzu"
+      ]
+    },
+    {
+      "slot": "髪色",
+      "characters": 202,
+      "share": 0.99,
+      "tags": [
+        {
+          "tag": "black_hair",
+          "characters": 57
+        },
+        {
+          "tag": "grey_hair",
+          "characters": 36
+        },
+        {
+          "tag": "blonde_hair",
+          "characters": 35
+        },
+        {
+          "tag": "pink_hair",
+          "characters": 34
+        },
+        {
+          "tag": "white_hair",
+          "characters": 32
+        },
+        {
+          "tag": "brown_hair",
+          "characters": 18
+        },
+        {
+          "tag": "blue_hair",
+          "characters": 14
+        },
+        {
+          "tag": "purple_hair",
+          "characters": 13
+        },
+        {
+          "tag": "green_hair",
+          "characters": 12
+        },
+        {
+          "tag": "red_hair",
+          "characters": 12
+        },
+        {
+          "tag": "orange_hair",
+          "characters": 5
+        },
+        {
+          "tag": "aqua_hair",
+          "characters": 2
+        }
+      ],
+      "baseTags": [
+        "airi",
+        "akane",
+        "akari",
+        "akemi",
+        "akira",
+        "ako",
+        "anna",
+        "aoba",
+        "aoi",
+        "aris",
+        "arona",
+        "aru",
+        "asuna",
+        "atsuko",
+        "ayame",
+        "ayane",
+        "ayumu",
+        "azami",
+        "azusa",
+        "beatrice",
+        "big_brother",
+        "binah",
+        "blonde_student_council_president",
+        "cherino",
+        "chiaki",
+        "chihiro",
+        "chinatsu",
+        "chise",
+        "chlorella_observation_club_member",
+        "decagrammaton",
+        "eimi",
+        "ein",
+        "eri",
+        "erika",
+        "erina",
+        "fubuki",
+        "fuuka",
+        "fuyu",
+        "general_student_council_president",
+        "genryumon_member",
+        "hanae",
+        "hanako",
+        "hare",
+        "haruka",
+        "haruna",
+        "hasumi",
+        "hibiki",
+        "hifumi",
+        "hikari",
+        "himari",
+        "hina",
+        "hinata",
+        "hiromi",
+        "hiyori",
+        "hoshino",
+        "hoshino_terror",
+        "ibuki",
+        "ichika",
+        "iori",
+        "iroha",
+        "izumi",
+        "izuna",
+        "junko",
+        "juri",
+        "justice_task_force_member",
+        "justina_follower",
+        "kaede",
+        "kaguya",
+        "kaho",
+        "kai",
+        "kanna",
+        "kanoe",
+        "karen",
+        "karin",
+        "kasumi",
+        "kaya",
+        "kayoko",
+        "kazusa",
+        "kei",
+        "kikyou",
+        "kirara",
+        "kirino",
+        "kisaki",
+        "koharu",
+        "kokona",
+        "kokoro",
+        "konoka",
+        "kotama",
+        "kotone",
+        "kotori",
+        "koyuki",
+        "kurumi",
+        "kuzunoha",
+        "maia",
+        "maki",
+        "makina",
+        "makoto",
+        "malkuth",
+        "mari",
+        "marina",
+        "mashiro",
+        "master_shiba",
+        "megu",
+        "meru",
+        "michiru",
+        "midori",
+        "mika",
+        "mimori",
+        "mina",
+        "minato",
+        "mine",
+        "minori",
+        "mirai",
+        "misaki",
+        "misuzu",
+        "miyako",
+        "miyo",
+        "miyu",
+        "moe",
+        "momiji",
+        "momoi",
+        "momoka",
+        "mutsuki",
+        "nagisa",
+        "nagusa",
+        "natsu",
+        "natsuki",
+        "neru",
+        "niko",
+        "niya",
+        "noa",
+        "nodoka",
+        "nonomi",
+        "nozomi",
+        "ohr",
+        "otogi",
+        "peroro",
+        "pina",
+        "pinky-paca",
+        "plana",
+        "professor_niyaniya",
+        "rabu",
+        "rana",
+        "rei",
+        "reijo",
+        "reisa",
+        "rena",
+        "renge",
+        "rin",
+        "rio",
+        "ritsu",
+        "rumi",
+        "saki",
+        "sakurako",
+        "saori",
+        "satsuki",
+        "saya",
+        "sayuri",
+        "seia",
+        "sena",
+        "serika",
+        "serina",
+        "shigure",
+        "shimiko",
+        "shinon",
+        "shiroko",
+        "shiroko_terror",
+        "shizuko",
+        "shouko",
+        "shun",
+        "shuro",
+        "skullman",
+        "sof",
+        "sora",
+        "subaru",
+        "suiko",
+        "sukeban_(smg)",
+        "sumika",
+        "sumire",
+        "sumomo",
+        "suou",
+        "suzumi",
+        "takane",
+        "toki",
+        "tomoe",
+        "tsubaki",
+        "tsubasa",
+        "tsukuyo",
+        "tsumugi",
+        "tsurugi",
+        "ui",
+        "umika",
+        "utaha",
+        "wakamo",
+        "yakumo",
+        "yoshimi",
+        "youko",
+        "yukari",
+        "yukino",
+        "yume",
+        "yuuka",
+        "yuzu"
+      ]
+    },
+    {
+      "slot": "瞳の色",
+      "characters": 187,
+      "share": 0.917,
+      "tags": [
+        {
+          "tag": "blue_eyes",
+          "characters": 45
+        },
+        {
+          "tag": "yellow_eyes",
+          "characters": 39
+        },
+        {
+          "tag": "purple_eyes",
+          "characters": 34
+        },
+        {
+          "tag": "red_eyes",
+          "characters": 33
+        },
+        {
+          "tag": "green_eyes",
+          "characters": 23
+        },
+        {
+          "tag": "pink_eyes",
+          "characters": 9
+        },
+        {
+          "tag": "grey_eyes",
+          "characters": 6
+        },
+        {
+          "tag": "black_eyes",
+          "characters": 4
+        },
+        {
+          "tag": "heterochromia",
+          "characters": 4
+        },
+        {
+          "tag": "brown_eyes",
+          "characters": 3
+        },
+        {
+          "tag": "orange_eyes",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "airi",
+        "akane",
+        "akari",
+        "akira",
+        "ako",
+        "anna",
+        "aoba",
+        "aoi",
+        "aris",
+        "arona",
+        "aru",
+        "asuna",
+        "atsuko",
+        "ayame",
+        "ayane",
+        "ayumu",
+        "azami",
+        "azusa",
+        "big_brother",
+        "binah",
+        "blonde_student_council_president",
+        "cherino",
+        "chiaki",
+        "chihiro",
+        "chinatsu",
+        "chise",
+        "decagrammaton",
+        "eimi",
+        "ein",
+        "erika",
+        "erina",
+        "fubuki",
+        "fuuka",
+        "fuyu",
+        "general_student_council_president",
+        "genryumon_member",
+        "hanae",
+        "hanako",
+        "hare",
+        "haruka",
+        "haruna",
+        "hasumi",
+        "hibiki",
+        "hifumi",
+        "hikari",
+        "himari",
+        "hina",
+        "hinata",
+        "hiromi",
+        "hoshino",
+        "hoshino_terror",
+        "ibuki",
+        "iori",
+        "iroha",
+        "izumi",
+        "izuna",
+        "junko",
+        "juri",
+        "justice_task_force_member",
+        "justina_follower",
+        "kaede",
+        "kaguya",
+        "kaho",
+        "kanna",
+        "kanoe",
+        "karen",
+        "karin",
+        "kasumi",
+        "kaya",
+        "kayoko",
+        "kazusa",
+        "kei",
+        "kikyou",
+        "kirara",
+        "kirino",
+        "kisaki",
+        "koharu",
+        "kokoro",
+        "konoka",
+        "kotama",
+        "kotori",
+        "koyuki",
+        "kurumi",
+        "kuzunoha",
+        "maia",
+        "maki",
+        "makina",
+        "malkuth",
+        "mari",
+        "marina",
+        "mashiro",
+        "master_shiba",
+        "megu",
+        "meru",
+        "michiru",
+        "midori",
+        "mika",
+        "mimori",
+        "mina",
+        "minato",
+        "mine",
+        "minori",
+        "mirai",
+        "misaki",
+        "misuzu",
+        "miyako",
+        "miyo",
+        "miyu",
+        "moe",
+        "momiji",
+        "momoi",
+        "momoka",
+        "mutsuki",
+        "nagisa",
+        "nagusa",
+        "natsu",
+        "natsuki",
+        "neru",
+        "niko",
+        "noa",
+        "nodoka",
+        "nonomi",
+        "nozomi",
+        "ohr",
+        "otogi",
+        "peroro",
+        "pina",
+        "pinky-paca",
+        "plana",
+        "professor_niyaniya",
+        "rabu",
+        "rana",
+        "rei",
+        "reijo",
+        "reisa",
+        "rena",
+        "renge",
+        "rin",
+        "rio",
+        "ritsu",
+        "rumi",
+        "saki",
+        "sakurako",
+        "saori",
+        "saya",
+        "sayuri",
+        "seia",
+        "sena",
+        "serika",
+        "serina",
+        "shigure",
+        "shimiko",
+        "shinon",
+        "shiroko",
+        "shiroko_terror",
+        "shizuko",
+        "shun",
+        "shuro",
+        "skullman",
+        "sof",
+        "sora",
+        "subaru",
+        "suiko",
+        "sumika",
+        "sumire",
+        "sumomo",
+        "suou",
+        "suzumi",
+        "takane",
+        "toki",
+        "tomoe",
+        "tsubaki",
+        "tsubasa",
+        "tsukuyo",
+        "tsumugi",
+        "tsurugi",
+        "ui",
+        "umika",
+        "utaha",
+        "wakamo",
+        "yakumo",
+        "youko",
+        "yukari",
+        "yukino",
+        "yume",
+        "yuuka",
+        "yuzu"
+      ]
+    },
+    {
+      "slot": "髪型",
+      "characters": 101,
+      "share": 0.495,
+      "tags": [
+        {
+          "tag": "twintails",
+          "characters": 39
+        },
+        {
+          "tag": "braid",
+          "characters": 28
+        },
+        {
+          "tag": "hair_bun",
+          "characters": 17
+        },
+        {
+          "tag": "ponytail",
+          "characters": 13
+        },
+        {
+          "tag": "double_bun",
+          "characters": 9
+        },
+        {
+          "tag": "two_side_up",
+          "characters": 9
+        },
+        {
+          "tag": "side_ponytail",
+          "characters": 6
+        },
+        {
+          "tag": "twin_braids",
+          "characters": 5
+        },
+        {
+          "tag": "low_twintails",
+          "characters": 4
+        },
+        {
+          "tag": "single_braid",
+          "characters": 4
+        },
+        {
+          "tag": "one_side_up",
+          "characters": 2
+        },
+        {
+          "tag": "cone_hair_bun",
+          "characters": 1
+        },
+        {
+          "tag": "hime_cut",
+          "characters": 1
+        },
+        {
+          "tag": "ribbon_in_braid",
+          "characters": 1
+        },
+        {
+          "tag": "short_twintails",
+          "characters": 1
+        },
+        {
+          "tag": "single_hair_bun",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "akari",
+        "aoba",
+        "aris",
+        "arona",
+        "atsuko",
+        "ayame",
+        "ayumu",
+        "big_brother",
+        "chinatsu",
+        "chise",
+        "chlorella_observation_club_member",
+        "eimi",
+        "ein",
+        "eri",
+        "erika",
+        "fubuki",
+        "fuuka",
+        "general_student_council_president",
+        "genryumon_member",
+        "hanae",
+        "hanako",
+        "hare",
+        "haruna",
+        "hasumi",
+        "hifumi",
+        "hikari",
+        "hiyori",
+        "ibuki",
+        "iori",
+        "izumi",
+        "junko",
+        "kaede",
+        "kaguya",
+        "kanoe",
+        "karen",
+        "karin",
+        "kayoko",
+        "kirara",
+        "kirino",
+        "kisaki",
+        "koharu",
+        "kokoro",
+        "kotama",
+        "kotori",
+        "koyuki",
+        "kurumi",
+        "kuzunoha",
+        "maia",
+        "maki",
+        "makina",
+        "master_shiba",
+        "megu",
+        "michiru",
+        "mika",
+        "mimori",
+        "mina",
+        "minato",
+        "mine",
+        "miyako",
+        "miyo",
+        "moe",
+        "momiji",
+        "momoka",
+        "mutsuki",
+        "natsu",
+        "natsuki",
+        "neru",
+        "nodoka",
+        "nozomi",
+        "ohr",
+        "otogi",
+        "peroro",
+        "pinky-paca",
+        "plana",
+        "reijo",
+        "reisa",
+        "rena",
+        "renge",
+        "sena",
+        "serika",
+        "serina",
+        "shimiko",
+        "shinon",
+        "shizuko",
+        "shouko",
+        "shun",
+        "sof",
+        "sora",
+        "subaru",
+        "suiko",
+        "sukeban_(smg)",
+        "sumire",
+        "sumomo",
+        "toki",
+        "tomoe",
+        "tsubasa",
+        "wavecat",
+        "yakumo",
+        "yoshimi",
+        "youko",
+        "yuuka"
+      ]
+    },
+    {
+      "slot": "胸の大きさ",
+      "characters": 91,
+      "share": 0.446,
+      "tags": [
+        {
+          "tag": "large_breasts",
+          "characters": 71
+        },
+        {
+          "tag": "small_breasts",
+          "characters": 13
+        },
+        {
+          "tag": "flat_chest",
+          "characters": 4
+        },
+        {
+          "tag": "huge_breasts",
+          "characters": 4
+        },
+        {
+          "tag": "medium_breasts",
+          "characters": 3
+        }
+      ],
+      "baseTags": [
+        "akane",
+        "akari",
+        "akemi",
+        "ako",
+        "anna",
+        "aru",
+        "asuna",
+        "ayumu",
+        "azami",
+        "chihiro",
+        "chinatsu",
+        "chise",
+        "chlorella_observation_club_member",
+        "eimi",
+        "eri",
+        "erina",
+        "fubuki",
+        "fuyu",
+        "hanae",
+        "hanako",
+        "haruna",
+        "hasumi",
+        "hibiki",
+        "hina",
+        "hinata",
+        "hiyori",
+        "izumi",
+        "juri",
+        "kaede",
+        "kaguya",
+        "kaho",
+        "kai",
+        "kanna",
+        "karin",
+        "kirara",
+        "kisaki",
+        "kokona",
+        "kokoro",
+        "kotone",
+        "kotori",
+        "kuzunoha",
+        "makina",
+        "makoto",
+        "marina",
+        "megu",
+        "meru",
+        "mika",
+        "mimori",
+        "minato",
+        "mine",
+        "mirai",
+        "misuzu",
+        "moe",
+        "momoka",
+        "natsuki",
+        "neru",
+        "niya",
+        "noa",
+        "nonomi",
+        "pina",
+        "reijo",
+        "renge",
+        "rin",
+        "rio",
+        "rumi",
+        "saki",
+        "sakurako",
+        "saori",
+        "satsuki",
+        "sayuri",
+        "seia",
+        "sena",
+        "shimiko",
+        "shinon",
+        "shiroko",
+        "shiroko_terror",
+        "shizuko",
+        "shuro",
+        "sukeban_(smg)",
+        "sumire",
+        "sumomo",
+        "suou",
+        "toki",
+        "tomoe",
+        "tsubaki",
+        "tsukuyo",
+        "tsurugi",
+        "wakamo",
+        "yukari",
+        "yume",
+        "yuuka"
+      ]
+    },
+    {
+      "slot": "前髪",
+      "characters": 81,
+      "share": 0.397,
+      "tags": [
+        {
+          "tag": "hair_between_eyes",
+          "characters": 55
+        },
+        {
+          "tag": "hair_over_one_eye",
+          "characters": 18
+        },
+        {
+          "tag": "hair_intakes",
+          "characters": 5
+        },
+        {
+          "tag": "double-parted_bangs",
+          "characters": 4
+        },
+        {
+          "tag": "crossed_bangs",
+          "characters": 2
+        },
+        {
+          "tag": "hair_over_eyes",
+          "characters": 2
+        },
+        {
+          "tag": "long_hair_between_eyes",
+          "characters": 2
+        },
+        {
+          "tag": "parted_bangs",
+          "characters": 2
+        },
+        {
+          "tag": "blunt_bangs",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "akane",
+        "akari",
+        "akira",
+        "ako",
+        "aris",
+        "arona",
+        "asuna",
+        "atsuko",
+        "azusa",
+        "big_brother",
+        "chihiro",
+        "chlorella_observation_club_member",
+        "decagrammaton",
+        "ein",
+        "eri",
+        "erika",
+        "general_student_council_president",
+        "hanako",
+        "haruka",
+        "hasumi",
+        "hifumi",
+        "hina",
+        "hinata",
+        "hiyori",
+        "hoshino",
+        "hoshino_terror",
+        "iori",
+        "iroha",
+        "izuna",
+        "junko",
+        "juri",
+        "justice_task_force_member",
+        "kaede",
+        "kaguya",
+        "kaho",
+        "kanna",
+        "kanoe",
+        "karen",
+        "kasumi",
+        "kayoko",
+        "kei",
+        "kokoro",
+        "kotori",
+        "koyuki",
+        "kurumi",
+        "kuzunoha",
+        "maki",
+        "makina",
+        "makoto",
+        "malkuth",
+        "mari",
+        "master_shiba",
+        "michiru",
+        "mina",
+        "minori",
+        "momoka",
+        "neru",
+        "ohr",
+        "peroro",
+        "pinky-paca",
+        "plana",
+        "professor_niyaniya",
+        "rabu",
+        "rana",
+        "reijo",
+        "rena",
+        "rumi",
+        "sakurako",
+        "sayuri",
+        "serika",
+        "shigure",
+        "shiroko_terror",
+        "skullman",
+        "sof",
+        "sumomo",
+        "suzumi",
+        "tsubaki",
+        "tsukuyo",
+        "ui",
+        "yukino",
+        "yume"
+      ]
+    },
+    {
+      "slot": "耳",
+      "characters": 80,
+      "share": 0.392,
+      "tags": [
+        {
+          "tag": "animal_ears",
+          "characters": 58
+        },
+        {
+          "tag": "pointy_ears",
+          "characters": 23
+        },
+        {
+          "tag": "animal_ear_fluff",
+          "characters": 20
+        },
+        {
+          "tag": "cat_ears",
+          "characters": 13
+        },
+        {
+          "tag": "fox_ears",
+          "characters": 10
+        },
+        {
+          "tag": "extra_ears",
+          "characters": 9
+        },
+        {
+          "tag": "rabbit_ears",
+          "characters": 8
+        },
+        {
+          "tag": "dog_ears",
+          "characters": 4
+        },
+        {
+          "tag": "wolf_ears",
+          "characters": 3
+        },
+        {
+          "tag": "colored_inner_animal_ears",
+          "characters": 2
+        },
+        {
+          "tag": "raccoon_ears",
+          "characters": 2
+        },
+        {
+          "tag": "tiger_ears",
+          "characters": 2
+        },
+        {
+          "tag": "floppy_ears",
+          "characters": 1
+        },
+        {
+          "tag": "lop_rabbit_ears",
+          "characters": 1
+        },
+        {
+          "tag": "mouse_ears",
+          "characters": 1
+        },
+        {
+          "tag": "panther_ears",
+          "characters": 1
+        },
+        {
+          "tag": "weasel_ears",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "airi",
+        "akane",
+        "akira",
+        "android",
+        "aoi",
+        "asuna",
+        "ayame",
+        "ayane",
+        "ayumu",
+        "chiaki",
+        "chinatsu",
+        "chlorella_observation_club_member",
+        "hibiki",
+        "hikari",
+        "himari",
+        "ibuki",
+        "iori",
+        "izuna",
+        "junko",
+        "juri",
+        "justina_follower",
+        "kaede",
+        "kaguya",
+        "kaho",
+        "kanna",
+        "karen",
+        "karin",
+        "kazusa",
+        "kikyou",
+        "kirino",
+        "kokona",
+        "kurumi",
+        "kuzunoha",
+        "makoto",
+        "mari",
+        "master_shiba",
+        "megu",
+        "michiru",
+        "midori",
+        "mine",
+        "misuzu",
+        "miyako",
+        "miyu",
+        "moe",
+        "momoi",
+        "momoka",
+        "mutsuki",
+        "nagisa",
+        "natsu",
+        "neru",
+        "niko",
+        "nodoka",
+        "nozomi",
+        "otogi",
+        "pina",
+        "renge",
+        "rin",
+        "rumi",
+        "saki",
+        "saya",
+        "seia",
+        "serika",
+        "shigure",
+        "shinon",
+        "shiroko",
+        "shiroko_terror",
+        "shizuko",
+        "shun",
+        "shuro",
+        "sumomo",
+        "toki",
+        "tsubaki",
+        "tsukuyo",
+        "umika",
+        "utaha",
+        "wakamo",
+        "yakumo",
+        "yoshimi",
+        "yukino",
+        "yuzu"
+      ]
+    },
+    {
+      "slot": "アホ毛",
+      "characters": 38,
+      "share": 0.186,
+      "tags": [
+        {
+          "tag": "ahoge",
+          "characters": 35
+        },
+        {
+          "tag": "antenna_hair",
+          "characters": 3
+        },
+        {
+          "tag": "huge_ahoge",
+          "characters": 2
+        }
+      ],
+      "baseTags": [
+        "akari",
+        "ayame",
+        "ayane",
+        "ayumu",
+        "binah",
+        "fubuki",
+        "fuyu",
+        "hanako",
+        "hina",
+        "hoshino",
+        "hoshino_terror",
+        "izumi",
+        "kaede",
+        "kasumi",
+        "kaya",
+        "kirino",
+        "kokoro",
+        "kotama",
+        "kotori",
+        "kuzunoha",
+        "maia",
+        "maki",
+        "makina",
+        "meru",
+        "miyu",
+        "momoka",
+        "natsu",
+        "neru",
+        "otogi",
+        "reisa",
+        "ritsu",
+        "shimiko",
+        "shiroko_terror",
+        "shouko",
+        "sumomo",
+        "tsurugi",
+        "yoshimi",
+        "yume"
+      ]
+    },
+    {
+      "slot": "尾",
+      "characters": 30,
+      "share": 0.147,
+      "tags": [
+        {
+          "tag": "tail",
+          "characters": 30
+        },
+        {
+          "tag": "demon_tail",
+          "characters": 8
+        },
+        {
+          "tag": "black_tail",
+          "characters": 4
+        },
+        {
+          "tag": "cat_tail",
+          "characters": 4
+        },
+        {
+          "tag": "fox_tail",
+          "characters": 4
+        },
+        {
+          "tag": "mechanical_tail",
+          "characters": 2
+        },
+        {
+          "tag": "cetacean_tail",
+          "characters": 1
+        },
+        {
+          "tag": "dog_tail",
+          "characters": 1
+        },
+        {
+          "tag": "dragon_tail",
+          "characters": 1
+        },
+        {
+          "tag": "fish_tail",
+          "characters": 1
+        },
+        {
+          "tag": "raccoon_tail",
+          "characters": 1
+        },
+        {
+          "tag": "segmented_tail",
+          "characters": 1
+        },
+        {
+          "tag": "weasel_tail",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "akira",
+        "chlorella_observation_club_member",
+        "ein",
+        "erika",
+        "haruna",
+        "hibiki",
+        "hikari",
+        "ibuki",
+        "iori",
+        "izuna",
+        "kaguya",
+        "kasumi",
+        "kikyou",
+        "kotone",
+        "kuzunoha",
+        "megu",
+        "michiru",
+        "midori",
+        "momoi",
+        "momoka",
+        "nozomi",
+        "ohr",
+        "renge",
+        "saya",
+        "seia",
+        "shigure",
+        "sof",
+        "sumomo",
+        "wakamo",
+        "yakumo"
+      ]
+    },
+    {
+      "slot": "角",
+      "characters": 25,
+      "share": 0.123,
+      "tags": [
+        {
+          "tag": "horns",
+          "characters": 25
+        },
+        {
+          "tag": "demon_horns",
+          "characters": 17
+        },
+        {
+          "tag": "black_horns",
+          "characters": 9
+        },
+        {
+          "tag": "red_horns",
+          "characters": 3
+        },
+        {
+          "tag": "gradient_horns",
+          "characters": 1
+        },
+        {
+          "tag": "multicolored_horns",
+          "characters": 1
+        },
+        {
+          "tag": "multiple_horns",
+          "characters": 1
+        },
+        {
+          "tag": "orange_horns",
+          "characters": 1
+        },
+        {
+          "tag": "skin-covered_horns",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "akari",
+        "aru",
+        "ayumu",
+        "chiaki",
+        "chinatsu",
+        "chise",
+        "erika",
+        "fuuka",
+        "haruka",
+        "hina",
+        "ibuki",
+        "izumi",
+        "junko",
+        "juri",
+        "kasumi",
+        "kayoko",
+        "kirara",
+        "makoto",
+        "megu",
+        "momoka",
+        "niya",
+        "renge",
+        "satsuki",
+        "sena",
+        "sumomo"
+      ]
+    },
+    {
+      "slot": "髪の配色",
+      "characters": 25,
+      "share": 0.123,
+      "tags": [
+        {
+          "tag": "multicolored_hair",
+          "characters": 25
+        },
+        {
+          "tag": "colored_inner_hair",
+          "characters": 11
+        },
+        {
+          "tag": "two-tone_hair",
+          "characters": 9
+        },
+        {
+          "tag": "streaked_hair",
+          "characters": 6
+        },
+        {
+          "tag": "split-color_hair",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "airi",
+        "arona",
+        "ayumu",
+        "azami",
+        "blonde_student_council_president",
+        "fubuki",
+        "general_student_council_president",
+        "haruka",
+        "kaguya",
+        "kai",
+        "kayoko",
+        "kazusa",
+        "kokona",
+        "makina",
+        "minato",
+        "pina",
+        "plana",
+        "reisa",
+        "rena",
+        "rin",
+        "saori",
+        "sumomo",
+        "tsubasa",
+        "tsukuyo",
+        "wakamo"
+      ]
+    },
+    {
+      "slot": "翼",
+      "characters": 22,
+      "share": 0.108,
+      "tags": [
+        {
+          "tag": "wings",
+          "characters": 22
+        },
+        {
+          "tag": "feathered_wings",
+          "characters": 12
+        },
+        {
+          "tag": "black_wings",
+          "characters": 8
+        },
+        {
+          "tag": "low_wings",
+          "characters": 6
+        },
+        {
+          "tag": "white_wings",
+          "characters": 6
+        },
+        {
+          "tag": "demon_wings",
+          "characters": 5
+        },
+        {
+          "tag": "angel_wings",
+          "characters": 3
+        },
+        {
+          "tag": "head_wings",
+          "characters": 2
+        },
+        {
+          "tag": "blue_wings",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "ayumu",
+        "azusa",
+        "big_brother",
+        "haruna",
+        "hasumi",
+        "hina",
+        "ibuki",
+        "ichika",
+        "junko",
+        "karen",
+        "kayoko",
+        "koharu",
+        "mashiro",
+        "mika",
+        "mine",
+        "nagisa",
+        "pinky-paca",
+        "skullman",
+        "sora",
+        "suzumi",
+        "tsurugi",
+        "wavecat"
+      ]
+    },
+    {
+      "slot": "牙",
+      "characters": 15,
+      "share": 0.074,
+      "tags": [
+        {
+          "tag": "fang",
+          "characters": 13
+        },
+        {
+          "tag": "skin_fang",
+          "characters": 5
+        },
+        {
+          "tag": "sharp_teeth",
+          "characters": 2
+        }
+      ],
+      "baseTags": [
+        "erina",
+        "hanae",
+        "hoshino",
+        "izuna",
+        "kaede",
+        "kanna",
+        "kasumi",
+        "kirara",
+        "koyuki",
+        "makina",
+        "megu",
+        "nozomi",
+        "pina",
+        "rabu",
+        "yukari"
+      ]
+    },
+    {
+      "slot": "ほくろ",
+      "characters": 13,
+      "share": 0.064,
+      "tags": [
+        {
+          "tag": "mole",
+          "characters": 13
+        },
+        {
+          "tag": "mole_under_eye",
+          "characters": 9
+        },
+        {
+          "tag": "mole_on_breast",
+          "characters": 2
+        },
+        {
+          "tag": "mole_on_thigh",
+          "characters": 1
+        },
+        {
+          "tag": "mole_under_mouth",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "akemi",
+        "aoi",
+        "asuna",
+        "fuyu",
+        "hasumi",
+        "himari",
+        "juri",
+        "kaho",
+        "kokoro",
+        "neru",
+        "niya",
+        "reijo",
+        "satsuki"
+      ]
+    },
+    {
+      "slot": "特殊な瞳",
+      "characters": 13,
+      "share": 0.064,
+      "tags": [
+        {
+          "tag": "symbol-shaped_pupils",
+          "characters": 5
+        },
+        {
+          "tag": "x-shaped_pupils",
+          "characters": 5
+        },
+        {
+          "tag": "bright_pupils",
+          "characters": 2
+        },
+        {
+          "tag": "mismatched_pupils",
+          "characters": 2
+        },
+        {
+          "tag": "slit_pupils",
+          "characters": 2
+        },
+        {
+          "tag": "white_pupils",
+          "characters": 2
+        },
+        {
+          "tag": "extra_pupils",
+          "characters": 1
+        },
+        {
+          "tag": "horizontal_pupils",
+          "characters": 1
+        },
+        {
+          "tag": "ringed_eyes",
+          "characters": 1
+        }
+      ],
+      "baseTags": [
+        "azami",
+        "decagrammaton",
+        "ein",
+        "karen",
+        "kaya",
+        "kei",
+        "malkuth",
+        "ohr",
+        "rio",
+        "shiroko",
+        "shiroko_terror",
+        "shouko",
+        "sof"
+      ]
+    },
+    {
+      "slot": "人外の肌",
+      "characters": 6,
+      "share": 0.029,
+      "tags": [
+        {
+          "tag": "colored_skin",
+          "characters": 6
+        },
+        {
+          "tag": "white_skin",
+          "characters": 5
+        },
+        {
+          "tag": "red_skin",
+          "characters": 1
+        }
+      ],
+      "baseTags": ["beatrice", "decagrammaton", "ein", "malkuth", "ohr", "sof"]
+    },
+    {
+      "slot": "化粧とネイル",
+      "characters": 5,
+      "share": 0.025,
+      "tags": [
+        {
+          "tag": "black_nails",
+          "characters": 2
+        },
+        {
+          "tag": "nail_polish",
+          "characters": 2
+        },
+        {
+          "tag": "makeup",
+          "characters": 1
+        },
+        {
+          "tag": "multicolored_nails",
+          "characters": 1
+        },
+        {
+          "tag": "pink_nails",
+          "characters": 1
+        }
+      ],
+      "baseTags": ["karen", "kirara", "shuro", "sumika", "yukari"]
+    },
+    {
+      "slot": "その他の人外の部位",
+      "characters": 5,
+      "share": 0.025,
+      "tags": [
+        {
+          "tag": "head_wings",
+          "characters": 2
+        },
+        {
+          "tag": "extra_eyes",
+          "characters": 1
+        },
+        {
+          "tag": "fins",
+          "characters": 1
+        },
+        {
+          "tag": "snake_hair",
+          "characters": 1
+        }
+      ],
+      "baseTags": ["azami", "beatrice", "koharu", "kotone", "suzumi"]
+    },
+    {
+      "slot": "肌の色",
+      "characters": 5,
+      "share": 0.025,
+      "tags": [
+        {
+          "tag": "dark-skinned_female",
+          "characters": 5
+        },
+        {
+          "tag": "dark_skin",
+          "characters": 5
+        }
+      ],
+      "baseTags": ["iori", "karin", "natsuki", "shinon", "sumomo"]
+    },
+    {
+      "slot": "横髪",
+      "characters": 4,
+      "share": 0.02,
+      "tags": [
+        {
+          "tag": "sidelocks",
+          "characters": 4
+        }
+      ],
+      "baseTags": ["karen", "kaya", "midori", "shouko"]
+    },
+    {
+      "slot": "機械の部位",
+      "characters": 3,
+      "share": 0.015,
+      "tags": [
+        {
+          "tag": "robot",
+          "characters": 2
+        },
+        {
+          "tag": "mechanical_hands",
+          "characters": 1
+        }
+      ],
+      "baseTags": ["android", "binah", "ein"]
+    },
+    {
+      "slot": "傷と包帯と絆創膏",
+      "characters": 3,
+      "share": 0.015,
+      "tags": [
+        {
+          "tag": "bandaid",
+          "characters": 2
+        },
+        {
+          "tag": "bandaged_arm",
+          "characters": 1
+        },
+        {
+          "tag": "bandaged_leg",
+          "characters": 1
+        },
+        {
+          "tag": "bandages",
+          "characters": 1
+        },
+        {
+          "tag": "bandaid_hair_ornament",
+          "characters": 1
+        },
+        {
+          "tag": "bandaid_on_face",
+          "characters": 1
+        },
+        {
+          "tag": "bandaid_on_nose",
+          "characters": 1
+        }
+      ],
+      "baseTags": ["hanae", "rei", "shuro"]
+    },
+    {
+      "slot": "目と眉の形",
+      "characters": 2,
+      "share": 0.01,
+      "tags": [
+        {
+          "tag": "thick_eyebrows",
+          "characters": 1
+        },
+        {
+          "tag": "tsurime",
+          "characters": 1
+        }
+      ],
+      "baseTags": ["kaho", "karen"]
+    },
+    {
+      "slot": "そばかす、模様、日焼け跡",
+      "characters": 1,
+      "share": 0.005,
+      "tags": [
+        {
+          "tag": "forehead_jewel",
+          "characters": 1
+        }
+      ],
+      "baseTags": ["ayumu"]
+    },
+    {
+      "slot": "体格",
+      "characters": 1,
+      "share": 0.005,
+      "tags": [
+        {
+          "tag": "muscular_female",
+          "characters": 1
+        }
+      ],
+      "baseTags": ["akemi"]
+    },
+    {
+      "slot": "刺青",
+      "characters": 0,
+      "share": 0,
+      "tags": [],
+      "baseTags": []
+    },
+    {
+      "slot": "髪質",
+      "characters": 0,
+      "share": 0,
+      "tags": [],
+      "baseTags": []
+    }
+  ]
+}
