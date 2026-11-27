@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Str.fs" />
+    <Compile Include="TextFile.fs" />
+    <Compile Include="JsonCodec.fs" />
+    <Compile Include="JsonFile.fs" />
+    <Compile Include="Http.fs" />
+    <Compile Include="Frequency.fs" />
+    <Compile Include="Attributes.fs" />
+    <Compile Include="Wd14.fs" />
+    <Compile Include="Wd14Category.fs" />
+    <Compile Include="Civitai.fs" />
+    <Compile Include="Danbooru.fs" />
+    <Compile Include="CharacterList.fs" />
+    <Compile Include="Guide.fs" />
+    <Compile Include="AnimaLora.fs" />
+    <Compile Include="LoraDescription.fs" />
+    <Compile Include="Dataset.fs" />
+    <Compile Include="Resolution.fs" />
+    <Compile Include="Appearance.fs" />
+    <Compile Include="Repository.fs" />
+    <Compile Include="Fetch.fs" />
+    <Compile Include="Build.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AngleSharp" Version="1.10.5" />
+    <PackageReference Include="Argu" Version="6.2.5" />
+    <PackageReference Include="FSharp.SystemTextJson" Version="1.4.36" />
+  </ItemGroup>
+</Project>

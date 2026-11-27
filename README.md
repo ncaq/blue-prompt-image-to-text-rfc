@@ -16,8 +16,9 @@
 - `03-appearance-template.md`: 見た目タグを頭から足へ書くための記入テンプレート
 - `data/`: 取得したデータと、それを加工したデータ
 - `data/raw/`: ダウンロードしたままの一次資料
-- `src/blue_prompt_rfc/`: 取得と解析を行う`blue-prompt-rfc`コマンドのPythonパッケージ
-- `tests/`: そのテスト
+- `src/BluePromptRfc/`: 取得と解析を行う`blue-prompt-rfc`コマンドのF#プロジェクト
+- `src/BluePromptRfc.Analyzers/`: リントに使う自作のF#アナライザー
+- `test/BluePromptRfc.Test/`: そのテスト
 
 ---
 
@@ -61,8 +62,10 @@ nix-fast-build --option eval-cache false --no-link --skip-cached --no-nom
 ## データの生成
 
 取得と解析は`blue-prompt-rfc`コマンドのサブコマンドとして実行します。
-開発シェルではソースの変更がすぐ反映される状態でインストールされています。
+開発シェルの`blue-prompt-rfc`は手元のソースをビルドして起動するので、
+ソースの変更がすぐ反映されます。
 リポジトリのルートはカレントディレクトリから上に辿って自動で見つけます。
+`--root`で指定することもできます。
 
 ```console
 blue-prompt-rfc --help
@@ -71,34 +74,42 @@ blue-prompt-rfc --help
 処理はネットワークから取得する段階と、
 コミット済みのデータだけから再生成する段階に分かれています。
 
-ネットワークからの取得(`fetch-*`)は以下でまとめて実行できます。
+ネットワークからの取得は以下でまとめて実行できます。
+`fetch civitai-models`のように情報源ごとに実行することもできます。
 CivitaiのAPIには環境変数`CIVITAI_API_KEY`が必要です。
 
 ```console
-blue-prompt-rfc fetch-all
+blue-prompt-rfc fetch all
 ```
 
-取得したデータからの再生成は以下でまとめて依存順に実行できます。
+取得したデータからの再生成は以下で依存順に全て実行します。
+生成したJSONは`nix fmt`で整形してからコミットします。
 
 ```console
-blue-prompt-rfc rebuild
+blue-prompt-rfc build
+nix fmt
 ```
 
 開発シェルの外では以下のように実行できます。
 
 ```console
-nix run . -- rebuild
+nix run . -- build
 ```
 
 ## テスト
 
-テストはpytestで書いています。
-コミット済みのデータから再生成した結果がコミット済みの出力と一致するかを確かめる回帰テストも含みます。
-ネットワークからの取得処理は、HTTPの通信部分を差し替えてネットワークを使わずにテストしています。
+テストはxUnitで書いています。
+ネットワークからの取得処理は、取得先をローカルのHTTPサーバへ向けてネットワークを使わずにテストしています。
 
 ```console
-pytest
+dotnet test test/BluePromptRfc.Test
 ```
 
-Pythonの依存パッケージはuvで管理し、uv2nixでNixの環境に取り込んでいます。
-依存を変更したら`uv lock`で`uv.lock`を更新してください。
+コミット済みのデータから再生成した結果がコミット済みの出力と一致することは、
+統合チェックの`data-generated`が確かめています。
+
+NuGetの依存パッケージを変更したら、以下で`deps.json`を再生成してください。
+
+```console
+nix run .#update-deps
+```

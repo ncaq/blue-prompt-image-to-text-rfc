@@ -2,8 +2,9 @@
   {
     "id": 2848178,
     "name": "Aris (Blue Archive) (天童アリス) - Blue Archive (ブルアカ)",
-    "character_romaji": "Aris",
-    "character_japanese": "天童アリス",
+    "romaji": "Aris",
+    "japanese": "天童アリス",
+    "trigger": "aris (blue archive)",
     "identity": [
       "long hair",
       "black hair",
@@ -23,19 +24,19 @@
       "pleated skirt",
       "white jacket"
     ],
-    "trigger": "aris (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 212,
     "epochs": 4,
     "steps": 1324,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2790337,
     "name": "Arona (Blue Archive) (アロナ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Arona",
-    "character_japanese": "アロナ",
+    "romaji": "Arona",
+    "japanese": "アロナ",
+    "trigger": "arona (blue archive)",
     "identity": [
       "blue hair",
       "hair over one eye",
@@ -55,19 +56,19 @@
       "white sailor collar",
       "white choker"
     ],
-    "trigger": "arona (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 208,
     "epochs": 4,
     "steps": 1008,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2805660,
     "name": "Aru (Blue Archive) (陸八魔アル) - Blue Archive (ブルアカ)",
-    "character_romaji": "Aru",
-    "character_japanese": "陸八魔アル",
+    "romaji": "Aru",
+    "japanese": "陸八魔アル",
+    "trigger": "aru (blue archive)",
     "identity": [
       "horns",
       "long hair",
@@ -87,19 +88,19 @@
       "coat on shoulders",
       "red ribbon"
     ],
-    "trigger": "aru (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 212,
     "epochs": 4,
     "steps": 1308,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2807215,
     "name": "Asagi (浅黄ムツキ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Asagi",
-    "character_japanese": "浅黄ムツキ",
+    "romaji": "Asagi",
+    "japanese": "浅黄ムツキ",
+    "trigger": "mutsuki (blue archive)",
     "identity": [
       "long hair",
       "grey hair",
@@ -119,19 +120,19 @@
       "red dress",
       "choker"
     ],
-    "trigger": "mutsuki (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 201,
     "epochs": 4,
     "steps": 1248,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2848144,
     "name": "Doodle Sensei (Blue Archive) (アロナの似顔絵) - Blue Archive (ブルアカ)",
-    "character_romaji": "Doodle Sensei",
-    "character_japanese": "アロナの似顔絵",
+    "romaji": "Doodle Sensei",
+    "japanese": "アロナの似顔絵",
+    "trigger": "doodle sensei (blue archive)",
     "identity": ["long hair", "very long hair", "black hair", "hair between eyes"],
     "outfit": [
       "long sleeves",
@@ -143,19 +144,19 @@
       "school uniform",
       "dress"
     ],
-    "trigger": "doodle sensei (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 187,
     "epochs": 4,
     "steps": 1172,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2954106,
     "name": "Eimi (Blue Archive) (和泉元エイミ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Eimi",
-    "character_japanese": "和泉元エイミ",
+    "romaji": "Eimi",
+    "japanese": "和泉元エイミ",
+    "trigger": "eimi (blue archive)",
     "identity": [
       "pink hair",
       "long hair",
@@ -175,19 +176,19 @@
       "shirt",
       "red necktie"
     ],
-    "trigger": "eimi (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 100,
     "epochs": 4,
     "steps": 1288,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2805657,
     "name": "Hanako (Blue Archive) (浦和ハナコ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Hanako",
-    "character_japanese": "浦和ハナコ",
+    "romaji": "Hanako",
+    "japanese": "浦和ハナコ",
+    "trigger": "hanako (blue archive)",
     "identity": [
       "pink hair",
       "long hair",
@@ -206,19 +207,19 @@
       "sailor collar",
       "collared shirt"
     ],
-    "trigger": "hanako (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 192,
     "epochs": 4,
     "steps": 1212,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2950603,
     "name": "Ibuki (Blue Archive) (丹花イブキ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Ibuki",
-    "character_japanese": "丹花イブキ",
+    "romaji": "Ibuki",
+    "japanese": "丹花イブキ",
+    "trigger": "ibuki (blue archive)",
     "identity": [
       "blonde hair",
       "yellow eyes",
@@ -238,19 +239,19 @@
       "black coat",
       "collared shirt"
     ],
-    "trigger": "ibuki (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 177,
     "epochs": 4,
     "steps": 1112,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2805668,
     "name": "Kazusa (Blue Archive) (杏山カズサ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Kazusa",
-    "character_japanese": "杏山カズサ",
+    "romaji": "Kazusa",
+    "japanese": "杏山カズサ",
+    "trigger": "kazusa (blue archive)",
     "identity": [
       "animal ears",
       "black hair",
@@ -270,19 +271,19 @@
       "pleated skirt",
       "sailor collar"
     ],
-    "trigger": "kazusa (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 207,
     "epochs": 4,
     "steps": 1280,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2805675,
     "name": "Mari (Blue Archive) (伊落マリー) - Blue Archive (ブルアカ)",
-    "character_romaji": "Mari",
-    "character_japanese": "伊落マリー",
+    "romaji": "Mari",
+    "japanese": "伊落マリー",
+    "trigger": "mari (blue archive)",
     "identity": [
       "orange hair",
       "long hair",
@@ -302,19 +303,19 @@
       "sailor collar",
       "black dress"
     ],
-    "trigger": "mari (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 207,
     "epochs": 4,
     "steps": 1288,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2807218,
     "name": "Midori (Blue Archive) (才羽ミドリ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Midori",
-    "character_japanese": "才羽ミドリ",
+    "romaji": "Midori",
+    "japanese": "才羽ミドリ",
+    "trigger": "midori (blue archive)",
     "identity": [
       "animal ears",
       "blonde hair",
@@ -334,19 +335,19 @@
       "skirt",
       "black thighhighs"
     ],
-    "trigger": "midori (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 188,
     "epochs": 4,
     "steps": 1176,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2942455,
     "name": "Miyako (Blue Archive) (月雪ミヤコ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Miyako",
-    "character_japanese": "月雪ミヤコ",
+    "romaji": "Miyako",
+    "japanese": "月雪ミヤコ",
+    "trigger": "miyako (blue archive)",
     "identity": [
       "long hair",
       "purple eyes",
@@ -358,19 +359,19 @@
       "serafuku"
     ],
     "outfit": ["long sleeves", "shirt", "school uniform", "skirt", "gloves", "sailor collar"],
-    "trigger": "miyako (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 207,
     "epochs": 4,
     "steps": 1284,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2807220,
     "name": "Miyu (Blue Archive) (霞沢ミユ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Miyu",
-    "character_japanese": "霞沢ミユ",
+    "romaji": "Miyu",
+    "japanese": "霞沢ミユ",
+    "trigger": "miyu (blue archive)",
     "identity": [
       "black hair",
       "long hair",
@@ -390,19 +391,19 @@
       "blue shirt",
       "black gloves"
     ],
-    "trigger": "miyu (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 199,
     "epochs": 4,
     "steps": 1248,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2805645,
     "name": "Momoi (Blue Archive) (才羽モモイ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Momoi",
-    "character_japanese": "才羽モモイ",
+    "romaji": "Momoi",
+    "japanese": "才羽モモイ",
+    "trigger": "momoi (blue archive)",
     "identity": [
       "blonde hair",
       "animal ears",
@@ -422,19 +423,19 @@
       "black skirt",
       "black thighhighs"
     ],
-    "trigger": "momoi (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 193,
     "epochs": 4,
     "steps": 1216,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2807227,
     "name": "Noa (Blue Archive) (生塩ノア) - Blue Archive (ブルアカ)",
-    "character_romaji": "Noa",
-    "character_japanese": "生塩ノア",
+    "romaji": "Noa",
+    "japanese": "生塩ノア",
+    "trigger": "noa (blue archive)",
     "identity": [
       "long hair",
       "purple eyes",
@@ -454,19 +455,19 @@
       "black pantyhose",
       "white skirt"
     ],
-    "trigger": "noa (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 206,
     "epochs": 4,
     "steps": 1288,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2807231,
     "name": "Plana (Blue Archive) (プラナ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Plana",
-    "character_japanese": "プラナ",
+    "romaji": "Plana",
+    "japanese": "プラナ",
+    "trigger": "plana (blue archive)",
     "identity": [
       "long hair",
       "hair over one eye",
@@ -485,19 +486,19 @@
       "black sailor collar",
       "black pantyhose"
     ],
-    "trigger": "plana (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 208,
     "epochs": 4,
     "steps": 1004,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2807216,
     "name": "Saori (Blue Archive) (錠前サオリ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Saori",
-    "character_japanese": "錠前サオリ",
+    "romaji": "Saori",
+    "japanese": "錠前サオリ",
+    "trigger": "saori (blue archive)",
     "identity": [
       "long hair",
       "blue hair",
@@ -517,19 +518,19 @@
       "black pants",
       "long sleeves"
     ],
-    "trigger": "saori (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 204,
     "epochs": 4,
     "steps": 1272,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2924214,
     "name": "Seia (Blue Archive) (百合園セイア) - Blue Archive (ブルアカ)",
-    "character_romaji": "Seia",
-    "character_japanese": "百合園セイア",
+    "romaji": "Seia",
+    "japanese": "百合園セイア",
+    "trigger": "seia (blue archive)",
     "identity": [
       "animal ears",
       "fox ears",
@@ -549,19 +550,19 @@
       "yellow jacket",
       "pantyhose"
     ],
-    "trigger": "seia (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 206,
     "epochs": 4,
     "steps": 1276,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2790332,
     "name": "Sorasaki Hina (空崎ヒナ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Sorasaki Hina",
-    "character_japanese": "空崎ヒナ",
+    "romaji": "Sorasaki Hina",
+    "japanese": "空崎ヒナ",
+    "trigger": "hina (blue archive)",
     "identity": [
       "long hair",
       "horns",
@@ -581,19 +582,19 @@
       "black thighhighs",
       "jacket"
     ],
-    "trigger": "hina (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 212,
     "epochs": 4,
     "steps": 1316,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   },
   {
     "id": 2954109,
     "name": "Tsubaki (Blue Archive) (春日ツバキ) - Blue Archive (ブルアカ)",
-    "character_romaji": "Tsubaki",
-    "character_japanese": "春日ツバキ",
+    "romaji": "Tsubaki",
+    "japanese": "春日ツバキ",
+    "trigger": "tsubaki (blue archive)",
     "identity": [
       "animal ears",
       "black hair",
@@ -612,12 +613,11 @@
       "pantyhose",
       "long sleeves"
     ],
-    "trigger": "tsubaki (blue archive)",
     "weight": "0.7 to 0.9",
-    "weight_default": "0.8",
+    "weightDefault": "0.8",
     "images": 143,
     "epochs": 4,
     "steps": 1144,
-    "trained_on": "anima-base-v1.0"
+    "trainedOn": "anima-base-v1.0"
   }
 ]

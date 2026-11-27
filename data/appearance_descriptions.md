@@ -1,7 +1,7 @@
 # 外見記述の生成結果
 
 `00-attributes.md`の分類体系に`data/appearance_dataset.json`のタグを当てはめた結果です。
-`blue-prompt-rfc build-appearance-descriptions`で生成しています。
+`blue-prompt-rfc build`で生成しています。
 
 - キャラ: 126
 - 衣装: 181

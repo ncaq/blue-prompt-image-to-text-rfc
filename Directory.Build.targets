@@ -1,0 +1,45 @@
+<Project>
+  <!--
+    アナライザーのフラグはNuGetのnuget.g.props($(Pkg...)変数の定義元)より後に
+    評価される必要があるため、Directory.Build.propsではなくこちらに置く。
+    プロパティの値は実行コマンドへそのまま埋め込まれるため、
+    途中で改行すると壊れる。1行で書く必要がある。
+  -->
+  <PropertyGroup>
+    <!--
+      CLIツール本体の`fsharp-analyzers`はNix(flake.nix)で供給する。
+      既定の実行コマンド`dotnet fsharp-analyzers`は、
+      dotnet CLIのツール解決によってPATH上の`dotnet-fsharp-analyzers`へ解決される。
+    -->
+    <!-- exclude-filesはobj配下のAssemblyInfo.fsなどの自動生成ソースを解析から除外する。 -->
+    <!--
+      CLIは別プロセスなのでMSBuildのグローバルプロパティを引き継がず、
+      configurationフラグが無いとDebug固定で解析してしまう。
+      解析対象の構成をmsbuild側の指定へ追従させるために明示的に引き渡す。
+    -->
+    <FSharpAnalyzersOtherFlags>--analyzers-path "$(PkgG-Research_FSharp_Analyzers)/analyzers/dotnet/fs" --analyzers-path "$(PkgIonide_Analyzers)/analyzers/dotnet/fs" --analyzers-path "$(MSBuildThisFileDirectory)src/BluePromptRfc.Analyzers/bin/$(Configuration)/$(BluePromptRfcAnalyzersTargetFramework)" --exclude-files "**/obj/**" --configuration $(Configuration)</FSharpAnalyzersOtherFlags>
+  </PropertyGroup>
+
+  <!--
+    自作アナライザー(BluePromptRfc.Analyzers)は解析の実行前にビルドされている必要があるため、
+    AnalyzeFSharpProjectの実体のターゲットの前にビルドを差し込む。
+    AnalyzeFSharpProjectはBuildに依存しないので、
+    BluePromptRfc.Analyzers自身の解析でもこのビルドは省略できない。
+    Propertiesを指定せず現在のグローバルプロパティを継承させることで、
+    同一ビルド内の複数プロジェクトからの呼び出しがプロジェクト結果キャッシュへ当たる。
+    BluePromptRfc.Analyzersはどのプロジェクトからも参照されず`dotnet build`では復元されないため、
+    特定のプロジェクトだけを解析する時にも復元をここで済ませる。
+    復元はlint.projと同じく別のグローバルプロパティを渡して、
+    ビルドとは別の評価で走らせ、同じく`-p:BluePromptRfcLintRestore=false`で飛ばせる。
+  -->
+  <Target Name="BuildBluePromptRfcAnalyzers" BeforeTargets="_AnalyzeFSharpProject">
+    <MSBuild
+      Condition="'$(BluePromptRfcLintRestore)' != 'false'"
+      Projects="$(MSBuildThisFileDirectory)src/BluePromptRfc.Analyzers/BluePromptRfc.Analyzers.fsproj"
+      Targets="Restore"
+      Properties="BluePromptRfcLintRestoring=true" />
+    <MSBuild
+      Projects="$(MSBuildThisFileDirectory)src/BluePromptRfc.Analyzers/BluePromptRfc.Analyzers.fsproj"
+      Targets="Build" />
+  </Target>
+</Project>

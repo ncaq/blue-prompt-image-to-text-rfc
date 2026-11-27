@@ -1,5 +1,5 @@
 {
-  "top_rated": [
+  "topRated": [
     {
       "id": 257749,
       "name": "Pony Diffusion V6 XL",
@@ -4460,7 +4460,7 @@
       }
     }
   ],
-  "top_downloads": [
+  "topDownloads": [
     {
       "id": 4201,
       "name": "Realistic Vision V6.0 B1",
@@ -8828,7 +8828,7 @@
       }
     }
   ],
-  "blue_archive_search": [
+  "blueArchiveSearch": [
     {
       "id": 95243,
       "name": "MIHOYO Collection 米家全家桶 (Honkai Impact 3rd | Honkai Star Rail | Genshin Impact | Zenless Zone Zero)",
@@ -13061,7 +13061,7 @@
       }
     }
   ],
-  "blue_archive_tag": [
+  "blueArchiveTag": [
     {
       "id": 95243,
       "name": "MIHOYO Collection 米家全家桶 (Honkai Impact 3rd | Honkai Star Rail | Genshin Impact | Zenless Zone Zero)",
@@ -17294,7 +17294,7 @@
       }
     }
   ],
-  "buruaka_search": [
+  "buruakaSearch": [
     {
       "id": 2318415,
       "name": "碧蓝档案·KEI/【ブルアカ】ケイ",

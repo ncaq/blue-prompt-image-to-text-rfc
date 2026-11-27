@@ -40,25 +40,127 @@ nix-fast-buildコマンドで統合チェックを実行できます。
 nix-fast-build --option eval-cache false --no-link --skip-cached --no-nom
 ```
 
-Pythonのフォーマットとリントはruffで`nix fmt`に含まれています。
-型検査(pyrightのstrictモード)とテスト(pytest)は統合チェックに含まれています。
+F#のフォーマットはfantomasで`nix fmt`に含まれています。
+テスト(xUnit)とリント(fsharp-analyzers)と、
+コミット済みのデータが生成し直した結果と一致することの検査(`data-generated`)は、
+統合チェックに含まれています。
 
-## Pythonパッケージ
+# F#
 
-取得と解析の処理は`src/blue_prompt_rfc/`のパッケージにまとまっていて、
-`blue-prompt-rfc`コマンドのサブコマンドとして実行します。
+取得と解析の処理は`src/BluePromptRfc/`のF#プロジェクトにまとまっています。
+設定とコードの書き方は[blue-prompt](https://github.com/ncaq/blue-prompt)に揃えています。
+
+## ビルドとテスト
+
+devShell内(direnvをロードした通常の環境)で、
+通常のdotnetコマンドが使えます。
+
+slnファイルは使っていないため、
+プロジェクトのディレクトリを指定して実行します。
 
 ```console
-blue-prompt-rfc --help
-blue-prompt-rfc rebuild
+dotnet build src/BluePromptRfc
+dotnet test test/BluePromptRfc.Test
 ```
 
-データの変換処理を変更した場合は`blue-prompt-rfc rebuild`でデータを再生成してコミットしてください。
-`tests/test_regression.py`がコミット済みのデータと再生成の結果の一致を検査しています。
+テストはネットワークを使いません。
+取得の処理は、取得先をローカルのHTTPサーバへ向けて検証しています。
 
-依存パッケージはuvで管理し、uv2nixでNixに取り込んでいます。
-依存を変更したら`uv lock`を実行してください。
-開発シェルの仮想環境はNixが用意するので`uv sync`は不要です。
+コマンドを手元のソースから実行する時は、
+devShellが置く`blue-prompt-rfc`コマンドを使います。
+中身は`dotnet run --configuration Release --project src/BluePromptRfc --`で、
+引数はそのまま渡ります。
+
+## コマンドラインの構成
+
+サブコマンドと引数は[Argu](https://fsprojects.github.io/Argu/)の判別共用体で宣言しています。
+ヘルプは`Usage`から自動生成されるため、手書きの使い方の文字列はありません。
+サブコマンドを足す時は`src/BluePromptRfc/Program.fs`の判別共用体へケースを足すだけで、
+ヘルプにも反映されます。
+
+サブコマンドはネットワークとの接点で分かれています。
+
+- `fetch`: ネットワークから情報源を取得して、`data/`と`data/raw/`へ保存するもの
+- `build`: コミット済みのデータだけを読んで、加工したデータを全て再生成するもの
+
+取得は時間が掛かりAPIキーも要るので、`fetch civitai-models`のように情報源ごとに実行できます。
+`fetch all`は全ての情報源を順に取得します。
+再生成は全体でも一瞬で終わるので分けていません。
+
+引数は位置引数を使わず全て名前付きオプションです。
+どのコマンドも`--root`でリポジトリのルートを受け取り、
+省略するとカレントディレクトリから親へ辿って`00-attributes.md`のあるディレクトリを探します。
+
+## データの生成
+
+データの変換処理を変更した場合は、
+以下でデータを再生成してからコミットしてください。
+生成したJSONはprettierで整形した形でコミットするので、続けて`nix fmt`を実行します。
+
+```console
+blue-prompt-rfc build
+nix fmt
+```
+
+統合チェックの`data-generated`が、
+コミット済みの入力から生成し直した結果とコミット済みの出力の一致を検査しています。
+
+どのファイルがどの型の中身を持つかは`src/BluePromptRfc/Repository.fs`が1箇所で決めています。
+JSONの直列化の設定は`src/BluePromptRfc/JsonCodec.fs`にあり、
+blue-promptから同じレコードの書き方で読めるように、blue-promptのものと同じにしています。
+キーはcamelCaseで、値の無い項目はnullで書きます。
+
+## リンター
+
+F#のリンターとして[fsharp-analyzers](https://github.com/ionide/FSharp.Analyzers.SDK)を使っています。
+ルール集はG-Research.FSharp.AnalyzersとIonide.Analyzersで、
+Directory.Build.propsで全F#プロジェクトへ導入しています。
+
+FSACが持つ診断(FSAC0001未使用open・FSAC0002冗長な修飾子・FSAC0003未使用宣言)も、
+`src/BluePromptRfc.Analyzers`の自作アナライザーで同じ検出をリントとして再現しています。
+FSharp.Analyzers.SDKとfsharp-analyzers CLIのバージョンは一致させる必要があるため、
+flake.nixはCLIの版をdeps.jsonに記録されたSDKの版から導きます。
+
+FSAC0002は、モジュールを`open`した上でそのモジュールの名前で修飾すると冗長として報告します。
+`Str`や`Repository`のように修飾して読ませたいモジュールは`open`しないでください。
+FSAC0003は、非公開の判別共用体のケースのフィールドへ付けた名前も未使用として報告します。
+
+リンターはnix-fast-buildの統合チェックの一部として自動実行されます。
+警告もエラー扱いで、
+違反があるとチェックが失敗します。
+
+対象のプロジェクトはリポジトリ直下の`lint.proj`が、
+`src`と`test`配下の再帰globで集約しているため、
+その配下にプロジェクトを追加する限り一覧の更新は不要です。
+
+devShellで単体実行したい時は以下を使います。
+
+```console
+dotnet msbuild lint.proj /t:AnalyzeFSharpProject -warnaserror -m
+```
+
+## NuGet依存の更新
+
+fsprojのPackageReferenceを変更したら以下を一回実行するだけで、
+deps.jsonとfsharp-analyzers.jsonの再生成と整形が完了します。
+コミットは他の変更とまとめて手動で行います。
+
+```console
+nix run .#update-deps
+```
+
+Directory.Build.propsの`FSharpCoreVersion`も、
+FSharp.Analyzers.SDKが完全一致で要求する版へ揃える必要があります。
+`update-deps`はfetch-depsの前にSDKのnuspecから要求する版を読み取って書き換えます。
+
+# テスト方針
+
+このリポジトリのプログラムは外部に配布したりする性質のものではないので、
+動いていることが確認できれば問題なく、
+テストカバレッジはあまり気にしません。
+
+テストの入力にするHTMLは、
+文字列のリテラルではなく[Falco.Markup](https://github.com/FalcoFramework/Falco.Markup)で組み立てます。
 
 # リポジトリ構成
 

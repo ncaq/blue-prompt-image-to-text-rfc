@@ -3,7 +3,7 @@
 外見記述の属性値を実測に基づかせるため、
 以下の情報源からタグを集めました。
 最初の取得は2026-11-13から2026-11-14に行い、
-2026-11-15に全ての情報源を`blue-prompt-rfc fetch-all`で取得し直しました。
+2026-11-15に全ての情報源を`blue-prompt-rfc fetch all`で取得し直しました。
 
 取得と解析は`blue-prompt-rfc`コマンドのサブコマンドで行い、
 出力ファイルは`data/`に置いています。
@@ -34,8 +34,8 @@ danbooruにはタグの親子階層(tag tree)が存在しないため、
 親タグから子タグを辿る代わりに、
 `*_hair`や`*_eyes`のようなワイルドカードで語彙を収集しています。
 
-- タグ語彙の収集: `blue-prompt-rfc fetch-danbooru` → `data/danbooru_tags.json` (28カテゴリ, 9543タグ名)
-- 属性値の実在確認: 同上 → `data/danbooru_tags.json`の`attribute_values`
+- タグ語彙の収集: `blue-prompt-rfc fetch danbooru-tags` → `data/danbooru_tags.json` (28カテゴリ, 9543タグ名)
+- 属性値の実在確認: 同上 → `data/danbooru_tags.json`の`attributeValues`
 
 属性値の実在確認では`00-attributes.md`の属性値を1件ずつ照会しています。
 最初の取得時は、抽出時にハイフンより前が欠けていたタグ名(`tone_skin`など)を修正する前で、
@@ -57,8 +57,8 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 ### キャラクターの正規リスト
 
 - wikiページ: `list_of_blue_archive_characters`
-- 取得: `blue-prompt-rfc fetch-danbooru-charlist` → `data/raw/danbooru_list_of_blue_archive_characters.json` (wikiページのJSON)
-- 解析: `blue-prompt-rfc parse-danbooru-charlist` → `data/ba_char_list.json`
+- 取得: `blue-prompt-rfc fetch danbooru-character-list` → `data/raw/danbooru_list_of_blue_archive_characters.json` (wikiページのJSON)
+- 解析: `blue-prompt-rfc build` → `data/ba_char_list.json`
 - 内容: 301キャラ(表示名182件、日本語名264件)。学校とセクションの付いた正規のフルネーム
 
 日本語名はdanbooruの正規リストを一次ソースとしています。
@@ -73,9 +73,9 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の標準になっています。
 
 - API: `https://civitai.red/api/v1` (環境変数`CIVITAI_API_KEY`が必要)
-- 取得: `blue-prompt-rfc fetch-civitai` (5クエリの結果を合わせて555件) → `data/civitai_models.json`
-- 特定モデルの詳細の取得: `blue-prompt-rfc fetch-civitai-details` → `data/civitai_details.json`
-- モデルに付けられたタグの集計: `blue-prompt-rfc analyze-civitai` → `data/ba_tags.txt`
+- 取得: `blue-prompt-rfc fetch civitai-models` (5クエリの結果を合わせて555件) → `data/civitai_models.json`
+- 特定モデルの詳細の取得: `blue-prompt-rfc fetch civitai-details` → `data/civitai_details.json`
+- モデルに付けられたタグの集計: `blue-prompt-rfc build` → `data/ba_tags.txt`
 
 モデル一覧のAPIは`page`パラメータを無視して常に先頭を返すため、
 `metadata.nextCursor`によるカーソルでページを送る必要があります。
@@ -93,8 +93,8 @@ Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の
 
 - モデル: 396156 "All characters Blue Archive (200 characters)" (v3, 2024-05-16, 衣装違いを含めて225キャラ)
 - 公式のプロンプト一覧: 付属のガイド記事4893 "Comprehensive Guide for All Characters in Blue Archive 2024.4"
-- 取得: `blue-prompt-rfc fetch-guide-article` → `data/raw/civitai_article_4893.html` (記事のページ)
-- 解析: `blue-prompt-rfc parse-200char-guide` → `data/ba_200char_prompts.json` (144キャラ, 182衣装のプロンプト)
+- 取得: `blue-prompt-rfc fetch guide-article` → `data/raw/civitai_article_4893.html` (記事のページ)
+- 解析: `blue-prompt-rfc build` → `data/ba_200char_prompts.json` (144キャラ, 182衣装のプロンプト)
 
 記事のHTMLはJSON文字列として2重にエスケープされて埋め込まれているため、
 2回アンエスケープしてから文書順に解析します。
@@ -114,7 +114,7 @@ URL中のタグをベースのトリガータグとします。
 ### Anima系LoRA
 
 - 対象: 説明文がIdentity/Outfitの二段の標準形式になっている、Anima系のキャラLoRA 20件
-- 解析: `blue-prompt-rfc parse-anima-lora` → `data/ba_anima_structured.json` (トリガー, Identity, Outfit, 推奨ウェイト, 日本語名)
+- 解析: `blue-prompt-rfc build` → `data/ba_anima_structured.json` (トリガー, Identity, Outfit, 推奨ウェイト, 日本語名)
 - 説明文から抜き出したIdentity/Outfitの行: `data/ba_anima_lora_identity.txt`
 
 ---
@@ -125,8 +125,8 @@ URL中のタグをベースのトリガータグとします。
 使用頻度から、実際によく使われる語彙の優先度が分かります。
 
 - ソース: WD14 Taggerの`selected_tags.csv` (generalカテゴリ6947件) → `data/wd14_tags.csv` (9084行)
-- 頻度上位の集計: `blue-prompt-rfc top-by-count` → `data/wd14_top_by_count.txt`
-- 外見カテゴリ別の分類: `blue-prompt-rfc categorize-wd14` → `data/wd14_categorized.json`
+- 頻度上位の集計: `blue-prompt-rfc build` → `data/wd14_top_by_count.txt`
+- 外見カテゴリ別の分類: `blue-prompt-rfc build` → `data/wd14_categorized.json`
 
 CSVから計算すると、使用頻度の上位500タグでgeneralタグの使用回数の74.7%を占めます。
 上位は`1girl`, `solo`, `long_hair`, `breasts`などの、
