@@ -49,10 +49,12 @@ let queries (models: Models) : Model list list =
       models.BlueArchiveTag
       models.BuruakaSearch ]
 
-/// ブルーアーカイブに関する検索の結果を、宣言した順に並べる。
-/// 同じモデルが複数の検索に現れる。
-let blueArchiveQueries (models: Models) : Model list list =
+/// ブルーアーカイブに関する検索で見つかったモデル。
+/// 複数の検索に現れたモデルは最初の1件だけを残す。
+let blueArchiveModels (models: Models) : Model list =
     [ models.BlueArchiveSearch; models.BlueArchiveTag; models.BuruakaSearch ]
+    |> List.concat
+    |> List.distinctBy _.Id
 
 /// 200キャラ分をまとめた全キャラLoRAのモデルのid。
 /// 説明文にキャラクターごとのタグの並びが載っている。
@@ -66,6 +68,11 @@ let apiKeyVariable = "CIVITAI_API_KEY"
 /// 1ページで取得する件数。
 [<Literal>]
 let private pageLimit = 50
+
+/// 集める対象にするモデルの種類。LoRAと、その派生のLoConとDoRA。
+/// 種類は`types`を種類の数だけ繰り返して指定する。
+/// 単数形の`type`や、綴りの違う値は黙って無視されるか拒否されて、絞り込みが効かない。
+let private loraTypes: string list = [ "LORA"; "LoCon"; "DoRA" ]
 
 /// APIの取得先。APIキーがあれば全てのリクエストへ付ける。
 let endpoint (apiKey: string option) : Http.Endpoint =
@@ -157,7 +164,9 @@ let fetchModels
     : Task<Model list> =
     fetchPages
         endpoint
-        ([ "type", "LoRA" ] @ query @ [ "limit", $"%d{pageLimit}" ])
+        ((loraTypes |> List.map (fun modelType -> "types", modelType))
+         @ query
+         @ [ "limit", $"%d{pageLimit}" ])
         maxItems
         1
         []

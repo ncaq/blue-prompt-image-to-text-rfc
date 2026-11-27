@@ -55,13 +55,10 @@ let private preview = 20
 /// ブルーアーカイブのLoRAに付けられたタグと、説明文に繰り返し現れる語句を数える。
 let private loraPhrases (repository: Repository) : unit =
     let models =
-        JsonFile.read (Repository.civitaiModels repository)
-        |> Civitai.blueArchiveQueries
-        |> List.concat
+        JsonFile.read (Repository.civitaiModels repository) |> Civitai.blueArchiveModels
 
-    // 複数の検索に現れたモデルの説明文は1回だけ数える。
     let descriptions =
-        [ for model in models |> List.distinctBy _.Id do
+        [ for model in models do
               if not (String.IsNullOrWhiteSpace(Str.stripHtml model.Description)) then
                   yield model.Description ]
 
@@ -72,7 +69,6 @@ let private loraPhrases (repository: Repository) : unit =
 
     TextFile.writeLines (Repository.phraseCounts repository) (Frequency.lines 3000 phrases)
 
-    // タグは検索ごとの結果をそのまま数えるので、複数の検索に現れたモデルの分は重ねて数える。
     let tags =
         models
         |> List.collect _.Tags

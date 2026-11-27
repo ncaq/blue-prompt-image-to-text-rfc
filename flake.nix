@@ -189,9 +189,32 @@
           # コミット済みの入力から生成し直して、コミット済みの出力と差分が出ないことを確かめる。
           # ネットワークから取得したデータは入力としてそのまま使い、ここでは取得し直さない。
           data-generated =
+            let
+              # buildは書き出した直後にnix fmtを起動する。
+              # サンドボックスにはnixもflakeも無いが、
+              # 整形を挟まないとコミット済みのデータと形が揃わないため、
+              # 同じ設定のtreefmtへ橋渡しするnixを置く。
+              #
+              # 引数はfmtと--とパスの並びで渡ってくる前提を置いている。
+              # Fmt側が--を落としたりオプションを足したりすると、
+              # 黙ってパスを1つ食い潰したまま別のものを整形して、
+              # このチェックが誤った理由で通ったり落ちたりするため、
+              # 前提が崩れたらその場で止める。
+              nixShim = pkgs.writeShellScriptBin "nix" ''
+                if [ "$1" != fmt ] || [ "$2" != -- ]; then
+                  echo "想定していないnixの呼び出しです: $*" >&2
+                  exit 1
+                fi
+                shift 2
+                exec ${lib.getExe config.treefmt.build.wrapper} "$@"
+              '';
+            in
             pkgs.runCommand "data-generated"
               {
-                nativeBuildInputs = [ pkgs.diffutils ];
+                nativeBuildInputs = [
+                  nixShim
+                  pkgs.diffutils
+                ];
               }
               ''
                 # dotnetランタイムがユーザプロファイルへ書き込もうとするため、
@@ -207,10 +230,8 @@
                 cp -r ${./data} work/data
                 chmod -R u+w work
                 ${lib.getExe blue-prompt-rfc} build --root work
-                # コミットされているデータはnix fmtを通っているので、同じ整形を掛けてから比べる。
-                (cd work && ${lib.getExe config.treefmt.build.wrapper} data)
                 if ! diff -ru ${./data} work/data; then
-                  echo "dataが生成し直されていません。blue-prompt-rfc buildとnix fmtを実行してください" >&2
+                  echo "dataが生成し直されていません。blue-prompt-rfc buildを実行してください" >&2
                   exit 1
                 fi
                 touch $out

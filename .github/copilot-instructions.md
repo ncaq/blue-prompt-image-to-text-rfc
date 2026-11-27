@@ -95,20 +95,24 @@ devShellが置く`blue-prompt-rfc`コマンドを使います。
 
 データの変換処理を変更した場合は、
 以下でデータを再生成してからコミットしてください。
-生成したJSONはprettierで整形した形でコミットするので、続けて`nix fmt`を実行します。
 
 ```console
 blue-prompt-rfc build
-nix fmt
 ```
+
+`fetch`と`build`は、書き出した直後に`data/`へ`nix fmt`まで実行します。
+コミットするデータは`nix fmt`を通った形なので、コマンドだけで内容が確定します。
+整形は`src/BluePromptRfc/Fmt.fs`が`nix fmt`を起動して行うため、
+`--root`にはflakeのあるリポジトリを指定する必要があります。
 
 統合チェックの`data-generated`が、
 コミット済みの入力から生成し直した結果とコミット済みの出力の一致を検査しています。
 
 どのファイルがどの型の中身を持つかは`src/BluePromptRfc/Repository.fs`が1箇所で決めています。
-JSONの直列化の設定は`src/BluePromptRfc/JsonCodec.fs`にあり、
-blue-promptから同じレコードの書き方で読めるように、blue-promptのものと同じにしています。
+JSONの直列化の設定は`src/BluePromptRfc/JsonCodec.fs`にあります。
+blue-promptから同じレコードの書き方で読めるように、
 キーはcamelCaseで、値の無い項目はnullで書きます。
+文字は日本語も絵文字もエスケープせず、JSONとして必要なものだけをエスケープします。
 
 ## テキストの解析
 
@@ -174,6 +178,32 @@ nix run .#update-deps
 Directory.Build.propsの`FSharpCoreVersion`も、
 FSharp.Analyzers.SDKが完全一致で要求する版へ揃える必要があります。
 `update-deps`はfetch-depsの前にSDKのnuspecから要求する版を読み取って書き換えます。
+
+RenovateはfsprojとDirectory.Build.propsのPackageReferenceしか書き換えないため、
+そのままではこれらが古いまま残りnix-fast-buildが落ちます。
+Mendのホスト版RenovateはpostUpgradeTasksを実行できないので、
+代わりに`.github/workflows/update-deps.yml`が、
+Renovateのブランチへ再生成をコミットして追従させます。
+
+コミットはGitのpushではなくGraphQLの`createCommitOnBranch`で作ります。
+GitHubがサーバ側で署名するためVerifiedになり、
+同じくサーバ側で作られるRenovate自身のコミットと揃うからです。
+
+トークンはGITHUB_TOKENではなく専用のGitHub Appのものを使います。
+GITHUB_TOKENが作ったコミットはワークフローを起動しない仕様のため、
+必須チェックのnix-fast-buildが最新のコミットで走らないまま止まってしまうからです。
+Client IDはActionsのvariableの`UPDATE_DEPS_APP_CLIENT_ID`に、
+秘密鍵はsecretの`UPDATE_DEPS_APP_PRIVATE_KEY`に置きます。
+
+Renovateは自分以外の作者のコミットがあるブランチを、
+人手で編集されたとみなして以後の更新を止めます。
+このワークフローのコミットで止まらないように、
+renovate.jsonの`gitIgnoredAuthors`が作者を無視の対象にしています。
+
+このワークフローはGitHubのAPIとGitHub Appを前提にしていて、
+blue-promptのものをそのまま移したものです。
+このリポジトリをGitHubへ置いて、
+上のvariableとsecretを設定し、Appをインストールするまでは動きません。
 
 # テスト方針
 

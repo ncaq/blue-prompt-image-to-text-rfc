@@ -9,6 +9,7 @@
     <Compile Include="Parse.fs" />
     <Compile Include="Str.fs" />
     <Compile Include="TextFile.fs" />
+    <Compile Include="Fmt.fs" />
     <Compile Include="JsonCodec.fs" />
     <Compile Include="JsonFile.fs" />
     <Compile Include="Http.fs" />

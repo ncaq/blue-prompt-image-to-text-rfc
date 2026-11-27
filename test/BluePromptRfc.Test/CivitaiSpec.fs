@@ -89,7 +89,9 @@ let ``fetchModelsはカーソルを辿る`` (name: string, value: string) : Task
         match requests with
         | [ first; second ] ->
             Assert.Equal("/models", first.Path)
-            Assert.Equal("LoRA", first.Query["type"])
+            // 種類は`types`を繰り返して指定する。単数形の`type`はAPIに無視される。
+            Assert.StartsWith("types=LORA&types=LoCon&types=DoRA&", first.RawQuery)
+            Assert.False(first.Query.ContainsKey "type")
             Assert.Equal(value, first.Query[name])
             Assert.False(first.Query.ContainsKey "cursor")
             Assert.Equal("c1", second.Query["cursor"])

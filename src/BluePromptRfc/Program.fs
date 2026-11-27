@@ -39,7 +39,7 @@ module FetchCommand =
                 match this with
                 | All _ -> "全ての情報源を順に取得する。"
                 | Civitai_Details _ -> "全キャラLoRAなど特定のモデルの、省略されていない説明文を取得する。"
-                | Civitai_Models _ -> "LoRAのモデルを検索クエリごとに集める。環境変数CIVITAI_API_KEYが要る。"
+                | Civitai_Models _ -> "LoRAのモデルを検索クエリごとに集める。環境変数CIVITAI_API_KEYがあれば付けて送る。"
                 | Danbooru_Character_List _ -> "danbooruのwikiのキャラクター一覧のページをそのまま保存する。"
                 | Danbooru_Related_Tags _ -> "キャラクターごとに、danbooruの投稿に一緒に付いている一般タグの頻度を取得する。"
                 | Danbooru_Tags _ -> "danbooruのタグの語彙を集め、00-attributes.mdの属性値の実在を確かめる。"
@@ -71,17 +71,28 @@ let private repositoryOf (args: ParseResults<Root.Args>) : Repository =
     | Some root -> { Root = Path.GetFullPath root }
     | None -> Repository.find (Directory.GetCurrentDirectory())
 
-/// 取得を待って終了コードにする。
+/// 書き出しを待って終了コードにする。
 let private run (work: Task<unit>) : int =
     work.GetAwaiter().GetResult()
     0
+
+/// データを書き出した後で、データのディレクトリをまとめてnix fmtで整形する。
+/// コミットするデータはnix fmtを通った形なので、
+/// 書き出した直後に同じ整形を済ませて、コマンドだけで内容が確定するようにする。
+/// 書き出したファイルを1つずつ数えなくて済むように、ディレクトリごと渡す。
+let private thenFormat (repository: Repository) (work: Task<unit>) : Task<unit> =
+    task {
+        do! work
+        do! Fmt.formatFile (Repository.dataDirectory repository)
+    }
 
 let private runFetch (args: ParseResults<FetchCommand.Args>) : int =
     let fetch
         (step: Fetch.Endpoints -> Repository -> Task<unit>)
         (sub: ParseResults<Root.Args>)
         : int =
-        run (step (Fetch.production ()) (repositoryOf sub))
+        let repository = repositoryOf sub
+        run (thenFormat repository (step (Fetch.production ()) repository))
 
     match args.GetSubCommand() with
     | FetchCommand.All sub -> fetch Fetch.all sub
@@ -113,8 +124,8 @@ let main argv =
             match (parser.ParseCommandLine argv).GetSubCommand() with
             | RootCommand.Fetch args -> runFetch args
             | RootCommand.Build args ->
-                Build.all (repositoryOf args)
-                0
+                let repository = repositoryOf args
+                run (thenFormat repository (task { Build.all repository }))
     with
     | :? ArguParseException as e ->
         // ヘルプの要求は求めた通りの結果なので、標準出力へ出して正常終了にする。
@@ -129,4 +140,9 @@ let main argv =
     | Http.StatusError _
     | Guide.ArticleNotFound as e ->
         eprintfn $"%s{e.Message}"
+        1
+    // 整形の失敗は、書き出しは済んでいることと、nix fmtが何を言ったのかを表示する。
+    | Fmt.FmtError(exitCode, stderr) ->
+        eprintfn $"データは書き出しましたが、nix fmtが終了コード%d{exitCode}で失敗しました"
+        eprintfn $"%s{stderr}"
         1

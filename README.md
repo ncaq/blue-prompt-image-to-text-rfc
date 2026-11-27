@@ -31,7 +31,7 @@
   アニメ絵の描き分けに即している(ぱっつん前髪、アホ毛、谷間、絶対領域など)
 - WD14 Tagger(`selected_tags.csv`のgeneralタグ6947件): 画像にタグを付けるモデルのタグ辞書。
   上位500タグで使用回数の74.7%を占め、実際によく使われる語彙の優先度が分かる
-- Civitai LoRAの説明文(ブルアカ関連の検索結果311件と、全キャラLoRAの225キャラ):
+- Civitai LoRAの説明文(ブルアカ関連の検索結果314件と、全キャラLoRAの225キャラ):
   実在キャラクターの再現に実際に効くタグ列。
   Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の標準になっている
 - キャラクターデザインの実践ガイド: 描き分けに効く代表的な知見
@@ -76,19 +76,20 @@ blue-prompt-rfc --help
 
 ネットワークからの取得は以下でまとめて実行できます。
 `fetch civitai-models`のように情報源ごとに実行することもできます。
-CivitaiのAPIには環境変数`CIVITAI_API_KEY`が必要です。
+環境変数`CIVITAI_API_KEY`を設定していれば、CivitaiのAPIへ付けて送ります。
 
 ```console
 blue-prompt-rfc fetch all
 ```
 
 取得したデータからの再生成は以下で依存順に全て実行します。
-生成したJSONは`nix fmt`で整形してからコミットします。
 
 ```console
 blue-prompt-rfc build
-nix fmt
 ```
+
+どちらのコマンドも、書き出した直後に`data/`へ`nix fmt`を掛けます。
+コミットするデータは`nix fmt`を通った形なので、コマンドだけで内容が確定します。
 
 開発シェルの外では以下のように実行できます。
 

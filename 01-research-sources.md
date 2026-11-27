@@ -4,6 +4,9 @@
 以下の情報源からタグを集めました。
 最初の取得は2026-11-13から2026-11-14に行い、
 2026-11-15に全ての情報源を`blue-prompt-rfc fetch all`で取得し直しました。
+2026-11-27には、
+CivitaiのLoRA一覧を種類の絞り込みを直して取得し直し、
+キャラクターごとの関連タグを新しく取得しました。
 
 取得と解析は`blue-prompt-rfc`コマンドのサブコマンドで行い、
 出力ファイルは`data/`に置いています。
@@ -83,8 +86,8 @@ WD14やLoRAの学習データでは古い名前のまま使われていること
 実在キャラクターの再現に実際に効くタグ列です。
 Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の標準になっています。
 
-- API: `https://civitai.red/api/v1` (環境変数`CIVITAI_API_KEY`が必要)
-- 取得: `blue-prompt-rfc fetch civitai-models` (5クエリの結果を合わせて555件) → `data/civitai_models.json`
+- API: `https://civitai.red/api/v1` (環境変数`CIVITAI_API_KEY`があれば付けて送る。2026-11-27の時点では無くても取得できた)
+- 取得: `blue-prompt-rfc fetch civitai-models` (5クエリの結果を合わせて556件) → `data/civitai_models.json`
 - 特定モデルの詳細の取得: `blue-prompt-rfc fetch civitai-details` → `data/civitai_details.json`
 - モデルに付けられたタグの集計: `blue-prompt-rfc build` → `data/ba_tags.txt`
 
@@ -99,6 +102,20 @@ Identity tags(人物固有)とCanon outfit(衣装)の二段区分が事実上の
 修正後の取得でタグの集計`data/ba_tags.txt`を作れるようになりましたが、
 `character`や`anime`のような汎用的なタグが大半で、
 外見の属性値としては使えません。
+
+2026-11-15までの取得では、
+モデルの種類を`type=LoRA`と指定していましたが、
+APIはこのパラメータを無視していました。
+そのため評価順とダウンロード数順のクエリの結果は、
+大半がCheckpointなどLoRAではないモデルでした。
+2026-11-27の取得からは`types`パラメータで、
+LoRAとその派生のLoConとDoRAに絞っています。
+ブルアカ関連の検索の結果はもともとほとんどがLoRAだったので、
+この修正で変わったのは3件の増加だけです。
+
+タグの集計は、
+複数のクエリに現れたモデルのタグを重ねて数えていたのを、
+1回だけ数えるように直しました。
 
 ### 200キャラLoRA
 

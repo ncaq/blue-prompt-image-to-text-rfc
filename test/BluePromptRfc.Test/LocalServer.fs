@@ -17,6 +17,8 @@ type Request =
         Path: string
         /// デコード済みのクエリ。
         Query: Map<string, string>
+        /// デコードする前のクエリ。同じ名前を繰り返したクエリの検査に使う。
+        RawQuery: string
         Headers: Map<string, string>
     }
 
@@ -89,6 +91,7 @@ let private parseRequest (head: string) : Request =
 
     { Path = path
       Query = parseQuery query
+      RawQuery = query
       Headers =
         lines
         |> List.tail

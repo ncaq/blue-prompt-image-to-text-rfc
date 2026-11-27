@@ -31,13 +31,15 @@ module Repository =
     let attributes (repository: Repository) : string =
         Path.Combine(repository.Root, rootMarker)
 
-    /// 取得したデータと、それを加工したデータの置き場所。
+    /// 取得したデータと、それを加工したデータを置くディレクトリ。
+    let dataDirectory (repository: Repository) : string = Path.Combine(repository.Root, "data")
+
     let private data (repository: Repository) (name: string) : string =
-        Path.Combine(repository.Root, "data", name)
+        Path.Combine(dataDirectory repository, name)
 
     /// ダウンロードしたまま解析していない一次資料の置き場所。
     let private raw (repository: Repository) (name: string) : string =
-        Path.Combine(repository.Root, "data", "raw", name)
+        Path.Combine(dataDirectory repository, "raw", name)
 
     /// danbooruのwikiのキャラクター一覧のページのJSON。
     let rawCharacterList (repository: Repository) : string =
