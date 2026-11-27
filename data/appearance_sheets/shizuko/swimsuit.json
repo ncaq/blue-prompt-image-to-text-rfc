@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "shizuko",
+  "name": "Kawawa Shizuko",
+  "title": "河和 シズコ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["shizuko_(blue_archive)", "shizuko_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["maid_headdress"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["kanzashi", "hair_flower"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["fake_animal_ears"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["pink_bikini", "frilled_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["collarbone"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "maid_headdress",
+    "kanzashi",
+    "hair_flower",
+    "fake_animal_ears",
+    "small_breasts",
+    "pink_bikini",
+    "frilled_bikini",
+    "collarbone",
+    "navel"
+  ]
+}

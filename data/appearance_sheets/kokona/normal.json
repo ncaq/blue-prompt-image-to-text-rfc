@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kokona",
+  "name": "Sunohara Kokona",
+  "title": "春原 ココナ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kokona_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["blue_halo", "halo"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_dress", "sleeveless_dress", "vertical-striped_dress", "black_jacket"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["vertical-striped_clothes"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "blue_halo",
+    "halo",
+    "small_breasts",
+    "black_dress",
+    "sleeveless_dress",
+    "vertical-striped_dress",
+    "black_jacket",
+    "vertical-striped_clothes",
+    "long_sleeves"
+  ]
+}

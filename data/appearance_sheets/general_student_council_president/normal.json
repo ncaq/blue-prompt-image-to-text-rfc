@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "general_student_council_president",
+  "name": "General Student Council President",
+  "title": "連邦生徒会長",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["general_student_council_president_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "white_dress", "white_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt", "long_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_over_one_eye",
+    "white_shirt",
+    "white_dress",
+    "white_jacket",
+    "long_sleeves",
+    "white_skirt",
+    "long_skirt"
+  ]
+}

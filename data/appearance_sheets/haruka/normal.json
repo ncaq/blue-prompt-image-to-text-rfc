@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "haruka",
+  "name": "Igusa Haruka",
+  "title": "伊草 ハルカ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["haruka_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["garrison_cap"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves", "juliet_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt", "pleated_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "上衣"],
+  "prompt": [
+    "garrison_cap",
+    "hairclip",
+    "small_breasts",
+    "long_sleeves",
+    "juliet_sleeves",
+    "black_skirt",
+    "pleated_skirt"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "juri",
+  "name": "Ushimaki Juri",
+  "title": "牛牧 ジュリ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["juri_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["demon_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["head_scarf"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_apron"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "ほくろ",
+      "division": "固有",
+      "tags": ["mole_under_eye"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "demon_girl",
+    "halo",
+    "head_scarf",
+    "large_breasts",
+    "white_apron",
+    "long_sleeves",
+    "mole_under_eye"
+  ]
+}

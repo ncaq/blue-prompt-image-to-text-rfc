@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "ayumu",
+  "name": "Iwabitsu Ayumu",
+  "title": "岩櫃 アユム",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["ayumu_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_dress"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage_cutout"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["black_wings", "feathered_wings", "low_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "そばかす、模様、日焼け跡",
+      "division": "固有",
+      "tags": ["forehead_jewel"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "blue_necktie",
+    "large_breasts",
+    "white_dress",
+    "cleavage_cutout",
+    "black_wings",
+    "feathered_wings",
+    "low_wings",
+    "long_sleeves",
+    "white_gloves",
+    "forehead_jewel"
+  ]
+}

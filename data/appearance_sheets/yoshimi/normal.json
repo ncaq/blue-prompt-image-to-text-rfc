@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "yoshimi",
+  "name": "Ibaraki Yoshimi",
+  "title": "伊原木 ヨシミ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["yoshimi_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_ribbon"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["red_jacket", "track_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["pink_skirt", "pleated_skirt", "miniskirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_thighhighs"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "hair_ribbon",
+    "red_jacket",
+    "track_jacket",
+    "long_sleeves",
+    "pink_skirt",
+    "pleated_skirt",
+    "miniskirt",
+    "black_thighhighs"
+  ]
+}

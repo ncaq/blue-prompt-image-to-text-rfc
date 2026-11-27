@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "misaki",
+  "name": "Imashino Misaki",
+  "title": "戒野 ミサキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["misaki_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "顔",
+      "slot": "顔の装着物",
+      "division": "衣装",
+      "tags": ["mask_pull", "black_mask"]
+    },
+    {
+      "part": "顔",
+      "slot": "耳飾り",
+      "division": "衣装",
+      "tags": ["ear_piercing"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_hoodie", "white_jacket"]
+    },
+    {
+      "part": "背中",
+      "slot": "背中の小物",
+      "division": "衣装",
+      "tags": ["hood_down"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_pants"]
+    }
+  ],
+  "special": [
+    {
+      "part": "首",
+      "kind": "傷と包帯と絆創膏",
+      "division": "固有",
+      "tags": ["bandaged_neck"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "mask_pull",
+    "black_mask",
+    "ear_piercing",
+    "black_hoodie",
+    "white_jacket",
+    "hood_down",
+    "long_sleeves",
+    "black_pants",
+    "bandaged_neck"
+  ]
+}

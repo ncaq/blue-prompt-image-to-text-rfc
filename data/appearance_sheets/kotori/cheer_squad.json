@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kotori",
+  "name": "Toyomi Kotori",
+  "title": "豊見 コトリ",
+  "costume": "cheer_squad",
+  "variant": null,
+  "triggers": [
+    "kotori_(blue_archive)",
+    "kotori_(cheer_squad)_(blue_archive)",
+    "millennium_cheerleader_outfit_(blue_archive)"
+  ],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["yellow_halo"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt", "pleated_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": ["holding_pom_poms"],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "上衣"],
+  "prompt": [
+    "yellow_halo",
+    "large_breasts",
+    "cleavage",
+    "white_gloves",
+    "navel",
+    "white_skirt",
+    "pleated_skirt",
+    "holding_pom_poms"
+  ]
+}

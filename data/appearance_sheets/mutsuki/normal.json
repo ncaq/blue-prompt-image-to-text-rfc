@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "mutsuki",
+  "name": "Asagi Mutsuki",
+  "title": "浅黄 ムツキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["mutsuki_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["grey_hair", "white_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["side_ponytail"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["pointy_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_scrunchie", "black_scrunchie"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["purple_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_shirt", "white_shirt", "red_dress", "jacket"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の小物",
+      "division": "衣装",
+      "tags": ["ribbon"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["short_sleeves", "long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["red_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": ["grin"],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "grey_hair",
+    "white_hair",
+    "long_hair",
+    "side_ponytail",
+    "pointy_ears",
+    "hair_scrunchie",
+    "black_scrunchie",
+    "purple_eyes",
+    "choker",
+    "small_breasts",
+    "black_shirt",
+    "white_shirt",
+    "red_dress",
+    "jacket",
+    "ribbon",
+    "short_sleeves",
+    "long_sleeves",
+    "red_skirt"
+  ]
+}

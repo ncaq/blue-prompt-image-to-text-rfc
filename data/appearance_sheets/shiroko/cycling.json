@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "shiroko",
+  "name": "Sunaōkami Shiroko",
+  "title": "砂狼 シロコ",
+  "costume": "cycling",
+  "variant": null,
+  "triggers": ["shiroko_(blue_archive)", "shiroko_(cycling)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["cycling_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["wolf_ears", "animal_ear_fluff", "extra_ears"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["medium_breasts"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["short_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["green_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["bike_shorts"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": ["sweat"],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "上衣"],
+  "prompt": [
+    "cycling_uniform",
+    "wolf_ears",
+    "animal_ear_fluff",
+    "extra_ears",
+    "medium_breasts",
+    "short_sleeves",
+    "green_gloves",
+    "bike_shorts"
+  ]
+}

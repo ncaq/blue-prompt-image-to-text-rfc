@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "fubuki",
+  "name": "Nemugaki Fubuki",
+  "title": "合歓垣 フブキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["fubuki_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_bow"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "blue_vest", "white_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": ["doughnut", "holding_food"],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "halo",
+    "hair_bow",
+    "blue_necktie",
+    "white_shirt",
+    "blue_vest",
+    "white_jacket",
+    "long_sleeves",
+    "black_pantyhose",
+    "doughnut",
+    "holding_food"
+  ]
+}

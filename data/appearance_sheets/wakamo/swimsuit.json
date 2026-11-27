@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "wakamo",
+  "name": "Kosaka Wakamo",
+  "title": "狐坂 ワカモ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["wakamo_(blue_archive)", "wakamo_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["fox_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["fox_ears", "animal_ear_fluff"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel", "stomach"]
+    },
+    {
+      "part": "脚",
+      "slot": "脚の小物",
+      "division": "衣装",
+      "tags": ["thigh_strap"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "fox_girl",
+    "fox_ears",
+    "animal_ear_fluff",
+    "hair_flower",
+    "large_breasts",
+    "white_bikini",
+    "cleavage",
+    "navel",
+    "stomach",
+    "thigh_strap"
+  ]
+}

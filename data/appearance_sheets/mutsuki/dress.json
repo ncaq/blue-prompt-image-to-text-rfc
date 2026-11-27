@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "mutsuki",
+  "name": "Asagi Mutsuki",
+  "title": "浅黄 ムツキ",
+  "costume": "dress",
+  "variant": null,
+  "triggers": ["mutsuki_(blue_archive)", "mutsuki_(dress)_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["grey_hair", "white_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["side_ponytail"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["pointy_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["black_hairband"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["purple_eyes"]
+    },
+    {
+      "part": "顔",
+      "slot": "耳飾り",
+      "division": "衣装",
+      "tags": ["earrings"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["red_dress", "sleeveless_dress"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["fishnet_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": ["grin"],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "grey_hair",
+    "white_hair",
+    "long_hair",
+    "side_ponytail",
+    "pointy_ears",
+    "black_hairband",
+    "purple_eyes",
+    "earrings",
+    "black_choker",
+    "small_breasts",
+    "red_dress",
+    "sleeveless_dress",
+    "fishnet_pantyhose"
+  ]
+}

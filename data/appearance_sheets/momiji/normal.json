@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "momiji",
+  "name": "Akīzumi Momiji",
+  "title": "秋泉 モミジ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["momiji_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo", "blue_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["hood_up", "animal_hood"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_coat", "hooded_coat", "fur-trimmed_coat"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の小物",
+      "division": "衣装",
+      "tags": ["red_bow"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "halo",
+    "blue_halo",
+    "hood_up",
+    "animal_hood",
+    "white_coat",
+    "hooded_coat",
+    "fur-trimmed_coat",
+    "red_bow",
+    "long_sleeves",
+    "white_gloves",
+    "black_pantyhose"
+  ]
+}

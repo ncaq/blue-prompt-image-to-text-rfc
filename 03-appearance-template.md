@@ -705,7 +705,16 @@ normalと比べると、
 
 - `data/appearance_sheets/<キャラクター>/<衣装>.md`: 衣装1つ分の記入結果。
   同じ名前の衣装が複数ある時は`new_year_1.md`のように何番目かを添える
+- `data/appearance_sheets/<キャラクター>/<衣装>.json`: 同じ内容の機械可読な形式。
+  スロットごとに部位と区分を、特殊な見た目ごとに部位と種類と区分を添える
+- `data/appearance_sheets/schema.json`: JSONの形を定めるJSON Schema(draft 2020-12)
 - `data/appearance_sheets/index.md`: 件数と、値の無い必須のスロットの数と、各ファイルへのリンク
+
+JSON Schemaもこの文書の表から作ります。
+部位、スロット、特殊な見た目の種類、区分の名前を列挙し、
+スロットと部位と区分の組み合わせや、特殊な見た目の種類が書ける部位まで決めています。
+統合チェックの`appearance-sheets-schema`が、
+JSON Schemaとしての正しさと、全てのJSONがJSON Schemaに合うことを確かめています。
 
 ディレクトリの中身は全て生成物です。
 生成し直す時は、無くなった衣装の古いファイルも消して置き換えます。

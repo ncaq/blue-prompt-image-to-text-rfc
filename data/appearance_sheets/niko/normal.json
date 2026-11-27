@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "niko",
+  "name": "Yoshino Niko",
+  "title": "ニコ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["niko_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["fox_ears", "animal_ear_fluff"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["red_neckerchief"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves", "fingerless_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["pleated_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "上衣"],
+  "prompt": [
+    "serafuku",
+    "fox_ears",
+    "animal_ear_fluff",
+    "red_neckerchief",
+    "long_sleeves",
+    "black_gloves",
+    "fingerless_gloves",
+    "pleated_skirt",
+    "black_pantyhose"
+  ]
+}

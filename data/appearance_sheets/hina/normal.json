@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hina",
+  "name": "Sorasaki Hina",
+  "title": "空崎 ヒナ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["hina_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["demon_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["white_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair", "very_long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "角",
+      "division": "固有",
+      "tags": ["horns", "demon_horns"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["purple_eyes"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "dress", "jacket", "coat"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["demon_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_thighhighs"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "demon_girl",
+    "white_hair",
+    "long_hair",
+    "very_long_hair",
+    "horns",
+    "demon_horns",
+    "hairclip",
+    "purple_eyes",
+    "small_breasts",
+    "white_shirt",
+    "dress",
+    "jacket",
+    "coat",
+    "demon_wings",
+    "long_sleeves",
+    "black_gloves",
+    "black_skirt",
+    "black_thighhighs"
+  ]
+}

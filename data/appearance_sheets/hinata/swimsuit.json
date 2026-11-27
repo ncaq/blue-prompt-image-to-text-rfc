@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hinata",
+  "name": "Wakaba Hinata",
+  "title": "若葉 ヒナタ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["hinata_(blue_archive)", "hinata_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["sun_hat", "hat_flower"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_one-piece_swimsuit", "casual_one-piece_swimsuit"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage", "collarbone"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_over_one_eye",
+    "sun_hat",
+    "hat_flower",
+    "black_choker",
+    "bare_shoulders",
+    "large_breasts",
+    "white_one-piece_swimsuit",
+    "casual_one-piece_swimsuit",
+    "cleavage",
+    "collarbone"
+  ]
+}

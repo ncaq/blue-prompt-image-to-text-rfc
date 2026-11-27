@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "toki",
+  "name": "Asuma Toki",
+  "title": "飛鳥馬 トキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["toki_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["maid_headdress"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["medium_breasts", "large_breasts"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_thighhighs"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "上衣", "下衣"],
+  "prompt": [
+    "maid_headdress",
+    "medium_breasts",
+    "large_breasts",
+    "long_sleeves",
+    "white_thighhighs"
+  ]
+}

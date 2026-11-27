@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kaede",
+  "name": "Isami Kaede",
+  "title": "勇美 カエデ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kaede_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "体格",
+      "division": "固有",
+      "tags": ["oppai_loli"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["red_sailor_collar"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["detached_sleeves", "wide_sleeves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_thighhighs"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "牙",
+      "division": "固有",
+      "tags": ["skin_fang"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "上衣", "下衣"],
+  "prompt": [
+    "oppai_loli",
+    "halo",
+    "red_sailor_collar",
+    "large_breasts",
+    "detached_sleeves",
+    "wide_sleeves",
+    "white_thighhighs",
+    "skin_fang"
+  ]
+}

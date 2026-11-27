@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "iori",
+  "name": "Shiromi Iori",
+  "title": "銀鏡 イオリ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["iori_(blue_archive)", "iori_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["pointy_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["sunglasses", "eyewear_on_head"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_bikini"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["multi-strapped_bikini_bottom", "side-tie_bikini_bottom"]
+    },
+    {
+      "part": "脚",
+      "slot": "脚の小物",
+      "division": "衣装",
+      "tags": ["thigh_strap"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_over_one_eye",
+    "pointy_ears",
+    "sunglasses",
+    "eyewear_on_head",
+    "black_choker",
+    "black_bikini",
+    "black_gloves",
+    "navel",
+    "multi-strapped_bikini_bottom",
+    "side-tie_bikini_bottom",
+    "thigh_strap"
+  ]
+}

@@ -222,6 +222,7 @@ let private appearance (repository: Repository) : unit =
     printfn $"kept: %d{summary.Kept}, dropped: %d{summary.Dropped}, residual: %d{residual}"
 
 /// 外見記述を見た目のテンプレートに当てはめて、衣装ごとのファイルへ書き出す。
+/// 人が読むMarkdownと機械が読むJSONを衣装ごとに並べ、JSONの形を定めるJSON Schemaも書く。
 let private appearanceSheets (repository: Repository) : unit =
     let template =
         Template.parse (File.ReadAllText(Repository.appearanceTemplate repository))
@@ -234,8 +235,11 @@ let private appearanceSheets (repository: Repository) : unit =
         |> Sheet.build template resolver
 
     let files =
-        (Repository.appearanceSheetsIndex, Sheet.renderIndex template sheets)
-        :: (sheets |> List.map (fun sheet -> Sheet.path sheet, Sheet.render sheet))
+        [ Repository.appearanceSheetsIndex, Sheet.renderIndex template sheets
+          Sheet.schemaPath, SheetJson.schema template
+          for sheet in sheets do
+              Sheet.path sheet Sheet.markdownExtension, Sheet.render sheet
+              Sheet.path sheet Sheet.jsonExtension, SheetJson.render sheet ]
 
     TextFile.replaceDirectory (Repository.appearanceSheets repository) files
 

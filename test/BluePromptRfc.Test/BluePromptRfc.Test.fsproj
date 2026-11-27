@@ -23,6 +23,7 @@
     <Compile Include="TemplateSpec.fs" />
     <Compile Include="PlacementSpec.fs" />
     <Compile Include="SheetSpec.fs" />
+    <Compile Include="SheetJsonSpec.fs" />
     <Compile Include="SlotCoverageSpec.fs" />
     <Compile Include="RepositorySpec.fs" />
     <Compile Include="TextFileSpec.fs" />

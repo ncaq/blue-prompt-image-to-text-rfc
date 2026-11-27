@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "satsuki",
+  "name": "Kyōgoku Satsuki",
+  "title": "京極 サツキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["satsuki_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["red_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["red_bra"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["red_thighhighs"]
+    }
+  ],
+  "special": [
+    {
+      "part": "胸",
+      "kind": "ほくろ",
+      "division": "固有",
+      "tags": ["mole_on_breast"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "red_necktie",
+    "large_breasts",
+    "red_bra",
+    "cleavage",
+    "long_sleeves",
+    "black_gloves",
+    "red_thighhighs",
+    "mole_on_breast"
+  ]
+}

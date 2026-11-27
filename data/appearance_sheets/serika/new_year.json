@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "serika",
+  "name": "Kuromi Serika",
+  "title": "黒見 セリカ",
+  "costume": "new_year",
+  "variant": null,
+  "triggers": ["serika_(blue_archive)", "serika_(new_year)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["miko"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["cat_ears", "animal_ear_fluff"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_kimono"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["wide_sleeves", "long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["red_hakama", "hakama_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "miko",
+    "cat_ears",
+    "animal_ear_fluff",
+    "white_kimono",
+    "wide_sleeves",
+    "long_sleeves",
+    "red_hakama",
+    "hakama_skirt"
+  ]
+}

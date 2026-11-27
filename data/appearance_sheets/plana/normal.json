@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "plana",
+  "name": "Plana",
+  "title": "プラナ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["plana_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku", "school_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["white_hair", "pink_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の配色",
+      "division": "固有",
+      "tags": ["multicolored_hair", "colored_inner_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["braid"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["black_hairband"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["black_sailor_collar", "sailor_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["white_neckerchief", "black_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_serafuku", "black_coat"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "瞳の色"],
+  "prompt": [
+    "serafuku",
+    "school_uniform",
+    "white_hair",
+    "pink_hair",
+    "multicolored_hair",
+    "colored_inner_hair",
+    "long_hair",
+    "braid",
+    "hair_over_one_eye",
+    "black_hairband",
+    "black_sailor_collar",
+    "sailor_collar",
+    "white_neckerchief",
+    "black_choker",
+    "black_serafuku",
+    "black_coat",
+    "long_sleeves",
+    "black_skirt",
+    "black_pantyhose"
+  ]
+}

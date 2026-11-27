@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hanako",
+  "name": "Urawa Hanako",
+  "title": "浦和 ハナコ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["hanako_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku", "school_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["pink_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair", "very_long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["braid"]
+    },
+    {
+      "part": "頭",
+      "slot": "アホ毛",
+      "division": "固有",
+      "tags": ["ahoge"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_between_eyes"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["green_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["blue_sailor_collar", "sailor_collar"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["short_sleeves", "long_sleeves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt", "skirt", "pleated_skirt"]
+    },
+    {
+      "part": "腰",
+      "slot": "腰の露出",
+      "division": "衣装",
+      "tags": ["ass"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_socks"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "serafuku",
+    "school_uniform",
+    "pink_hair",
+    "long_hair",
+    "very_long_hair",
+    "braid",
+    "ahoge",
+    "hair_between_eyes",
+    "green_eyes",
+    "blue_sailor_collar",
+    "sailor_collar",
+    "large_breasts",
+    "white_shirt",
+    "collared_shirt",
+    "short_sleeves",
+    "long_sleeves",
+    "navel",
+    "white_skirt",
+    "skirt",
+    "pleated_skirt",
+    "ass",
+    "white_socks"
+  ]
+}

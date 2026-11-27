@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "tsurugi",
+  "name": "Kenzaki Tsurugi",
+  "title": "剣先 ツルギ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["tsurugi_(blue_archive)", "tsurugi_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["criss-cross_halter"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage", "collarbone"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["black_wings"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_flower",
+    "criss-cross_halter",
+    "bare_shoulders",
+    "large_breasts",
+    "black_bikini",
+    "cleavage",
+    "collarbone",
+    "black_wings",
+    "navel"
+  ]
+}

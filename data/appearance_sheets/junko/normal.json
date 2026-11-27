@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "junko",
+  "name": "Akashi Junko",
+  "title": "赤司 ジュンコ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["junko_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "横髪",
+      "division": "固有",
+      "tags": ["sidelocks"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_ribbon"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["red_necktie"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["demon_wings", "low_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["short_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "上衣", "下衣"],
+  "prompt": [
+    "halo",
+    "sidelocks",
+    "hair_ribbon",
+    "red_necktie",
+    "demon_wings",
+    "low_wings",
+    "short_sleeves"
+  ]
+}

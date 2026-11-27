@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kirara",
+  "name": "Yozakura Kirara",
+  "title": "夜桜 キララ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kirara_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker", "necklace"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "脚の小物",
+      "division": "衣装",
+      "tags": ["thigh_strap"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "牙",
+      "division": "固有",
+      "tags": ["fang"]
+    },
+    {
+      "part": "腕",
+      "kind": "化粧とネイル",
+      "division": "衣装",
+      "tags": ["nail_polish"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "black_choker",
+    "necklace",
+    "large_breasts",
+    "white_shirt",
+    "cleavage",
+    "black_skirt",
+    "thigh_strap",
+    "fang",
+    "nail_polish"
+  ]
+}

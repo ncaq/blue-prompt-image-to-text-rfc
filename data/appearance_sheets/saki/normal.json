@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "saki",
+  "name": "Sorai Saki",
+  "title": "空井 サキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["saki_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["rabbit_ears"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["blue_sailor_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["yellow_neckerchief"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["blue_serafuku"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "rabbit_ears",
+    "blue_sailor_collar",
+    "yellow_neckerchief",
+    "large_breasts",
+    "blue_serafuku",
+    "long_sleeves",
+    "black_gloves",
+    "navel"
+  ]
+}

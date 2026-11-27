@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "ayane",
+  "name": "Okusora Ayane",
+  "title": "奥空 アヤネ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["yane_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["school_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["pointy_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower"]
+    },
+    {
+      "part": "顔",
+      "slot": "顔の装着物",
+      "division": "衣装",
+      "tags": ["glasses", "red-framed_eyewear"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "school_uniform",
+    "pointy_ears",
+    "hair_flower",
+    "glasses",
+    "red-framed_eyewear",
+    "blue_necktie",
+    "white_shirt",
+    "collared_shirt",
+    "long_sleeves"
+  ]
+}

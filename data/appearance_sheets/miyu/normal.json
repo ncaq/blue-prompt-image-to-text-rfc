@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "miyu",
+  "name": "Kasumizawa Miyu",
+  "title": "霞沢 ミユ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["miyu_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku", "school_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["black_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["rabbit_ears", "animal_ears", "fake_animal_ears"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["red_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["white_sailor_collar", "sailor_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["green_neckerchief"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["blue_serafuku", "blue_shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["blue_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_pantyhose"]
+    }
+  ],
+  "special": [
+    {
+      "part": "頭",
+      "kind": "固有の小道具",
+      "division": "衣装",
+      "tags": ["leaf_on_head", "leaf"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "serafuku",
+    "school_uniform",
+    "black_hair",
+    "long_hair",
+    "rabbit_ears",
+    "animal_ears",
+    "fake_animal_ears",
+    "red_eyes",
+    "white_sailor_collar",
+    "sailor_collar",
+    "green_neckerchief",
+    "blue_serafuku",
+    "blue_shirt",
+    "long_sleeves",
+    "black_gloves",
+    "blue_skirt",
+    "white_pantyhose",
+    "leaf_on_head",
+    "leaf"
+  ]
+}

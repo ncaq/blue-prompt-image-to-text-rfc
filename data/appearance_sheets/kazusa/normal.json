@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kazusa",
+  "name": "Kyoyama Kazusa",
+  "title": "杏山 カズサ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kazusa_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["cat_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["pink_halo", "halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["black_hair", "pink_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の配色",
+      "division": "固有",
+      "tags": ["multicolored_hair", "colored_inner_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["animal_ears", "cat_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["hood"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["sailor_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "black_jacket", "hooded_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt", "pleated_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪の長さ", "瞳の色"],
+  "prompt": [
+    "cat_girl",
+    "pink_halo",
+    "halo",
+    "black_hair",
+    "pink_hair",
+    "multicolored_hair",
+    "colored_inner_hair",
+    "animal_ears",
+    "cat_ears",
+    "hood",
+    "hairclip",
+    "sailor_collar",
+    "black_choker",
+    "white_shirt",
+    "black_jacket",
+    "hooded_jacket",
+    "long_sleeves",
+    "white_skirt",
+    "pleated_skirt",
+    "black_pantyhose"
+  ]
+}

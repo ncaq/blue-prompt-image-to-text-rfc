@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hare",
+  "name": "Omagari Hare",
+  "title": "小鈎 ハレ",
+  "costume": "camp",
+  "variant": null,
+  "triggers": ["hare_(blue_archive)", "hare_(camp)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["white_hat"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_scarf"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["green_jacket", "open_jacket"]
+    },
+    {
+      "part": "背中",
+      "slot": "背中の小物",
+      "division": "衣装",
+      "tags": ["hood_down"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "halo",
+    "white_hat",
+    "black_scarf",
+    "green_jacket",
+    "open_jacket",
+    "hood_down",
+    "long_sleeves"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "rin",
+  "name": "Nanagami Rin",
+  "title": "七神 リン",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["rin_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["pointy_ears"]
+    },
+    {
+      "part": "顔",
+      "slot": "顔の装着物",
+      "division": "衣装",
+      "tags": ["glasses"]
+    },
+    {
+      "part": "顔",
+      "slot": "耳飾り",
+      "division": "衣装",
+      "tags": ["earrings"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_dress"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "pointy_ears",
+    "glasses",
+    "earrings",
+    "blue_necktie",
+    "bare_shoulders",
+    "large_breasts",
+    "white_dress",
+    "cleavage",
+    "white_gloves",
+    "black_pantyhose"
+  ]
+}

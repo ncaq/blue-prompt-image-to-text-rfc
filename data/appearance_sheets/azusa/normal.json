@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "azusa",
+  "name": "Shirasu Azusa",
+  "title": "白洲 アズサ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["azusa_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": ["l_feathered_wings -> feathered_wings (leading char dropped)"],
+  "slots": [
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["black_sailor_collar"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_dress", "white_jacket", "open_jacket"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["angel_wings", "white_wings", "feathered_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "black_sailor_collar",
+    "black_dress",
+    "white_jacket",
+    "open_jacket",
+    "angel_wings",
+    "white_wings",
+    "feathered_wings",
+    "long_sleeves"
+  ]
+}

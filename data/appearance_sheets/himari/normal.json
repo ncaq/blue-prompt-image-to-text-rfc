@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "himari",
+  "name": "Akeboshi Himari",
+  "title": "明星 ヒマリ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["himari_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower", "black_hairband", "white_flower", "hair_tubes", "striped_hairband"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "上衣", "下衣"],
+  "prompt": [
+    "halo",
+    "hair_flower",
+    "black_hairband",
+    "white_flower",
+    "hair_tubes",
+    "striped_hairband",
+    "long_sleeves",
+    "black_gloves"
+  ]
+}

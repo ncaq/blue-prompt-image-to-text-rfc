@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kotama",
+  "name": "Otose Kotama",
+  "title": "音瀬 コタマ",
+  "costume": "camp",
+  "variant": null,
+  "triggers": ["kotama_(blue_archive)", "kotama_(camp)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo", "purple_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "顔",
+      "slot": "顔の装着物",
+      "division": "衣装",
+      "tags": ["glasses", "black-framed_eyewear"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["yellow_jacket", "open_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "halo",
+    "purple_halo",
+    "hairclip",
+    "glasses",
+    "black-framed_eyewear",
+    "yellow_jacket",
+    "open_jacket",
+    "long_sleeves",
+    "black_pantyhose"
+  ]
+}

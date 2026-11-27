@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "neru",
+  "name": "Mikamo Neru",
+  "title": "美甘 ネル",
+  "costume": "bunny",
+  "variant": null,
+  "triggers": ["neru_(blue_archive)", "neru_(bunny)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["playboy_bunny"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["rabbit_ears", "fake_animal_ears"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["detached_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["red_bowtie"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["red_leotard", "strapless_leotard", "sukajan"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "ほくろ",
+      "division": "固有",
+      "tags": ["mole_under_eye"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "playboy_bunny",
+    "rabbit_ears",
+    "fake_animal_ears",
+    "detached_collar",
+    "red_bowtie",
+    "small_breasts",
+    "red_leotard",
+    "strapless_leotard",
+    "sukajan",
+    "mole_under_eye"
+  ]
+}

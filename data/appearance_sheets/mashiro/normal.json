@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "mashiro",
+  "name": "Shizuyama Mashiro",
+  "title": "静山 マシロ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["mashiro_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["red_halo", "winged_halo"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_serafuku"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["black_wings", "feathered_wings", "low_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "red_halo",
+    "winged_halo",
+    "black_choker",
+    "black_serafuku",
+    "black_wings",
+    "feathered_wings",
+    "low_wings",
+    "long_sleeves",
+    "black_skirt"
+  ]
+}

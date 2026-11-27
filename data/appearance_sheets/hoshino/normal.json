@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hoshino",
+  "name": "Takanashi Hoshino",
+  "title": "小鳥遊 ホシノ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["hoshino_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["heterochromia"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt", "pleated_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ"],
+  "prompt": [
+    "heterochromia",
+    "blue_necktie",
+    "white_shirt",
+    "collared_shirt",
+    "long_sleeves",
+    "black_gloves",
+    "black_skirt",
+    "pleated_skirt"
+  ]
+}

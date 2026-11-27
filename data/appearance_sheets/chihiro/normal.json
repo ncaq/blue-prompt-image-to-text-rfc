@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "chihiro",
+  "name": "Kagami Chihiro",
+  "title": "各務 チヒロ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["chihiro_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "顔",
+      "slot": "顔の装着物",
+      "division": "衣装",
+      "tags": ["glasses", "blue-framed_eyewear"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "open_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "halo",
+    "glasses",
+    "blue-framed_eyewear",
+    "blue_necktie",
+    "large_breasts",
+    "white_shirt",
+    "collared_shirt",
+    "open_jacket",
+    "long_sleeves"
+  ]
+}

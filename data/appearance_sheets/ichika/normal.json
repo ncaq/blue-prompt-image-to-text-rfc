@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "ichika",
+  "name": "Nakamasa Ichika",
+  "title": "仲正 イチカ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["ichika_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["red_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_serafuku", "black_shirt"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["low_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "腕の装身具",
+      "division": "衣装",
+      "tags": ["armband"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt", "pleated_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "脚の露出",
+      "division": "衣装",
+      "tags": ["thighs"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "red_halo",
+    "hairclip",
+    "black_choker",
+    "black_serafuku",
+    "black_shirt",
+    "low_wings",
+    "long_sleeves",
+    "armband",
+    "black_gloves",
+    "navel",
+    "black_skirt",
+    "pleated_skirt",
+    "thighs"
+  ]
+}

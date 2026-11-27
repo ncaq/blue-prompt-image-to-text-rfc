@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kaho",
+  "name": "Kuwakami Kaho",
+  "title": "桑上 カホ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kaho_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "顔",
+      "slot": "目と眉の形",
+      "division": "固有",
+      "tags": ["thick_eyebrows"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_kimono", "sideless_kimono"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["sideboob"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["detached_sleeves", "wide_sleeves"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "ほくろ",
+      "division": "固有",
+      "tags": ["mole_under_mouth"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "hair_over_one_eye",
+    "thick_eyebrows",
+    "bare_shoulders",
+    "large_breasts",
+    "white_kimono",
+    "sideless_kimono",
+    "sideboob",
+    "detached_sleeves",
+    "wide_sleeves",
+    "mole_under_mouth"
+  ]
+}

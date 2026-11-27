@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "ui",
+  "name": "Kozeki Ui",
+  "title": "古関 ウイ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["ui_(blue_archive)", "ui_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["purple_hairband"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["necklace"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_bikini", "grey_cardigan"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["collarbone"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "purple_hairband",
+    "necklace",
+    "small_breasts",
+    "black_bikini",
+    "grey_cardigan",
+    "collarbone",
+    "long_sleeves",
+    "navel"
+  ]
+}

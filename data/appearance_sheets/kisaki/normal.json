@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kisaki",
+  "name": "Ryuuge Kisaki",
+  "title": "竜華 キサキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kisaki_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_dress", "china_dress", "sleeveless_dress", "vertical-striped_coat"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["dragon_print"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "bare_shoulders",
+    "small_breasts",
+    "black_dress",
+    "china_dress",
+    "sleeveless_dress",
+    "vertical-striped_coat",
+    "dragon_print",
+    "long_sleeves",
+    "black_gloves"
+  ]
+}

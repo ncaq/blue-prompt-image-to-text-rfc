@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "minori",
+  "name": "Yasumori Minori",
+  "title": "安守 ミノリ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["minori_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["hard_hat", "helmet"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["white_scarf"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["open_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": ["holding_megaphone"],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "hard_hat",
+    "helmet",
+    "white_scarf",
+    "open_jacket",
+    "long_sleeves",
+    "white_skirt",
+    "black_pantyhose",
+    "holding_megaphone"
+  ]
+}

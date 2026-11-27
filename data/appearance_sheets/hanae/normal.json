@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hanae",
+  "name": "Asagao Hanae",
+  "title": "朝顔 ハナエ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["hanae_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["nurse_cap"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["pink_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_thighhighs"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "牙",
+      "division": "固有",
+      "tags": ["skin_fang"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "nurse_cap",
+    "hairclip",
+    "large_breasts",
+    "pink_jacket",
+    "long_sleeves",
+    "white_thighhighs",
+    "skin_fang"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "ako",
+  "name": "Amau Ako",
+  "title": "天雨 アコ",
+  "costume": "dress",
+  "variant": null,
+  "triggers": ["ako_(blue_archive)", "ako_(dress)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "顔",
+      "slot": "耳飾り",
+      "division": "衣装",
+      "tags": ["earrings"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["blue_dress", "sleeveless_dress", "backless_dress"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage", "plunging_neckline"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "earrings",
+    "bare_shoulders",
+    "large_breasts",
+    "blue_dress",
+    "sleeveless_dress",
+    "backless_dress",
+    "cleavage",
+    "plunging_neckline"
+  ]
+}

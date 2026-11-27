@@ -1,6 +1,6 @@
 /// 見た目のテンプレートに、キャラクターの衣装1つ分のタグを書き込んだ記入結果。
 ///
-/// `data/appearance.json`の衣装ごとに1つ作り、1つのファイルとして書き出す。
+/// `data/appearance.json`の衣装ごとに1つ作り、Markdownのファイルとして書き出す。
 /// 書き方は`03-appearance-template.md`の記入用の空テンプレートに従う。
 /// 値の無いスロットと、スロットが全て空の部位は書かない。
 module BluePromptRfc.Sheet
@@ -8,30 +8,35 @@ module BluePromptRfc.Sheet
 open System.IO
 open BluePromptRfc.Template
 
-/// 記入した1行。スロットか特殊な見た目の部位の名前と、そこに書くタグ。
-type Entry = { Label: string; Tags: string list }
+/// 値のあるスロット1つ分の記入。
+type Filled = { Slot: Slot; Tags: string list }
 
-/// 汎用テンプレートの部位1つ分の記入。
-type Section = { Part: string; Entries: Entry list }
+/// 特殊な見た目の、部位と種類の組1つ分の記入。
+type Marked =
+    { Part: string
+      Kind: Kind
+      Tags: string list }
 
 /// 衣装1つ分の記入結果。
 type Sheet =
     {
         BaseTag: string
+        /// ローマ字の名前。
+        Name: string option
         /// 見出しに使うキャラクターの名前。
         Title: string
         Costume: string
         /// 同じキャラクターに同じ名前の衣装が複数ある時の、何番目か。1から数える。
         Variant: int option
         Triggers: string list
-        /// タグの出所の、人が読む名前。
+        /// タグの出所。`anima`と`lora200`。
         Sources: string list
         /// 出所の記事の解析で壊れていたトークンを直した記録。
         Notes: string list
-        /// 汎用テンプレートの部位。値のある部位だけを上から順に並べる。
-        Sections: Section list
-        /// 特殊な見た目。部位ごとに1行にする。
-        Special: Entry list
+        /// 値のあるスロット。テンプレートの順に並べる。
+        Slots: Filled list
+        /// 特殊な見た目。部位の上下の順に並べ、同じ部位の中は種類の表の順にする。
+        Special: Marked list
         Belongings: string list
         /// テンプレートの対象外として書かなかったタグ。
         Excluded: string list
@@ -40,10 +45,6 @@ type Sheet =
         /// 必須なのに元のデータに値が無いスロット。
         Missing: string list
     }
-
-/// 出所の名前と、人が読む名前。
-let private sourceNames: Map<string, string> =
-    Map [ "anima", "Anima系LoRA"; "lora200", "200キャラLoRA" ]
 
 /// 必須のスロットの但し書きのうち、このデータでは常に満たすもの。
 /// データはブルアカのキャラクターの正規の一覧に載っている生徒だけを集めている。
@@ -87,54 +88,43 @@ let private sheetOf
     : Sheet =
     let placed = Placement.place template resolver (costume.Identity @ costume.Outfit)
 
-    /// 置き場所が当てはまるタグを、書く順のまま取り出す。
-    let tagsWhere (predicate: Placement.Destination -> bool) : string list =
-        placed |> List.filter (fun item -> predicate item.Destination) |> List.map _.Tag
+    /// 置き場所が一致するタグを、書く順のまま取り出す。
+    let tagsAt (destination: Placement.Destination) : string list =
+        placed
+        |> List.filter (fun item -> item.Destination = destination)
+        |> List.map _.Tag
 
-    let entry (label: string) (tags: string list) : Entry option =
-        match tags with
-        | [] -> None
-        | tags -> Some { Label = label; Tags = tags }
-
-    let sections =
-        template.Parts
-        |> List.choose (fun part ->
-            let entries =
-                template.Slots
-                |> List.filter (fun slot -> slot.Part = part)
-                |> List.choose (fun slot ->
-                    entry
-                        slot.Name
-                        (tagsWhere (fun destination -> destination = Placement.Generic slot.Name)))
-
-            match entries with
+    let slots =
+        template.Slots
+        |> List.choose (fun slot ->
+            match tagsAt (Placement.Generic slot.Name) with
             | [] -> None
-            | entries -> Some { Part = part; Entries = entries })
+            | tags -> Some { Slot = slot; Tags = tags })
 
     let special =
-        template.Parts
-        |> List.choose (fun part ->
-            entry
-                part
-                (tagsWhere (fun destination ->
-                    match destination with
-                    | Placement.Special(_, at) -> at = part
-                    | _ -> false)))
+        [ for part in template.Parts do
+              for kind in template.Kinds do
+                  match tagsAt (Placement.Special(kind.Name, part)) with
+                  | [] -> ()
+                  | tags ->
+                      yield
+                          { Part = part
+                            Kind = kind
+                            Tags = tags } ]
 
     { BaseTag = character.BaseTag
+      Name = character.Name
       Title = Appearance.title character
       Costume = costume.Name
       Variant = variant
       Triggers = costume.Triggers
-      Sources =
-        character.Sources
-        |> List.map (fun source -> Map.tryFind source sourceNames |> Option.defaultValue source)
+      Sources = character.Sources
       Notes = costume.Notes
-      Sections = sections
+      Slots = slots
       Special = special
-      Belongings = tagsWhere (fun destination -> destination = Placement.Belonging)
-      Excluded = tagsWhere (fun destination -> destination = Placement.Excluded)
-      Unplaced = tagsWhere (fun destination -> destination = Placement.Unplaced)
+      Belongings = tagsAt Placement.Belonging
+      Excluded = tagsAt Placement.Excluded
+      Unplaced = tagsAt Placement.Unplaced
       Missing = missingSlots template placed }
 
 /// 全てのキャラクターの全ての衣装を、テンプレートに当てはめる。
@@ -171,17 +161,36 @@ let private stem (sheet: Sheet) : string =
 
 /// 書き出す先の、記入結果のディレクトリからの相対パス。
 /// キャラクターごとのディレクトリに、衣装ごとのファイルを置く。
-let path (sheet: Sheet) : string =
-    Path.Combine(sheet.BaseTag, stem sheet + ".md")
+let path (sheet: Sheet) (extension: string) : string =
+    Path.Combine(sheet.BaseTag, stem sheet + extension)
+
+/// Markdownのファイルの拡張子。
+[<Literal>]
+let markdownExtension = ".md"
+
+/// JSONのファイルの拡張子。
+[<Literal>]
+let jsonExtension = ".json"
+
+/// JSONの形を定めるJSON Schemaの、記入結果のディレクトリからの相対パス。
+[<Literal>]
+let schemaPath = "schema.json"
 
 /// タグの並びを、カンマ区切りの1つのインラインコードにする。
 let private tagCode (tags: string list) : string = $"""`%s{String.concat ", " tags}`"""
 
 /// 衣装のタグを、テンプレートの上から順に全て繋げたもの。そのまま生成プロンプトの外見部分になる。
 let prompt (sheet: Sheet) : string list =
-    (sheet.Sections |> List.collect _.Entries |> List.collect _.Tags)
+    (sheet.Slots |> List.collect _.Tags)
     @ (sheet.Special |> List.collect _.Tags)
     @ sheet.Belongings
+
+/// 出所の名前と、人が読む名前。
+let private sourceNames: Map<string, string> =
+    Map [ "anima", "Anima系LoRA"; "lora200", "200キャラLoRA" ]
+
+/// 出所の名前。
+let sources: string list = sourceNames |> Map.keys |> List.ofSeq
 
 /// 行の並びを、各行の末尾に改行を付けた1つの文字列にする。
 let private joinLines (lines: string list) : string =
@@ -200,10 +209,15 @@ let render (sheet: Sheet) : string =
         | [] -> []
         | _ -> [ $"- %s{label}: %s{value}" ]
 
+    let sourceNames =
+        sheet.Sources
+        |> List.map (fun source -> Map.tryFind source sourceNames |> Option.defaultValue source)
+        |> String.concat ", "
+
     let properties =
         [ $"- キャラクター: `%s{sheet.BaseTag}`"; $"- 衣装: %s{costume}" ]
         @ item "トリガー" (tagCode sheet.Triggers) sheet.Triggers
-        @ [ $"""- 出所: %s{String.concat ", " sheet.Sources}""" ]
+        @ [ $"- 出所: %s{sourceNames}" ]
         @ item "元のデータに無い必須のスロット" (String.concat ", " sheet.Missing) sheet.Missing
         @ item "テンプレートの対象外" (tagCode sheet.Excluded) sheet.Excluded
         @ item "置き場所を決められなかったタグ" (tagCode sheet.Unplaced) sheet.Unplaced
@@ -212,17 +226,27 @@ let render (sheet: Sheet) : string =
             (sheet.Notes |> List.map (fun note -> $"`%s{note}`") |> String.concat ", ")
             sheet.Notes
 
-    let entryLine (entry: Entry) : string =
-        $"  - %s{entry.Label}: %s{tagCode entry.Tags}"
+    let entryLine (label: string) (tags: string list) : string = $"  - %s{label}: %s{tagCode tags}"
+
+    // スロットも特殊な見た目も部位の上下の順に並んでいるので、現れた順のまま部位でまとめる。
+    let generic =
+        sheet.Slots
+        |> List.groupBy _.Slot.Part
+        |> List.collect (fun (part, filled) ->
+            $"- %s{part}"
+            :: (filled |> List.map (fun entry -> entryLine entry.Slot.Name entry.Tags)))
+
+    let special =
+        match sheet.Special with
+        | [] -> []
+        | marked ->
+            "- 特殊"
+            :: (marked
+                |> List.groupBy _.Part
+                |> List.map (fun (part, kinds) -> entryLine part (List.collect _.Tags kinds)))
 
     let look =
-        (sheet.Sections
-         |> List.collect (fun section ->
-             $"- %s{section.Part}" :: List.map entryLine section.Entries))
-        @ (match sheet.Special with
-           | [] -> []
-           | special -> "- 特殊" :: List.map entryLine special)
-        @ item "持ち物" (tagCode sheet.Belongings) sheet.Belongings
+        generic @ special @ item "持ち物" (tagCode sheet.Belongings) sheet.Belongings
 
     let body =
         match look with
@@ -265,6 +289,9 @@ let renderIndex (template: Template) (sheets: Sheet list) : string =
       "`03-appearance-template.md`のテンプレートに`data/appearance.json`のタグを当てはめて、"
       "キャラクターの衣装ごとに1つのファイルへ書き出したものです。"
       "`blue-prompt-rfc build`がこのディレクトリの中身を全て生成し直します。"
+      ""
+      "人が読むための`<衣装>.md`と並べて、同じ内容を機械可読な`<衣装>.json`にも書き出しています。"
+      $"JSONの形は`%s{schemaPath}`のJSON Schemaで定めています。"
       ""
       $"- キャラ: %d{List.length characters}"
       $"- 衣装: %d{List.length sheets}"

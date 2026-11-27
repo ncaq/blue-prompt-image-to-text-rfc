@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "haruna",
+  "name": "Kurodate Haruna",
+  "title": "黒舘 ハルナ",
+  "costume": "track",
+  "variant": null,
+  "triggers": ["haruna_(blue_archive)", "haruna_(track)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["gym_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["eyewear_on_head"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "gym_shirt", "track_jacket"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["single_wing", "black_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["short_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["red_buruma"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "gym_uniform",
+    "eyewear_on_head",
+    "large_breasts",
+    "white_shirt",
+    "gym_shirt",
+    "track_jacket",
+    "single_wing",
+    "black_wings",
+    "short_sleeves",
+    "red_buruma"
+  ]
+}

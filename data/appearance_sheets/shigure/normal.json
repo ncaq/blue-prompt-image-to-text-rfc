@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "shigure",
+  "name": "Mayoi Shigure",
+  "title": "間宵 シグレ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["shigure_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["weasel_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["blue_halo"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["medium_breasts", "large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["bath_yukata", "grey_kimono"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage", "collarbone"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "weasel_girl",
+    "blue_halo",
+    "medium_breasts",
+    "large_breasts",
+    "bath_yukata",
+    "grey_kimono",
+    "cleavage",
+    "collarbone"
+  ]
+}

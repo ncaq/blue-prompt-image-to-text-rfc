@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "miyako",
+  "name": "Tsukiyuki Miyako",
+  "title": "月雪 ミヤコ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["miyako_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku", "school_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["grey_hair", "white_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["one_side_up"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["rabbit_ears", "animal_ears", "fake_animal_ears"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["purple_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["white_sailor_collar", "sailor_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["pink_neckerchief"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves", "gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["blue_skirt", "skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "serafuku",
+    "school_uniform",
+    "grey_hair",
+    "white_hair",
+    "long_hair",
+    "one_side_up",
+    "rabbit_ears",
+    "animal_ears",
+    "fake_animal_ears",
+    "purple_eyes",
+    "white_sailor_collar",
+    "sailor_collar",
+    "pink_neckerchief",
+    "small_breasts",
+    "shirt",
+    "long_sleeves",
+    "black_gloves",
+    "gloves",
+    "blue_skirt",
+    "skirt"
+  ]
+}

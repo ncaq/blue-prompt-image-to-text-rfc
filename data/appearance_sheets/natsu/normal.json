@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "natsu",
+  "name": "Yutori Natsu",
+  "title": "柚鳥 ナツ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["natsu_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["pink_halo", "halo"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["black_sailor_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["red_neckerchief"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_cardigan"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt", "pleated_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_thighhighs"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "serafuku",
+    "pink_halo",
+    "halo",
+    "black_sailor_collar",
+    "red_neckerchief",
+    "white_cardigan",
+    "long_sleeves",
+    "black_skirt",
+    "pleated_skirt",
+    "black_thighhighs"
+  ]
+}

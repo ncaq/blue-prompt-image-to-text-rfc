@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "mari",
+  "name": "Iochi Mari",
+  "title": "伊落 マリー",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["mari_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": ["hab -> habit (truncated)"],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["cat_girl"]
+    },
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["nun", "gym_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["orange_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["animal_ear_fluff", "cat_ears", "animal_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["animal_ear_headwear"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["white_flower", "hair_flower"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["blue_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["sailor_collar"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "habit", "black_dress", "track_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["shorts"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "cat_girl",
+    "nun",
+    "gym_uniform",
+    "orange_hair",
+    "long_hair",
+    "animal_ear_fluff",
+    "cat_ears",
+    "animal_ears",
+    "animal_ear_headwear",
+    "white_flower",
+    "hair_flower",
+    "blue_eyes",
+    "sailor_collar",
+    "white_shirt",
+    "habit",
+    "black_dress",
+    "track_jacket",
+    "long_sleeves",
+    "shorts"
+  ]
+}

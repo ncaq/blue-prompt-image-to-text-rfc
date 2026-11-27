@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "nodoka",
+  "name": "Amami Nodoka",
+  "title": "天見 ノドカ",
+  "costume": "hot_spring",
+  "variant": null,
+  "triggers": ["nodoka_(blue_archive)", "nodoka_(hot_spring)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["yukata"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["collarbone"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "腰の小物",
+      "division": "衣装",
+      "tags": ["obi"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": ["yukata", "collarbone", "long_sleeves", "obi"]
+}

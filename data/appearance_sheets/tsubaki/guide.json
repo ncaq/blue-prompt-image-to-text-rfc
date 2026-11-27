@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "tsubaki",
+  "name": "Kasuga Tsubaki",
+  "title": "春日 ツバキ",
+  "costume": "guide",
+  "variant": null,
+  "triggers": ["tsubaki_(blue_archive)", "tsubaki_(guide)_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": ["absurdresrown_pantyhose -> absurdres + brown_pantyhose (run-on)"],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["tour_guide"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["black_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["short_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_between_eyes"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["animal_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["garrison_cap"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["black_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["red_bowtie"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "black_jacket", "blazer", "button_gap"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の小物",
+      "division": "衣装",
+      "tags": ["name_tag"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt", "pencil_skirt", "miniskirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["brown_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": [],
+  "prompt": [
+    "tour_guide",
+    "halo",
+    "black_hair",
+    "short_hair",
+    "hair_between_eyes",
+    "animal_ears",
+    "garrison_cap",
+    "black_eyes",
+    "red_bowtie",
+    "large_breasts",
+    "white_shirt",
+    "black_jacket",
+    "blazer",
+    "button_gap",
+    "name_tag",
+    "white_gloves",
+    "black_skirt",
+    "pencil_skirt",
+    "miniskirt",
+    "brown_pantyhose"
+  ]
+}

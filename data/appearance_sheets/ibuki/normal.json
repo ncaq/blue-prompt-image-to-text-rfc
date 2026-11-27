@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "ibuki",
+  "name": "Tanga Ibuki",
+  "title": "丹花 イブキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["ibuki_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["yellow_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["blonde_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "角",
+      "division": "固有",
+      "tags": ["horns", "demon_horns"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_ribbon", "black_ribbon"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["yellow_eyes"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "black_dress", "pinafore_dress", "black_coat"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["demon_wings", "black_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves", "sleeves_past_fingers", "sleeves_past_wrists"]
+    },
+    {
+      "part": "腰",
+      "slot": "尾",
+      "division": "固有",
+      "tags": ["tail", "demon_tail"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": [],
+  "prompt": [
+    "yellow_halo",
+    "blonde_hair",
+    "long_hair",
+    "horns",
+    "demon_horns",
+    "hair_ribbon",
+    "black_ribbon",
+    "yellow_eyes",
+    "white_shirt",
+    "collared_shirt",
+    "black_dress",
+    "pinafore_dress",
+    "black_coat",
+    "demon_wings",
+    "black_wings",
+    "long_sleeves",
+    "sleeves_past_fingers",
+    "sleeves_past_wrists",
+    "tail",
+    "demon_tail"
+  ]
+}

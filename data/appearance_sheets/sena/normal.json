@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "sena",
+  "name": "Himuro Sena",
+  "title": "氷室 セナ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["sena_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["nurse_cap", "white_hat"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["blue_dress", "white_apron"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["short_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "腕の装身具",
+      "division": "衣装",
+      "tags": ["armband"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "腰の小物",
+      "division": "衣装",
+      "tags": ["waist_apron"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "nurse_cap",
+    "white_hat",
+    "large_breasts",
+    "blue_dress",
+    "white_apron",
+    "short_sleeves",
+    "armband",
+    "black_gloves",
+    "waist_apron"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "haruna",
+  "name": "Kurodate Haruna",
+  "title": "黒舘 ハルナ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["haruna_(blue_archive)", "haruna_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts", "medium_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_one-piece_swimsuit", "casual_one-piece_swimsuit"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage", "collarbone"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["single_wing", "demon_wings"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["covered_navel"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "large_breasts",
+    "medium_breasts",
+    "white_one-piece_swimsuit",
+    "casual_one-piece_swimsuit",
+    "cleavage",
+    "collarbone",
+    "single_wing",
+    "demon_wings",
+    "covered_navel"
+  ]
+}

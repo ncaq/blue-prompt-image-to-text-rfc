@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "erika",
+  "name": "Hatami Erika",
+  "title": "旗見 エリカ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["erika_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["red_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_shirt", "collared_shirt"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["collarbone"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt", "pleated_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "red_necktie",
+    "small_breasts",
+    "black_shirt",
+    "collared_shirt",
+    "collarbone",
+    "black_gloves",
+    "black_skirt",
+    "pleated_skirt"
+  ]
+}

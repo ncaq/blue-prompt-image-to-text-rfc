@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hifumi",
+  "name": "Ajitani Hifumi",
+  "title": "阿慈谷 ヒフミ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["hifumi_(blue_archive)", "hifumi_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["sunglasses", "eyewear_on_head", "round_eyewear"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_bikini", "frilled_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["collarbone"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["side-tie_bikini_bottom"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "sunglasses",
+    "eyewear_on_head",
+    "round_eyewear",
+    "bare_shoulders",
+    "small_breasts",
+    "white_bikini",
+    "frilled_bikini",
+    "collarbone",
+    "navel",
+    "side-tie_bikini_bottom"
+  ]
+}

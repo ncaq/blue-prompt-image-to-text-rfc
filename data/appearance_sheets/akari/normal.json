@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "akari",
+  "name": "Wanibuchi Akari",
+  "title": "鰐渕 アカリ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["akari_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo", "blue_halo"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "特殊な瞳",
+      "division": "固有",
+      "tags": ["pink_pupils"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "上衣", "下衣"],
+  "prompt": ["halo", "blue_halo", "large_breasts", "long_sleeves", "black_gloves", "pink_pupils"]
+}

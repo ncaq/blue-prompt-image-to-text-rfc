@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "eimi",
+  "name": "Izumimoto Eimi",
+  "title": "和泉元 エイミ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["eimi_(blue_archive)", "eimi_(swimsuit)_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": ["side-tie_bikini_bottomni -> side-tie_bikini_bottom (stray ni)"],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["pink_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["ponytail"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["goggles_on_head", "ski_goggles", "goggles"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["pink_eyes", "purple_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["white_scarf"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_bikini", "pink_jacket", "open_jacket"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["side-tie_bikini_bottom"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "pink_hair",
+    "long_hair",
+    "ponytail",
+    "goggles_on_head",
+    "ski_goggles",
+    "goggles",
+    "pink_eyes",
+    "purple_eyes",
+    "white_scarf",
+    "large_breasts",
+    "black_bikini",
+    "pink_jacket",
+    "open_jacket",
+    "cleavage",
+    "long_sleeves",
+    "navel",
+    "side-tie_bikini_bottom"
+  ]
+}

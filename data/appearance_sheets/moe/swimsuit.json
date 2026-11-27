@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "moe",
+  "name": "Kazekura Moe",
+  "title": "風倉 モエ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["moe_(blue_archive)", "moe_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "顔",
+      "slot": "顔の装着物",
+      "division": "衣装",
+      "tags": ["glasses"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_bikini", "blue_hoodie"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel", "stomach"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["side-tie_bikini_bottom"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "glasses",
+    "large_breasts",
+    "black_bikini",
+    "blue_hoodie",
+    "long_sleeves",
+    "navel",
+    "stomach",
+    "side-tie_bikini_bottom"
+  ]
+}

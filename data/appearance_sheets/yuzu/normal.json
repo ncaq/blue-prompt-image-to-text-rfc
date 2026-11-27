@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "yuzu",
+  "name": "Hanaoka Yuzu",
+  "title": "花岡 ユズ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["yuzu_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_bow", "white_bow"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_jacket", "hooded_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": ["parted_lips"],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": ["hair_bow", "white_bow", "white_jacket", "hooded_jacket", "long_sleeves"]
+}

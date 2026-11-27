@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "yuuka",
+  "name": "Hayase Yuuka",
+  "title": "早瀬 ユウカ",
+  "costume": "track",
+  "variant": null,
+  "triggers": ["yuuka_(blue_archive)", "yuuka_(track)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["medium_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_shirt", "blue_jacket", "track_jacket"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["star_(symbol)"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の小物",
+      "division": "衣装",
+      "tags": ["lanyard", "id_card"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["short_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["blue_buruma"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "medium_breasts",
+    "black_shirt",
+    "blue_jacket",
+    "track_jacket",
+    "star_(symbol)",
+    "lanyard",
+    "id_card",
+    "short_sleeves",
+    "blue_buruma"
+  ]
+}

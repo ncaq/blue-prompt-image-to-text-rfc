@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "akane",
+  "name": "Murokasa Akane",
+  "title": "室笠 アカネ",
+  "costume": "bunny",
+  "variant": null,
+  "triggers": ["akane_(blue_archive)", "akane_(bunny)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["playboy_bunny"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["rabbit_ears", "fake_animal_ears"]
+    },
+    {
+      "part": "顔",
+      "slot": "顔の装着物",
+      "division": "衣装",
+      "tags": ["glasses"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["detached_collar"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_leotard", "strapless_leotard"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "playboy_bunny",
+    "rabbit_ears",
+    "fake_animal_ears",
+    "glasses",
+    "detached_collar",
+    "bare_shoulders",
+    "large_breasts",
+    "white_leotard",
+    "strapless_leotard",
+    "cleavage",
+    "white_gloves",
+    "white_pantyhose"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "karin",
+  "name": "Kakudate Karin",
+  "title": "角楯 カリン",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["karin_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["maid_headdress"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_dress", "frilled_dress", "white_apron", "maid_apron"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["short_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_pantyhose"]
+    },
+    {
+      "part": "足",
+      "slot": "靴",
+      "division": "衣装",
+      "tags": ["high_heels"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "maid_headdress",
+    "large_breasts",
+    "black_dress",
+    "frilled_dress",
+    "white_apron",
+    "maid_apron",
+    "short_sleeves",
+    "white_gloves",
+    "white_pantyhose",
+    "high_heels"
+  ]
+}

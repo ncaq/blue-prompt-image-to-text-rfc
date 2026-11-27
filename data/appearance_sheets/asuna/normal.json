@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "asuna",
+  "name": "Ichinose Asuna",
+  "title": "一之瀬 アスナ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["asuna_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_ribbon", "blue_ribbon"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": ["grin"],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "hair_over_one_eye",
+    "hair_ribbon",
+    "blue_ribbon",
+    "large_breasts",
+    "white_shirt",
+    "cleavage",
+    "white_gloves"
+  ]
+}

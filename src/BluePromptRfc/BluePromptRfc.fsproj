@@ -29,6 +29,7 @@
     <Compile Include="Template.fs" />
     <Compile Include="Placement.fs" />
     <Compile Include="Sheet.fs" />
+    <Compile Include="SheetJson.fs" />
     <Compile Include="SlotCoverage.fs" />
     <Compile Include="Repository.fs" />
     <Compile Include="Fetch.fs" />

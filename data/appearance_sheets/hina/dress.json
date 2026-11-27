@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hina",
+  "name": "Sorasaki Hina",
+  "title": "空崎 ヒナ",
+  "costume": "dress",
+  "variant": null,
+  "triggers": ["hina_(blue_archive)", "hina_(dress)_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["demon_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["white_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair", "very_long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "角",
+      "division": "固有",
+      "tags": ["horns", "demon_horns"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["purple_eyes"]
+    },
+    {
+      "part": "顔",
+      "slot": "耳飾り",
+      "division": "衣装",
+      "tags": ["dangle_earrings"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["necklace", "pendant"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["purple_dress", "strapless_dress"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["demon_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["purple_gloves", "elbow_gloves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "demon_girl",
+    "white_hair",
+    "long_hair",
+    "very_long_hair",
+    "horns",
+    "demon_horns",
+    "purple_eyes",
+    "dangle_earrings",
+    "necklace",
+    "pendant",
+    "bare_shoulders",
+    "purple_dress",
+    "strapless_dress",
+    "demon_wings",
+    "purple_gloves",
+    "elbow_gloves"
+  ]
+}

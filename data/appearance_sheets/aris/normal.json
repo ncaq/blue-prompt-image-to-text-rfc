@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "aris",
+  "name": "Tendou Arisu",
+  "title": "天童 アリス",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["aris_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["black_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair", "very_long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["one_side_up"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_between_eyes", "long_hair_between_eyes"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["black_hairband"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["blue_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie", "necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "white_jacket", "open_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt", "pleated_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "black_hair",
+    "long_hair",
+    "very_long_hair",
+    "one_side_up",
+    "hair_between_eyes",
+    "long_hair_between_eyes",
+    "black_hairband",
+    "blue_eyes",
+    "blue_necktie",
+    "necktie",
+    "white_shirt",
+    "collared_shirt",
+    "white_jacket",
+    "open_jacket",
+    "long_sleeves",
+    "black_skirt",
+    "pleated_skirt"
+  ]
+}

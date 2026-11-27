@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "seia",
+  "name": "Yurizono Seia",
+  "title": "百合園 セイア",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["seia_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["fox_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["blonde_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["fox_ears", "animal_ear_fluff", "animal_ears", "extra_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["visor_cap"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_dress", "yellow_jacket"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["vertical-striped_clothes"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": [
+        "white_sleeves",
+        "detached_sleeves",
+        "long_sleeves",
+        "sleeves_past_fingers",
+        "sleeves_past_wrists"
+      ]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_pantyhose", "pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "瞳の色"],
+  "prompt": [
+    "fox_girl",
+    "blonde_hair",
+    "long_hair",
+    "fox_ears",
+    "animal_ear_fluff",
+    "animal_ears",
+    "extra_ears",
+    "visor_cap",
+    "bare_shoulders",
+    "white_dress",
+    "yellow_jacket",
+    "vertical-striped_clothes",
+    "white_sleeves",
+    "detached_sleeves",
+    "long_sleeves",
+    "sleeves_past_fingers",
+    "sleeves_past_wrists",
+    "white_pantyhose",
+    "pantyhose"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "aru",
+  "name": "Rikuhachima Aru",
+  "title": "陸八魔 アル",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["aru_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": ["coat_on_shouldersd -> coat_on_shoulders (stray d)"],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["pink_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "角",
+      "division": "固有",
+      "tags": ["horns", "demon_horns", "brown_horns"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["yellow_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["neck_ribbon", "red_ribbon"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "coat_on_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["fur_trim"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "pink_hair",
+    "long_hair",
+    "horns",
+    "demon_horns",
+    "brown_horns",
+    "yellow_eyes",
+    "neck_ribbon",
+    "red_ribbon",
+    "large_breasts",
+    "white_shirt",
+    "collared_shirt",
+    "coat_on_shoulders",
+    "fur_trim",
+    "long_sleeves",
+    "white_gloves",
+    "black_skirt"
+  ]
+}

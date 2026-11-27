@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hasumi",
+  "name": "Hanekawa Hasumi",
+  "title": "羽川 ハスミ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["hasumi_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts", "huge_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["black_wings", "feathered_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "ほくろ",
+      "division": "固有",
+      "tags": ["mole_under_eye"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "上衣", "下衣"],
+  "prompt": [
+    "black_choker",
+    "large_breasts",
+    "huge_breasts",
+    "cleavage",
+    "black_wings",
+    "feathered_wings",
+    "long_sleeves",
+    "black_gloves",
+    "navel",
+    "mole_under_eye"
+  ]
+}

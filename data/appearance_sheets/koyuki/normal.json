@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "koyuki",
+  "name": "Kurosaki Koyuki",
+  "title": "黒崎 コユキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["koyuki_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "white_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "牙",
+      "division": "固有",
+      "tags": ["skin_fang"]
+    },
+    {
+      "part": "顔",
+      "kind": "そばかす、模様、日焼け跡",
+      "division": "固有",
+      "tags": ["blush_stickers"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "halo",
+    "blue_necktie",
+    "white_shirt",
+    "collared_shirt",
+    "white_jacket",
+    "long_sleeves",
+    "black_gloves",
+    "skin_fang",
+    "blush_stickers"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "yuuka",
+  "name": "Hayase Yuuka",
+  "title": "早瀬 ユウカ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["yuuka_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts", "medium_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "white_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt", "pleated_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "blue_necktie",
+    "large_breasts",
+    "medium_breasts",
+    "white_shirt",
+    "collared_shirt",
+    "white_jacket",
+    "long_sleeves",
+    "black_skirt",
+    "pleated_skirt"
+  ]
+}

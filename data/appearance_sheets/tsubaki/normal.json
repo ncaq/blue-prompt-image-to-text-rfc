@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "tsubaki",
+  "name": "Kasuga Tsubaki",
+  "title": "春日 ツバキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["tsubaki_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku", "revealing_clothes", "tour_guide"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["red_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["black_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["short_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_between_eyes"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["animal_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["headgear"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["black_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["red_sailor_collar", "sailor_collar"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "two-tone_shirt", "sideless_outfit"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の小物",
+      "division": "衣装",
+      "tags": ["tassel"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["sideboob", "collarbone", "breast_curtain"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["red_gloves", "elbow_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["red_skirt", "pleated_skirt"]
+    },
+    {
+      "part": "腰",
+      "slot": "腰の小物",
+      "division": "衣装",
+      "tags": ["rope_belt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": ["one_eye_closed", "parted_lips"],
+  "unplaced": [],
+  "missingRequired": [],
+  "prompt": [
+    "serafuku",
+    "revealing_clothes",
+    "tour_guide",
+    "red_halo",
+    "black_hair",
+    "short_hair",
+    "hair_between_eyes",
+    "animal_ears",
+    "headgear",
+    "black_eyes",
+    "red_sailor_collar",
+    "sailor_collar",
+    "bare_shoulders",
+    "large_breasts",
+    "white_shirt",
+    "two-tone_shirt",
+    "sideless_outfit",
+    "tassel",
+    "sideboob",
+    "collarbone",
+    "breast_curtain",
+    "long_sleeves",
+    "red_gloves",
+    "elbow_gloves",
+    "red_skirt",
+    "pleated_skirt",
+    "rope_belt",
+    "pantyhose"
+  ]
+}

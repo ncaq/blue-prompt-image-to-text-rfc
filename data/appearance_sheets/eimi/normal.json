@@ -1,0 +1,128 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "eimi",
+  "name": "Izumimoto Eimi",
+  "title": "和泉元 エイミ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["eimi_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["pink_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["ponytail"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["goggles", "goggles_on_head"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["pink_eyes", "purple_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": [
+        "headphones_around_neck",
+        "red_necktie",
+        "necktie_between_breasts",
+        "white_scarf",
+        "necktie"
+      ]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts", "huge_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_bikini", "shirt", "pink_jacket", "open_jacket", "zipper_biki"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["gloves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "pink_hair",
+    "long_hair",
+    "ponytail",
+    "goggles",
+    "goggles_on_head",
+    "pink_eyes",
+    "purple_eyes",
+    "headphones_around_neck",
+    "red_necktie",
+    "necktie_between_breasts",
+    "white_scarf",
+    "necktie",
+    "bare_shoulders",
+    "large_breasts",
+    "huge_breasts",
+    "black_bikini",
+    "shirt",
+    "pink_jacket",
+    "open_jacket",
+    "zipper_biki",
+    "cleavage",
+    "long_sleeves",
+    "gloves",
+    "navel"
+  ]
+}

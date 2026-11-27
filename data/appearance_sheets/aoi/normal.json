@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "aoi",
+  "name": "Oki Aoi",
+  "title": "扇喜 アオイ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["aoi_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["pointy_ears"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["medium_breasts", "large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_jacket", "cropped_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "ほくろ",
+      "division": "固有",
+      "tags": ["mole_under_eye"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "pointy_ears",
+    "blue_necktie",
+    "medium_breasts",
+    "large_breasts",
+    "white_jacket",
+    "cropped_jacket",
+    "long_sleeves",
+    "white_gloves",
+    "mole_under_eye"
+  ]
+}

@@ -19,7 +19,8 @@ let private slot
       Requirement = requirement
       Examples = examples }
 
-let private template: Template =
+/// 記入結果のテストに使う小さな枠。SheetJsonSpecからも使う。
+let template: Template =
     { Parts = [ "頭"; "顔"; "胸"; "腰"; "足" ]
       Slots =
         [ slot "頭" "光輪" (Required(Some "ブルアカの生徒")) [ "halo" ]
@@ -57,13 +58,14 @@ let private character: Appearance.Character =
             Outfit = [ "white_shirt" ]
             Notes = [ "hab -> habit (truncated)" ] } ] }
 
-let private sheets = Sheet.build template resolver [ character ]
+/// 同じ名前の2つの衣装の記入結果。SheetJsonSpecからも使う。
+let sheets = Sheet.build template resolver [ character ]
 
 [<Fact>]
 let ``同じ名前の衣装は何番目かを添えたファイルに分ける`` () =
     Assert.Equal<string list>(
         [ Path.Combine("hina", "dress_1.md"); Path.Combine("hina", "dress_2.md") ],
-        sheets |> List.map Sheet.path
+        sheets |> List.map (fun sheet -> Sheet.path sheet Sheet.markdownExtension)
     )
 
 [<Fact>]

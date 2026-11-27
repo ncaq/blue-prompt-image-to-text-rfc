@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "iroha",
+  "name": "Natsume Iroha",
+  "title": "棗 イロハ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["iroha_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["blue_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["peaked_cap", "black_hat"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["red_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_shirt", "collared_shirt", "black_coat"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "腕の装身具",
+      "division": "衣装",
+      "tags": ["red_armband"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "blue_halo",
+    "peaked_cap",
+    "black_hat",
+    "red_necktie",
+    "black_shirt",
+    "collared_shirt",
+    "black_coat",
+    "long_sleeves",
+    "red_armband",
+    "black_skirt"
+  ]
+}

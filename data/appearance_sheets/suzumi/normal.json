@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "suzumi",
+  "name": "Morizuki Suzumi",
+  "title": "守月 スズミ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["suzumi_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["school_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["neck_ribbon", "red_ribbon"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["grey_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["grey_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_thighhighs"]
+    }
+  ],
+  "special": [
+    {
+      "part": "頭",
+      "kind": "その他の人外の部位",
+      "division": "固有",
+      "tags": ["head_wings", "single_head_wing"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "school_uniform",
+    "halo",
+    "neck_ribbon",
+    "red_ribbon",
+    "grey_jacket",
+    "long_sleeves",
+    "grey_skirt",
+    "black_thighhighs",
+    "head_wings",
+    "single_head_wing"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "yukari",
+  "name": "Kadenokouji Yukari",
+  "title": "勘解由小路 ユカリ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["yukari_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["purple_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower", "pink_flower"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["white_sailor_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["red_neckerchief"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["haori"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["pleated_skirt"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "牙",
+      "division": "固有",
+      "tags": ["skin_fang"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "serafuku",
+    "purple_halo",
+    "hair_flower",
+    "pink_flower",
+    "white_sailor_collar",
+    "red_neckerchief",
+    "haori",
+    "pleated_skirt",
+    "skin_fang"
+  ]
+}

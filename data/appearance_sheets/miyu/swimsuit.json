@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "miyu",
+  "name": "Kasumizawa Miyu",
+  "title": "霞沢 ミユ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["miyu_(blue_archive)", "miyu_(swimsuit)_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["black_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["twin_braids"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["animal_ears", "fake_animal_ears"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["red_eyes"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["flat_chest"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_bikini", "print_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["leaf_print"]
+    },
+    {
+      "part": "背中",
+      "slot": "背中の小物",
+      "division": "衣装",
+      "tags": ["straw_hat", "hat_on_back"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [
+    {
+      "part": "頭",
+      "kind": "固有の小道具",
+      "division": "衣装",
+      "tags": ["leaf_on_head", "leaf"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "serafuku",
+    "black_hair",
+    "long_hair",
+    "twin_braids",
+    "animal_ears",
+    "fake_animal_ears",
+    "red_eyes",
+    "flat_chest",
+    "white_bikini",
+    "print_bikini",
+    "leaf_print",
+    "straw_hat",
+    "hat_on_back",
+    "navel",
+    "leaf_on_head",
+    "leaf"
+  ]
+}

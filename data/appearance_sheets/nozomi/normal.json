@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "nozomi",
+  "name": "Tachibana Nozomi",
+  "title": "橘 ノゾミ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["nozomi_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["green_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["twintails"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["pointy_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["peaked_cap", "black_hat"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["yellow_eyes"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "尾",
+      "division": "固有",
+      "tags": ["demon_tail"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "上衣", "下衣"],
+  "prompt": [
+    "green_hair",
+    "long_hair",
+    "twintails",
+    "pointy_ears",
+    "peaked_cap",
+    "black_hat",
+    "yellow_eyes",
+    "long_sleeves",
+    "white_gloves",
+    "demon_tail",
+    "white_pantyhose"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "chise",
+  "name": "Waraku Chise",
+  "title": "和楽 チセ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["chise_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower", "white_flower"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["white_sailor_collar"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["striped_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["striped_clothes"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["detached_sleeves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["side-tie_bikini_bottom"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_flower",
+    "white_flower",
+    "white_sailor_collar",
+    "small_breasts",
+    "striped_bikini",
+    "striped_clothes",
+    "detached_sleeves",
+    "navel",
+    "side-tie_bikini_bottom"
+  ]
+}

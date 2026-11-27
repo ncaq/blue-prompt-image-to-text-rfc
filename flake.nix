@@ -238,6 +238,30 @@
                 touch $out
               '';
 
+          # 記入結果のJSONが、一緒に生成したJSON Schemaに合っていることを確かめる。
+          # JSON Schemaもメタスキーマに照らして、スキーマとして正しい形かを確かめる。
+          # JSON Schemaはテンプレートの文書から作るので、
+          # 生成の処理とスキーマの作り方が食い違うとここで分かる。
+          appearance-sheets-schema =
+            pkgs.runCommand "appearance-sheets-schema"
+              {
+                nativeBuildInputs = [
+                  pkgs.check-jsonschema
+                  pkgs.findutils
+                ];
+              }
+              ''
+                # check-jsonschemaはキャッシュをユーザのディレクトリへ書こうとするため、
+                # サンドボックス内でも書けるHOMEを用意する。
+                export HOME="$TMPDIR"
+                cd ${./data/appearance_sheets}
+                check-jsonschema --check-metaschema schema.json
+                # スキーマ自体を除いた、キャラクターごとのディレクトリの中のJSONだけを検査する。
+                find . -mindepth 2 -name '*.json' -print0 |
+                  xargs -0 check-jsonschema --schemafile schema.json
+                touch $out
+              '';
+
           # コマンドを手元のソースからReleaseで起動する。
           # dotnet runは構成を指定しないとDebugでビルドするが、
           # MSBuildにはdotnet runからの呼び出しを見分ける手掛かりが無く、
@@ -293,7 +317,7 @@
           # テストとリントはパッケージのビルドの中で走る。
           checks = {
             package-blue-prompt-rfc = blue-prompt-rfc;
-            inherit data-generated;
+            inherit appearance-sheets-schema data-generated;
           };
 
           packages = {

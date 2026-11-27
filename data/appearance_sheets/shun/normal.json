@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "shun",
+  "name": "Sunohara Shun",
+  "title": "春原 シュン",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["shun_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": ["s_large_breasts -> large_breasts (leading char dropped)"],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["valentine"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["blue_halo"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_dress", "china_dress"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage", "center_opening"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["bridal_gauntlets"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "valentine",
+    "blue_halo",
+    "large_breasts",
+    "black_dress",
+    "china_dress",
+    "cleavage",
+    "center_opening",
+    "bridal_gauntlets"
+  ]
+}

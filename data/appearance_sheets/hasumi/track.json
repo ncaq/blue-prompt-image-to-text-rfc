@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hasumi",
+  "name": "Hanekawa Hasumi",
+  "title": "羽川 ハスミ",
+  "costume": "track",
+  "variant": null,
+  "triggers": ["hasumi_(blue_archive)", "hasumi_(track)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["gym_uniform"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["huge_breasts", "large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "gym_shirt", "track_jacket"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["black_wings", "feathered_wings"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "ほくろ",
+      "division": "固有",
+      "tags": ["mole_under_eye"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "gym_uniform",
+    "black_choker",
+    "huge_breasts",
+    "large_breasts",
+    "white_shirt",
+    "gym_shirt",
+    "track_jacket",
+    "black_wings",
+    "feathered_wings",
+    "mole_under_eye"
+  ]
+}

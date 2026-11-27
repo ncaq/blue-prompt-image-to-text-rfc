@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "miyako",
+  "name": "Tsukiyuki Miyako",
+  "title": "月雪 ミヤコ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["miyako_(blue_archive)", "miyako_(swimsuit)_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": ["bare_ar -> bare_arms (truncated)"],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["grey_hair", "white_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["one_side_up"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["animal_ears", "fake_animal_ears"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["purple_eyes"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders", "off_shoulder"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": [
+        "blue_one-piece_swimsuit",
+        "black_one-piece_swimsuit",
+        "frilled_one-piece_swimsuit",
+        "off-shoulder_one-piece_swimsuit"
+      ]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["frills"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["collarbone"]
+    },
+    {
+      "part": "腕",
+      "slot": "腕の露出",
+      "division": "衣装",
+      "tags": ["bare_arms"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["covered_navel"]
+    },
+    {
+      "part": "脚",
+      "slot": "脚の露出",
+      "division": "衣装",
+      "tags": ["bare_legs"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "serafuku",
+    "grey_hair",
+    "white_hair",
+    "long_hair",
+    "one_side_up",
+    "animal_ears",
+    "fake_animal_ears",
+    "purple_eyes",
+    "bare_shoulders",
+    "off_shoulder",
+    "blue_one-piece_swimsuit",
+    "black_one-piece_swimsuit",
+    "frilled_one-piece_swimsuit",
+    "off-shoulder_one-piece_swimsuit",
+    "frills",
+    "collarbone",
+    "bare_arms",
+    "covered_navel",
+    "bare_legs"
+  ]
+}

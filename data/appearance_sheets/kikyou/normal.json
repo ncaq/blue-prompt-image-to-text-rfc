@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kikyou",
+  "name": "Kiryuu Kikyou",
+  "title": "桐生 キキョウ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kikyou_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["blue_halo"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["black_sailor_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_neckerchief"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "尾",
+      "division": "固有",
+      "tags": ["two_tails"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt", "pleated_skirt"]
+    }
+  ],
+  "special": [
+    {
+      "part": "腕",
+      "kind": "化粧とネイル",
+      "division": "衣装",
+      "tags": ["black_nails"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "上衣"],
+  "prompt": [
+    "serafuku",
+    "blue_halo",
+    "black_sailor_collar",
+    "blue_neckerchief",
+    "long_sleeves",
+    "two_tails",
+    "black_skirt",
+    "pleated_skirt",
+    "black_nails"
+  ]
+}

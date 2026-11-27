@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "haruna",
+  "name": "Kurodate Haruna",
+  "title": "黒舘 ハルナ",
+  "costume": "new_year",
+  "variant": null,
+  "triggers": ["haruna_(blue_archive)", "haruna_(new_year)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower", "blue_flower"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["purple_kimono", "fur-trimmed_kimono"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["floral_print"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["single_wing"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["wide_sleeves", "long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "腰の小物",
+      "division": "衣装",
+      "tags": ["obi"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_flower",
+    "blue_flower",
+    "purple_kimono",
+    "fur-trimmed_kimono",
+    "floral_print",
+    "single_wing",
+    "wide_sleeves",
+    "long_sleeves",
+    "obi"
+  ]
+}

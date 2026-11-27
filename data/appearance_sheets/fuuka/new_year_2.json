@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "fuuka",
+  "name": "Aikiyo Fuuka",
+  "title": "愛清 フウカ",
+  "costume": "new_year",
+  "variant": 2,
+  "triggers": ["fuuka_(blue_archive)", "fuuka_(new_year)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower", "pink_flower"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["pink_kimono", "white_kimono"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["wide_sleeves", "long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "腰の小物",
+      "division": "衣装",
+      "tags": ["obi"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_flower",
+    "pink_flower",
+    "pink_kimono",
+    "white_kimono",
+    "wide_sleeves",
+    "long_sleeves",
+    "obi"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "arona",
+  "name": "Arona",
+  "title": "アロナ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["arona_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku", "school_uniform"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["blue_hair", "pink_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の配色",
+      "division": "固有",
+      "tags": ["multicolored_hair", "colored_inner_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["braid"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["white_hairband"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["blue_eyes"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["white_sailor_collar", "sailor_collar"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["white_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["blue_shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt", "pleated_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪の長さ"],
+  "prompt": [
+    "serafuku",
+    "school_uniform",
+    "blue_hair",
+    "pink_hair",
+    "multicolored_hair",
+    "colored_inner_hair",
+    "braid",
+    "hair_over_one_eye",
+    "white_hairband",
+    "blue_eyes",
+    "white_sailor_collar",
+    "sailor_collar",
+    "white_choker",
+    "blue_shirt",
+    "long_sleeves",
+    "white_skirt",
+    "pleated_skirt"
+  ]
+}

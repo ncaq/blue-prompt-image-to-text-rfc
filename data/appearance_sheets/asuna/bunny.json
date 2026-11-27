@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "asuna",
+  "name": "Ichinose Asuna",
+  "title": "一之瀬 アスナ",
+  "costume": "bunny",
+  "variant": null,
+  "triggers": ["asuna_(blue_archive)", "asuna_(bunny)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["playboy_bunny"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["rabbit_ears", "fake_animal_ears"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["detached_collar"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["blue_leotard", "strapless_leotard"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [
+    {
+      "part": "胸",
+      "kind": "ほくろ",
+      "division": "固有",
+      "tags": ["mole_on_breast"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "playboy_bunny",
+    "hair_over_one_eye",
+    "rabbit_ears",
+    "fake_animal_ears",
+    "detached_collar",
+    "large_breasts",
+    "blue_leotard",
+    "strapless_leotard",
+    "cleavage",
+    "white_gloves",
+    "black_pantyhose",
+    "mole_on_breast"
+  ]
+}

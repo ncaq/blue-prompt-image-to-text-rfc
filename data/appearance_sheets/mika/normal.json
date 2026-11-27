@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "mika",
+  "name": "Misono Mika",
+  "title": "聖園 ミカ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["mika_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["white_sailor_collar"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_dress", "pleated_dress", "layered_dress", "white_capelet", "double-breasted"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["white_wings", "feathered_wings", "low_wings"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": ["knee_up"],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "white_sailor_collar",
+    "large_breasts",
+    "white_dress",
+    "pleated_dress",
+    "layered_dress",
+    "white_capelet",
+    "double-breasted",
+    "white_wings",
+    "feathered_wings",
+    "low_wings",
+    "white_pantyhose"
+  ]
+}

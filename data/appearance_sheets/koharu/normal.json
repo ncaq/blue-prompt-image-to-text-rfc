@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "koharu",
+  "name": "Shimoe Koharu",
+  "title": "下江 コハル",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["koharu_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["beret", "black_hat"]
+    },
+    {
+      "part": "首",
+      "slot": "襟",
+      "division": "衣装",
+      "tags": ["white_sailor_collar"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_shirt"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["black_wings", "feathered_wings", "low_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["pleated_skirt"]
+    }
+  ],
+  "special": [
+    {
+      "part": "頭",
+      "kind": "その他の人外の部位",
+      "division": "固有",
+      "tags": ["head_wings"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "beret",
+    "black_hat",
+    "white_sailor_collar",
+    "black_shirt",
+    "black_wings",
+    "feathered_wings",
+    "low_wings",
+    "long_sleeves",
+    "pleated_skirt",
+    "head_wings"
+  ]
+}

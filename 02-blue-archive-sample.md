@@ -144,7 +144,7 @@ normal衣装を持たず、衣装バージョンのみがあるキャラです�
 
 - `data/appearance.json`: 機械可読な形式。キャラと衣装の組ごとのIdentity/Outfitのタグ列、トリガー、注記
 - `data/appearance_descriptions.md`: 人間が読むための記録。キャラと衣装ごとの一覧、未分類のロングテールタグ、パース由来の汚れ
-- `data/appearance_sheets/`: `data/appearance.json`のタグを`03-appearance-template.md`のテンプレートに当てはめた、衣装ごとのファイル
+- `data/appearance_sheets/`: `data/appearance.json`のタグを`03-appearance-template.md`のテンプレートに当てはめた、衣装ごとのファイル。人間が読むMarkdownと、JSON Schemaの付いた機械可読なJSON
 
 各タグは以下の順に解決します。
 

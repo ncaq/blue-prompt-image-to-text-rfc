@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hibiki",
+  "name": "Nekozuka Hibiki",
+  "title": "猫塚 ヒビキ",
+  "costume": "cheer_squad",
+  "variant": null,
+  "triggers": [
+    "hibiki_(blue_archive)",
+    "hibiki_(cheer_squad)_(blue_archive)",
+    "millennium_cheerleader_outfit_(blue_archive)"
+  ],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["dog_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["dog_ears"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["eyewear_on_head", "goggles_on_head"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["crop_top"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": ["holding_pom_poms"],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "dog_girl",
+    "dog_ears",
+    "eyewear_on_head",
+    "goggles_on_head",
+    "bare_shoulders",
+    "crop_top",
+    "navel",
+    "white_skirt",
+    "holding_pom_poms"
+  ]
+}

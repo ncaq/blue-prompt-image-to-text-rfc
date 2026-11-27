@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "nonomi",
+  "name": "Izayoi Nonomi",
+  "title": "十六夜 ノノミ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["nonomi_(blue_archive)", "nonomi_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["sun_hat", "white_hat"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["yellow_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage", "collarbone"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["side-tie_bikini_bottom"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "sun_hat",
+    "white_hat",
+    "large_breasts",
+    "yellow_bikini",
+    "cleavage",
+    "collarbone",
+    "navel",
+    "side-tie_bikini_bottom"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "yume",
+  "name": "Kuchinashi Yume",
+  "title": "梔子 ユメ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["yume_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts", "huge_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "abydos_high_school_swimsuit"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["pleated_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "large_breasts",
+    "huge_breasts",
+    "white_shirt",
+    "collared_shirt",
+    "abydos_high_school_swimsuit",
+    "cleavage",
+    "long_sleeves",
+    "black_gloves",
+    "pleated_skirt"
+  ]
+}

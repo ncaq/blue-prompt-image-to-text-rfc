@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "yuzu",
+  "name": "Hanaoka Yuzu",
+  "title": "花岡 ユズ",
+  "costume": "maid",
+  "variant": null,
+  "triggers": ["yuzu_(blue_archive)", "yuzu_(maid)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["maid_headdress"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_bow", "hair_ribbon", "white_bow"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_dress", "white_apron", "maid_apron", "frilled_apron"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["puffy_short_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "maid_headdress",
+    "hair_bow",
+    "hair_ribbon",
+    "white_bow",
+    "black_dress",
+    "white_apron",
+    "maid_apron",
+    "frilled_apron",
+    "puffy_short_sleeves"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "saki",
+  "name": "Sorai Saki",
+  "title": "空井 サキ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["saki_(blue_archive)", "saki_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["bucket_hat", "black_hat"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["blue_bikini", "rash_guard"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves", "raglan_sleeves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel", "stomach"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["bikini_bottom_only"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "bucket_hat",
+    "black_hat",
+    "large_breasts",
+    "blue_bikini",
+    "rash_guard",
+    "long_sleeves",
+    "raglan_sleeves",
+    "navel",
+    "stomach",
+    "bikini_bottom_only"
+  ]
+}

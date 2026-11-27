@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "nagisa",
+  "name": "Kirifuji Nagisa",
+  "title": "桐藤 ナギサ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["nagisa_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower", "white_flower"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_dress"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["white_wings", "feathered_wings", "angel_wings"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "hair_flower",
+    "white_flower",
+    "white_dress",
+    "white_wings",
+    "feathered_wings",
+    "angel_wings",
+    "long_sleeves",
+    "black_pantyhose"
+  ]
+}

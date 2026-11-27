@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "izumi",
+  "name": "Shishidō Izumi",
+  "title": "獅子堂 イズミ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["izumi_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["grey_hair", "light_brown_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "アホ毛",
+      "division": "固有",
+      "tags": ["ahoge"]
+    },
+    {
+      "part": "頭",
+      "slot": "角",
+      "division": "固有",
+      "tags": ["horns"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["yellow_eyes", "brown_eyes"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    }
+  ],
+  "special": [],
+  "belongings": ["holding_food"],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["上衣", "下衣"],
+  "prompt": [
+    "halo",
+    "grey_hair",
+    "light_brown_hair",
+    "long_hair",
+    "ahoge",
+    "horns",
+    "hairclip",
+    "yellow_eyes",
+    "brown_eyes",
+    "large_breasts",
+    "holding_food"
+  ]
+}

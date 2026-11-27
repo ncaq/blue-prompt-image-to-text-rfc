@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "shimiko",
+  "name": "Endō Shimiko",
+  "title": "円堂 シミコ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["shimiko_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_bow", "hairclip"]
+    },
+    {
+      "part": "顔",
+      "slot": "顔の装着物",
+      "division": "衣装",
+      "tags": ["glasses"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": ["holding_book", "book"],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "hair_bow",
+    "hairclip",
+    "glasses",
+    "white_shirt",
+    "long_sleeves",
+    "white_skirt",
+    "holding_book",
+    "book"
+  ]
+}

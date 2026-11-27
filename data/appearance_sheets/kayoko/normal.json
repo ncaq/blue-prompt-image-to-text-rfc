@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kayoko",
+  "name": "Onikata Kayoko",
+  "title": "鬼方 カヨコ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kayoko_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "顔",
+      "slot": "耳飾り",
+      "division": "衣装",
+      "tags": ["ear_piercing", "earclip"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_choker"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_hoodie"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["single_wing", "demon_wings"]
+    },
+    {
+      "part": "背中",
+      "slot": "背中の小物",
+      "division": "衣装",
+      "tags": ["hood_down"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["red_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "ear_piercing",
+    "earclip",
+    "black_choker",
+    "small_breasts",
+    "black_hoodie",
+    "single_wing",
+    "demon_wings",
+    "hood_down",
+    "long_sleeves",
+    "red_skirt"
+  ]
+}

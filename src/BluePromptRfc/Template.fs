@@ -127,6 +127,12 @@ let private isDelimiter (cells: string list) : bool =
 /// セルに書かれたインラインコードのタグ。
 let private tags (cell: string) : string list = Parse.searchAll Parse.inlineCode cell
 
+/// 区分の、文書での名前。
+let divisionName (division: Division) : string =
+    match division with
+    | Innate -> "固有"
+    | Worn -> "衣装"
+
 let private division (cell: string) : Division =
     match cell with
     | "固有" -> Innate

@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "aru",
+  "name": "Rikuhachima Aru",
+  "title": "陸八魔 アル",
+  "costume": "dress",
+  "variant": null,
+  "triggers": ["aru_(blue_archive)", "aru_(dress)_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["pink_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "角",
+      "division": "固有",
+      "tags": ["horns", "demon_horns", "brown_horns"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["yellow_eyes"]
+    },
+    {
+      "part": "顔",
+      "slot": "耳飾り",
+      "division": "衣装",
+      "tags": ["earrings"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["necklace"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["red_dress", "red_coat", "coat_on_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["fur_trim"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "pink_hair",
+    "long_hair",
+    "horns",
+    "demon_horns",
+    "brown_horns",
+    "yellow_eyes",
+    "earrings",
+    "necklace",
+    "large_breasts",
+    "red_dress",
+    "red_coat",
+    "coat_on_shoulders",
+    "fur_trim",
+    "cleavage",
+    "white_gloves"
+  ]
+}

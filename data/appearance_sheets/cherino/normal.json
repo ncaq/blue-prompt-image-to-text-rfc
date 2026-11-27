@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "cherino",
+  "name": "Renkawa Cherino",
+  "title": "連河 チェリノ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["cherino_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["two_side_up"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["shako_cap", "white_hat"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_ribbon"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "固有の小道具",
+      "division": "衣装",
+      "tags": ["fake_mustache"]
+    }
+  ],
+  "belongings": ["randoseru"],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "上衣", "下衣"],
+  "prompt": [
+    "halo",
+    "two_side_up",
+    "shako_cap",
+    "white_hat",
+    "hair_ribbon",
+    "long_sleeves",
+    "white_gloves",
+    "fake_mustache",
+    "randoseru"
+  ]
+}

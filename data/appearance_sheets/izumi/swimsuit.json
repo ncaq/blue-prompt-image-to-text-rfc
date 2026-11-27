@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "izumi",
+  "name": "Shishidō Izumi",
+  "title": "獅子堂 イズミ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["izumi_(blue_archive)", "izumi_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["straw_hat"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["red_bikini", "string_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "腕の装身具",
+      "division": "衣装",
+      "tags": ["wrist_scrunchie"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel", "stomach"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["side-tie_bikini_bottom"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "straw_hat",
+    "hairclip",
+    "large_breasts",
+    "red_bikini",
+    "string_bikini",
+    "cleavage",
+    "wrist_scrunchie",
+    "navel",
+    "stomach",
+    "side-tie_bikini_bottom"
+  ]
+}

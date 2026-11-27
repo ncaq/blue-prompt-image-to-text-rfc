@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "michiru",
+  "name": "Chidori Michiru",
+  "title": "千鳥 ミチル",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["michiru_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["raccoon_girl"]
+    },
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["ninja"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["black_scarf"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["bridal_gauntlets"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["blue_skirt", "pleated_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "raccoon_girl",
+    "ninja",
+    "halo",
+    "black_scarf",
+    "white_shirt",
+    "bridal_gauntlets",
+    "blue_skirt",
+    "pleated_skirt",
+    "black_pantyhose"
+  ]
+}

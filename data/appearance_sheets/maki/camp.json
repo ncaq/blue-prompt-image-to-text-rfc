@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "maki",
+  "name": "Konuri Maki",
+  "title": "小塗 マキ",
+  "costume": "camp",
+  "variant": null,
+  "triggers": ["maki_(blue_archive)", "maki_(camp)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["red_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["twin_braids"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["beanie"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "open_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "red_halo",
+    "twin_braids",
+    "beanie",
+    "white_shirt",
+    "collared_shirt",
+    "open_jacket",
+    "long_sleeves"
+  ]
+}

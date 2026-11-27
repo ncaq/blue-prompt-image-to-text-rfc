@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kasumi",
+  "name": "Kinugawa Kasumi",
+  "title": "鬼怒川 カスミ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kasumi_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["red_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_intakes"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["collared_shirt", "shirt_tucked_in", "white_coat", "lab_coat"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["sleeves_past_fingers"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_shorts"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "red_halo",
+    "hair_intakes",
+    "collared_shirt",
+    "shirt_tucked_in",
+    "white_coat",
+    "lab_coat",
+    "sleeves_past_fingers",
+    "black_shorts"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "saori",
+  "name": "Jōmae Saori",
+  "title": "錠前 サオリ",
+  "costume": "dress",
+  "variant": null,
+  "triggers": ["saori_(blue_archive)", "saori_(dress)_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["blue_hair", "black_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の配色",
+      "division": "固有",
+      "tags": ["multicolored_hair", "colored_inner_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["baseball_cap"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["blue_eyes"]
+    },
+    {
+      "part": "顔",
+      "slot": "耳飾り",
+      "division": "衣装",
+      "tags": ["earrings"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["white_choker"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["crop_top", "white_dress", "strapless_dress"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves", "elbow_gloves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "blue_hair",
+    "black_hair",
+    "multicolored_hair",
+    "colored_inner_hair",
+    "long_hair",
+    "baseball_cap",
+    "blue_eyes",
+    "earrings",
+    "white_choker",
+    "bare_shoulders",
+    "large_breasts",
+    "crop_top",
+    "white_dress",
+    "strapless_dress",
+    "cleavage",
+    "white_gloves",
+    "elbow_gloves"
+  ]
+}

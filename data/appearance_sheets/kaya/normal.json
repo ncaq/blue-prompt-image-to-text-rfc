@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kaya",
+  "name": "Shiranui Kaya",
+  "title": "不知火 カヤ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kaya_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "横髪",
+      "division": "固有",
+      "tags": ["sidelocks"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "white_dress"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "sidelocks",
+    "blue_necktie",
+    "white_shirt",
+    "collared_shirt",
+    "white_dress",
+    "long_sleeves",
+    "white_gloves",
+    "white_skirt"
+  ]
+}

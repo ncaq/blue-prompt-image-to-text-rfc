@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "tsukuyo",
+  "name": "Oono Tsukuyo",
+  "title": "大野 ツクヨ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["tsukuyo_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["rabbit_girl"]
+    },
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["serafuku"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["purple_scarf"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["purple_cardigan"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["see-through_cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [
+    {
+      "part": "脚",
+      "kind": "傷と包帯と絆創膏",
+      "division": "固有",
+      "tags": ["bandaged_leg"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "下衣"],
+  "prompt": [
+    "rabbit_girl",
+    "serafuku",
+    "halo",
+    "hair_over_one_eye",
+    "purple_scarf",
+    "large_breasts",
+    "purple_cardigan",
+    "see-through_cleavage",
+    "long_sleeves",
+    "navel",
+    "bandaged_leg"
+  ]
+}

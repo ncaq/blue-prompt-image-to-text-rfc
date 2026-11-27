@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "sumire",
+  "name": "Otohana Sumire",
+  "title": "乙花 スミレ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["sumire_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "横髪",
+      "division": "固有",
+      "tags": ["sidelocks"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower", "hair_scrunchie"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["green_choker"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_sports_bra"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel", "midriff", "stomach"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_pants", "yoga_pants"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "sidelocks",
+    "hair_flower",
+    "hair_scrunchie",
+    "green_choker",
+    "bare_shoulders",
+    "large_breasts",
+    "white_sports_bra",
+    "navel",
+    "midriff",
+    "stomach",
+    "black_pants",
+    "yoga_pants"
+  ]
+}

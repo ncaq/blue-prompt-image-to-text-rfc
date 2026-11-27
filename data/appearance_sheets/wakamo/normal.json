@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "wakamo",
+  "name": "Kosaka Wakamo",
+  "title": "狐坂 ワカモ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["wakamo_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["fox_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "耳",
+      "division": "固有",
+      "tags": ["fox_ears", "animal_ear_fluff"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower"]
+    },
+    {
+      "part": "顔",
+      "slot": "顔の装着物",
+      "division": "衣装",
+      "tags": ["fox_mask"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "上衣", "下衣"],
+  "prompt": [
+    "fox_girl",
+    "fox_ears",
+    "animal_ear_fluff",
+    "hair_flower",
+    "fox_mask",
+    "large_breasts",
+    "cleavage",
+    "long_sleeves"
+  ]
+}

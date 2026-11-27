@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hiyori",
+  "name": "Tsuchinaga Hiyori",
+  "title": "槌永 ヒヨリ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["hiyori_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "前髪",
+      "division": "固有",
+      "tags": ["hair_over_one_eye"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["star_hat_ornament", "cabbie_hat", "black_hat"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色", "上衣"],
+  "prompt": [
+    "halo",
+    "hair_over_one_eye",
+    "star_hat_ornament",
+    "cabbie_hat",
+    "black_hat",
+    "hairclip",
+    "large_breasts",
+    "long_sleeves",
+    "navel",
+    "white_skirt"
+  ]
+}

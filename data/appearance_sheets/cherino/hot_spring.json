@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "cherino",
+  "name": "Renkawa Cherino",
+  "title": "連河 チェリノ",
+  "costume": "hot_spring",
+  "variant": null,
+  "triggers": ["cherino_(blue_archive)", "cherino_(hot_spring)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_bow"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["off_shoulder"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_one-piece_swimsuit", "school_swimsuit", "old_school_swimsuit"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の小物",
+      "division": "衣装",
+      "tags": ["name_tag"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["collarbone"]
+    }
+  ],
+  "special": [
+    {
+      "part": "顔",
+      "kind": "固有の小道具",
+      "division": "衣装",
+      "tags": ["fake_mustache"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_bow",
+    "off_shoulder",
+    "white_one-piece_swimsuit",
+    "school_swimsuit",
+    "old_school_swimsuit",
+    "name_tag",
+    "collarbone",
+    "fake_mustache"
+  ]
+}

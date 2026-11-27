@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "kirino",
+  "name": "Nakatsukasa Kirino",
+  "title": "中務 キリノ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["kirino_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["policewoman"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["blue_halo"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪型",
+      "division": "固有",
+      "tags": ["twin_braids"]
+    },
+    {
+      "part": "頭",
+      "slot": "かぶり物",
+      "division": "衣装",
+      "tags": ["police_hat"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hairclip"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["medium_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["grey_dress", "white_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["white_gloves"]
+    }
+  ],
+  "special": [],
+  "belongings": ["handcuffs"],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "policewoman",
+    "blue_halo",
+    "twin_braids",
+    "police_hat",
+    "hairclip",
+    "medium_breasts",
+    "grey_dress",
+    "white_jacket",
+    "white_gloves",
+    "handcuffs"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "azusa",
+  "name": "Shirasu Azusa",
+  "title": "白洲 アズサ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["azusa_(blue_archive)", "azusa_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower", "purple_flower"]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["bead_necklace"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["frilled_bikini"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["white_wings", "feathered_wings", "angel_wings"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_flower",
+    "purple_flower",
+    "bead_necklace",
+    "bare_shoulders",
+    "small_breasts",
+    "frilled_bikini",
+    "white_wings",
+    "feathered_wings",
+    "angel_wings",
+    "navel"
+  ]
+}

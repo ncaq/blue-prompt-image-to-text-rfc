@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "airi",
+  "name": "Kurimura Airi",
+  "title": "栗村 アイリ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["airi_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo", "green_halo"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["white_skirt", "pleated_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["white_thighhighs"]
+    }
+  ],
+  "special": [],
+  "belongings": ["holding_food"],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "halo",
+    "green_halo",
+    "white_shirt",
+    "long_sleeves",
+    "white_skirt",
+    "pleated_skirt",
+    "white_thighhighs",
+    "holding_food"
+  ]
+}

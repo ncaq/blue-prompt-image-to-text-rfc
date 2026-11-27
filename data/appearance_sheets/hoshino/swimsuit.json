@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hoshino",
+  "name": "Takanashi Hoshino",
+  "title": "小鳥遊 ホシノ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["hoshino_(blue_archive)", "hoshino_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_bobbles"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["eyewear_on_head", "sunglasses"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["heterochromia"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_bikini", "frilled_bikini", "blue_jacket", "open_jacket"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ"],
+  "prompt": [
+    "hair_bobbles",
+    "eyewear_on_head",
+    "sunglasses",
+    "heterochromia",
+    "white_bikini",
+    "frilled_bikini",
+    "blue_jacket",
+    "open_jacket",
+    "navel"
+  ]
+}

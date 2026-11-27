@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "rumi",
+  "name": "Akeshiro Rumi",
+  "title": "朱城 ルミ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["rumi_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "衣装の系統",
+      "division": "衣装",
+      "tags": ["chinese_clothes"]
+    },
+    {
+      "part": "頭",
+      "slot": "光輪",
+      "division": "固有",
+      "tags": ["halo", "red_halo"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["red_shirt"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["short_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["black_skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["brown_pantyhose"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": ["sweat"],
+  "unplaced": [],
+  "missingRequired": ["髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "chinese_clothes",
+    "halo",
+    "red_halo",
+    "large_breasts",
+    "red_shirt",
+    "short_sleeves",
+    "black_skirt",
+    "brown_pantyhose"
+  ]
+}

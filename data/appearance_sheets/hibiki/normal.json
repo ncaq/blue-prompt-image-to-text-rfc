@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "hibiki",
+  "name": "Nekozuka Hibiki",
+  "title": "猫塚 ヒビキ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["hibiki_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "全体",
+      "slot": "種族",
+      "division": "固有",
+      "tags": ["dog_girl"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": ["goggles_on_head"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["fishnet_pantyhose"]
+    },
+    {
+      "part": "足",
+      "slot": "靴",
+      "division": "衣装",
+      "tags": ["boots", "high_heels"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色", "上衣", "下衣"],
+  "prompt": ["dog_girl", "goggles_on_head", "fishnet_pantyhose", "boots", "high_heels"]
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "koharu",
+  "name": "Shimoe Koharu",
+  "title": "下江 コハル",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["koharu_(blue_archive)", "koharu_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_bow", "black_bow"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["small_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["black_bikini", "print_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["floral_print"]
+    },
+    {
+      "part": "背中",
+      "slot": "翼",
+      "division": "固有",
+      "tags": ["black_wings", "low_wings", "feathered_wings"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel"]
+    }
+  ],
+  "special": [
+    {
+      "part": "頭",
+      "kind": "その他の人外の部位",
+      "division": "固有",
+      "tags": ["head_wings"]
+    }
+  ],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "hair_bow",
+    "black_bow",
+    "small_breasts",
+    "black_bikini",
+    "print_bikini",
+    "floral_print",
+    "black_wings",
+    "low_wings",
+    "feathered_wings",
+    "navel",
+    "head_wings"
+  ]
+}

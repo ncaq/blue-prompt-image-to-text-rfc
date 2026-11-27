@@ -42,7 +42,8 @@ nix-fast-build --option eval-cache false --no-link --skip-cached --no-nom
 
 F#のフォーマットはfantomasで`nix fmt`に含まれています。
 テスト(xUnit)とリント(fsharp-analyzers)と、
-コミット済みのデータが生成し直した結果と一致することの検査(`data-generated`)は、
+コミット済みのデータが生成し直した結果と一致することの検査(`data-generated`)と、
+見た目の記入結果のJSONがJSON Schemaに合うことの検査(`appearance-sheets-schema`)は、
 統合チェックに含まれています。
 
 # F#

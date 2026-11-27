@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "mimori",
+  "name": "Mizuha Mimori",
+  "title": "水羽 ミモリ",
+  "costume": "swimsuit",
+  "variant": null,
+  "triggers": ["mimori_(blue_archive)", "mimori_(swimsuit)_(blue_archive)"],
+  "sources": ["lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "横髪",
+      "division": "固有",
+      "tags": ["sidelocks"]
+    },
+    {
+      "part": "肩",
+      "slot": "肩の露出",
+      "division": "衣装",
+      "tags": ["bare_shoulders"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の大きさ",
+      "division": "固有",
+      "tags": ["large_breasts"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_bikini"]
+    },
+    {
+      "part": "胸",
+      "slot": "胸の露出",
+      "division": "衣装",
+      "tags": ["cleavage", "collarbone"]
+    },
+    {
+      "part": "腹",
+      "slot": "腹の露出",
+      "division": "衣装",
+      "tags": ["navel", "stomach"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪色", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "sidelocks",
+    "bare_shoulders",
+    "large_breasts",
+    "white_bikini",
+    "cleavage",
+    "collarbone",
+    "navel",
+    "stomach"
+  ]
+}

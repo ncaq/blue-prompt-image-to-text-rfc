@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "midori",
+  "name": "Saiba Midori",
+  "title": "才羽 ミドリ",
+  "costume": "normal",
+  "variant": null,
+  "triggers": ["midori_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["blonde_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_bow", "green_bow"]
+    },
+    {
+      "part": "頭",
+      "slot": "頭の装着物",
+      "division": "衣装",
+      "tags": [
+        "headphones",
+        "animal_ears",
+        "cat_ears",
+        "animal_ear_headphones",
+        "cat_ear_headphones",
+        "fake_animal_ears"
+      ]
+    },
+    {
+      "part": "首",
+      "slot": "首元",
+      "division": "衣装",
+      "tags": ["blue_necktie", "necktie"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["white_shirt", "collared_shirt", "white_jacket"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["long_sleeves"]
+    },
+    {
+      "part": "腰",
+      "slot": "下衣",
+      "division": "衣装",
+      "tags": ["skirt"]
+    },
+    {
+      "part": "脚",
+      "slot": "レッグウェア",
+      "division": "衣装",
+      "tags": ["black_thighhighs"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪", "髪の長さ", "瞳の色"],
+  "prompt": [
+    "blonde_hair",
+    "hair_bow",
+    "green_bow",
+    "headphones",
+    "animal_ears",
+    "cat_ears",
+    "animal_ear_headphones",
+    "cat_ear_headphones",
+    "fake_animal_ears",
+    "blue_necktie",
+    "necktie",
+    "white_shirt",
+    "collared_shirt",
+    "white_jacket",
+    "long_sleeves",
+    "skirt",
+    "black_thighhighs"
+  ]
+}

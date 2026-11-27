@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema.json",
+  "baseTag": "aru",
+  "name": "Rikuhachima Aru",
+  "title": "陸八魔 アル",
+  "costume": "new_year",
+  "variant": null,
+  "triggers": ["aru_(blue_archive)", "aru_(new_year)_(blue_archive)"],
+  "sources": ["anima", "lora200"],
+  "notes": [],
+  "slots": [
+    {
+      "part": "頭",
+      "slot": "髪色",
+      "division": "固有",
+      "tags": ["pink_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪の長さ",
+      "division": "固有",
+      "tags": ["long_hair"]
+    },
+    {
+      "part": "頭",
+      "slot": "角",
+      "division": "固有",
+      "tags": ["horns", "demon_horns", "brown_horns"]
+    },
+    {
+      "part": "頭",
+      "slot": "髪飾り",
+      "division": "衣装",
+      "tags": ["hair_flower"]
+    },
+    {
+      "part": "顔",
+      "slot": "瞳の色",
+      "division": "固有",
+      "tags": ["yellow_eyes"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣",
+      "division": "衣装",
+      "tags": ["red_kimono", "fur-trimmed_kimono"]
+    },
+    {
+      "part": "胸",
+      "slot": "上衣の柄",
+      "division": "衣装",
+      "tags": ["floral_print", "fur_trim"]
+    },
+    {
+      "part": "腕",
+      "slot": "袖",
+      "division": "衣装",
+      "tags": ["wide_sleeves", "long_sleeves"]
+    },
+    {
+      "part": "腕",
+      "slot": "手袋",
+      "division": "衣装",
+      "tags": ["black_gloves"]
+    },
+    {
+      "part": "腰",
+      "slot": "腰の小物",
+      "division": "衣装",
+      "tags": ["obi"]
+    }
+  ],
+  "special": [],
+  "belongings": [],
+  "excluded": [],
+  "unplaced": [],
+  "missingRequired": ["光輪"],
+  "prompt": [
+    "pink_hair",
+    "long_hair",
+    "horns",
+    "demon_horns",
+    "brown_horns",
+    "hair_flower",
+    "yellow_eyes",
+    "red_kimono",
+    "fur-trimmed_kimono",
+    "floral_print",
+    "fur_trim",
+    "wide_sleeves",
+    "long_sleeves",
+    "black_gloves",
+    "obi"
+  ]
+}
