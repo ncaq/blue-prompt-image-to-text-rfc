@@ -1227,6 +1227,8 @@
 ## 記述の順序
 
 記述は以下の順序で1文に並べる。
+これは`blue-prompt-rfc build-appearance-descriptions`が出力する順序である。
+人が立ち絵から書き起こす時の、体の上から下へ並べる配置は`03-appearance-template.md`で定める。
 
 - Identityセグメント
   - 髪: 髪色 → 髪柄 → 髪長 → 束ね → 編み → 前髪 → 目にかかる髪 → アホ毛 → 髪艶 → 髪飾り → 帽子

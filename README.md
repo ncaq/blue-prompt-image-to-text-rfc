@@ -13,6 +13,7 @@
 - `00-attributes.md`: 属性のカテゴリと値(最終的な分類体系)
 - `01-research-sources.md`: 情報源と取得方法
 - `02-blue-archive-sample.md`: ブルアカ生徒の実測タグの例
+- `03-appearance-template.md`: 見た目タグを頭から足へ書くための記入テンプレート
 - `data/`: 取得したデータと、それを加工したデータ
 - `data/raw/`: ダウンロードしたままの一次資料
 - `src/blue_prompt_rfc/`: 取得と解析を行う`blue-prompt-rfc`コマンドのPythonパッケージ
